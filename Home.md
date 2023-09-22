@@ -4,7 +4,7 @@ Calibre-web is an exceptional tool based on Calibre for organizing, converting a
 
 This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions.
 
-### 3. Added features
+### Added features
 
 Calibre already offers the possibility of downloading different file formats, which can be configured via the "Enable downloads" option under "Admin > Basic Configuration > Feature Configuration". You can specify which file formats are allowed in the "Allowed Allowed Uploaded Fileformats" section.
 
