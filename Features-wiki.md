@@ -33,7 +33,7 @@ OGV | Not yet tested | Not yet tested | Not yet tested
 JPG | Supported | Supported | Supported
 JPEG | Supported | Supported | Supported
 PNG | Supported | Not yet supported | Not yet supported
-GIF |  | Not yet tested | Not yet tested
+GIF | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 SVG | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
