@@ -8,7 +8,7 @@ This wiki is designed to guide you through the new features we added and help yo
 
 Calibre-web already offers the possibility of downloading different file formats, which can be configured via the "Enable downloads" option under "Admin > Basic Configuration > Feature Configuration". You can specify which file formats are allowed in the "Allowed Allowed Uploaded Fileformats" section.
 
-**Supported media formats
+**Supported media formats**
 
 In addition to the file formats traditionally associated with e-books, we extends Calibre-web capabilities by adding support for certain video and image formats. The aim is to enable users to manage not only their e-books, but also their media, while ensuring a smooth reading experience directly in their browser.
 
