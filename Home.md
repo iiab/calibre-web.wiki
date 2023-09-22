@@ -6,7 +6,7 @@ This wiki is designed to guide you through the new features we added and help yo
 
 ### Added features
 
-Calibre already offers the possibility of downloading different file formats, which can be configured via the "Enable downloads" option under "Admin > Basic Configuration > Feature Configuration". You can specify which file formats are allowed in the "Allowed Allowed Uploaded Fileformats" section.
+Calibre-web already offers the possibility of downloading different file formats, which can be configured via the "Enable downloads" option under "Admin > Basic Configuration > Feature Configuration". You can specify which file formats are allowed in the "Allowed Allowed Uploaded Fileformats" section.
 
 **Supported media formats
 
@@ -16,22 +16,21 @@ Below is a list of the media formats we've been working on to ensure full suppor
 
 **Video formats:**
 
-| Video format - Media status - Video format - Media status - Video format - Media status - Video format - Media status
+| Video format | Support status
 |-----------------|-------------------|
 | MP4 | Supported
 AVI | Supported | MKV | Supported
-MKV | Supported | MKV | Supported | MKV | Supported
-| ...             | [Media Status] |
+WEBM | Supported |
+| ...             | ... |
 
 **Image formats:**
 
-| Image format - Supported status - Image format - Supported status - Image format
+| Image format | Support status
 |-----------------|-------------------|
-JPEG | Supported | JPEG | Supported | JPEG | Supported | JPEG | Supported | JPEG | Supported | JPEG
-PNG | Supported | PNG | Supported | PNG | Supported | PNG | Supported | PNG
-GIF | Supported | TIFF | Supported | TIFF | Supported
-| TIFF | Supported |
-| ...             | [Media Status] |
+JPEG | Supported | JPG | Supported |
+PNG | Supported |
+GIF | Supported | WEBP | Supported | TIFF | Supported
+
 
 NB. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover.
 
