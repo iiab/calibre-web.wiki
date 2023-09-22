@@ -4,7 +4,9 @@ This wiki is designed to guide you through the new features we added and help yo
 
 ### E-books & Audiobooks...
 
-Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section. You can also set **Enable uploads**, on a per-user basis if necessary.
+Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
+
+GURU TIP: The **Enable uploads** checkbox should be on for the Admin account (e.g. teachers!) but feel to further enable it on a per-user basis. (This checkbox might possibly be renamed to **Enable uploads & downloads** in future.)
 
 ### ...plus Videos & Images
 
