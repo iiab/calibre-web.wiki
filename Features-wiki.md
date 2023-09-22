@@ -1,16 +1,16 @@
-Calibre-Web is an exceptional tool based on Calibre for organizing, converting and reading e-books. This wiki is about a modified version of Calibre-Web that lets you not only manage your digital books, but also enjoy your favorite videos and images, all from an intuitive interface.
+Calibre-Web is an exceptional tool based on Calibre for organizing, converting, reading and listening to e-books. This wiki is about a modified version of Calibre-Web that lets you not only manage your digital books, but also enjoy your favorite videos and images, all from an intuitive interface.
 
 This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions.
 
-### Added features
+### E-books & Audiobooks...
 
-Calibre-Web already offers the possibility of downloading different file formats, which can be configured via the "Enable downloads" option under **Admin > Basic Configuration > Feature Configuration**. You can specify which file formats are allowed in the "Allowed Uploaded Fileformats" section.
+Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section. You can also set **Enable uploads**, on a per-user basis if necessary.
 
-#### Supported media formats
+### ...plus Videos & Images
 
-In addition to the file formats traditionally associated with e-books, we extends Calibre-Web capabilities by adding support for certain video and image formats. The aim is to enable users to manage not only their e-books, but also their media, while ensuring a smooth reading experience directly in their browser.
+In addition to e-book and audiobook file formats, Internet-in-a-Box extends Calibre-Web capabilities by adding support for common video and image formats. The aim is to help you organize learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
-Below is a list of the media formats we've been working on to ensure full support, including upload, playback and display of associated covers:
+Below is a list of the media formats we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails:
 
 **Video formats:**
 
