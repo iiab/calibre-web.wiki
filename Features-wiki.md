@@ -29,7 +29,7 @@ OGV | Not yet tested | Not yet tested | Not yet tested
 ... | ... | ... | ...
 Some videos formats (MKV...) will not be able to play via the browser due to lack of native support or missing codecs. This is up to the user to circumvent this issue using plugins.
 
-We recommend and prefer either MP4 or Webm format. They can be played natively.
+We recommend and prefer either MP4 or WebM format. They can be played natively.
 
 As regards the persistence of metadata for each uploaded medium, this will be extracted automatically (work in progress).
 
