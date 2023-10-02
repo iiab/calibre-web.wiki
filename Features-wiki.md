@@ -27,6 +27,11 @@ MPG | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 OGV | Not yet tested | Not yet tested | Not yet tested
 ... | ... | ... | ...
+Some videos formats (MKV...) will not be able to play via the browser due to lack of native support or missing codecs. This is up to the user to circumvent this issue using plugins.
+
+We recommend and prefer either MP4 or Webm format. They can be played natively.
+
+As regards the persistence of metadata for each uploaded medium, this will be extracted automatically (work in progress).
 
 **Image formats:**
 
@@ -42,7 +47,7 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 
-NB. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover.
+NB. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover. 
 
 #### Download online media
-
+For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.
