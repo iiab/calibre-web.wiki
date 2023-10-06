@@ -6,7 +6,9 @@ This wiki is designed to guide you through the new features we added and help yo
 
 Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
 
-GURU TIP: The **Enable uploads** checkbox should be on for the Admin account (e.g. teachers!) but feel to further enable it on a per-user basis. (This checkbox might possibly be renamed to **Enable uploads & downloads** in future.)
+🍒 GURU TIP 🍒
+
+The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable uploads & downloads** in future.)
 
 ### ...plus Videos & Images
 
@@ -47,7 +49,7 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 
-NB. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover. 
+N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover. 
 
 #### Download online media
 For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.
