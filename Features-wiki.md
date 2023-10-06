@@ -1,6 +1,6 @@
-[Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst) is an exceptional tool based on Calibre for organizing, converting, reading and listening to e-books. This wiki is about a modified version of Calibre-Web that lets you not only manage your digital books, but also enjoy your favorite videos and images, all from an intuitive interface.
+[Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst) (initial release 2015) is an exceptional tool based on [Calibre](https://calibre-ebook.com/) (initial release 2006) for organizing, converting, reading and listening to e-books.  This version of Calibre-Web is being modified for [Internet-in-a-Box](https://internet-in-a-box.org/) to not only allow you to manage your digital books — but also your favorite videos, audiocasts and images — all from an intuitive interface.
 
-This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions.
+<!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
 ### E-books & Audiobooks...
 
