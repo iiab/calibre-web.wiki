@@ -23,7 +23,7 @@ Below is a list of the media formats we've been working on to ensure full suppor
 MP4 | Supported | Supported | Supported
 WEBM | Supported | Supported | Supported
 AVI | Not yet tested | Not yet tested | Not yet tested
-MKV | Not yet tested | Not yet tested | Not yet tested
+MKV | Not supported | Not supported | Not supported
 M4V | Not yet tested | Not yet tested | Not yet tested
 MPG | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
@@ -53,3 +53,9 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 #### Download online media
 For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.
+
+The challenge is not to enable or ensure downloading, but rather to store metadata of the  downloaded files in the metadata.db database. At first glance, the xklb command-line application seems a good candidate, enabling integration as follows
+
+- Copy tables between xklb and calibre-web databases: Simply define an interface to convert xklb tables into calibre-web tables.
+
+-
