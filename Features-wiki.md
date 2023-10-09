@@ -54,7 +54,7 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 #### Download online media
 For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.
 
-The challenge is not to enable or ensure downloading, but rather to store metadata of the  downloaded files in the metadata.db database. At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate, enabling integration as follows
+The challenge is not to enable or ensure downloading, but rather to store metadata of the downloaded files in the metadata.db database. At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) enabling integration as follows
 
 - Copy tables between xklb and calibre-web databases: Simply define an interface to convert xklb tables into calibre-web tables.
 
