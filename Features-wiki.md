@@ -52,9 +52,10 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover. 
 
 #### Download online media
-For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.
 
-The challenge is not to enable or ensure downloading, but rather to store metadata of the downloaded files in the metadata.db database. At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) enabling integration as follows
+For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.  The need is for something like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) to import videos and their metadata.
+
+The challenge is not to enable or ensure downloading of video(s) themselves, but rather how to store metadata of the downloaded files in Calibre-Web's metadata.db database. At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) enabling integration as follows
 
 - Copy tables between xklb and calibre-web databases: Simply define an interface to convert xklb tables into calibre-web tables.
 
