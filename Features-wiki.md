@@ -58,4 +58,4 @@ The challenge is not to enable or ensure downloading, but rather to store metada
 
 - Copy tables between xklb and calibre-web databases: Simply define an interface to convert xklb tables into calibre-web tables.
 
--
+- Update calibre-web's metadata.db to have additional tables we want to have like duration, size, views...
