@@ -44,7 +44,7 @@ JPEG | Supported | Supported | Supported
 PNG | Supported | Not yet supported | Not yet supported
 GIF | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
-SVG | Not yet tested | Not yet tested | Not yet tested
+[SVG](https://github.com/openzim/python-scraperlib/issues/113) | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
