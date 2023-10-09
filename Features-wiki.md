@@ -14,7 +14,7 @@ The **Enable uploads** checkbox should already be set, for the Admin account (e.
 
 In addition to e-book and audiobook file formats, Internet-in-a-Box extends Calibre-Web capabilities by adding support for common video and image formats. The aim is to help you organize learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
-Below is a list of the [media formats](https://github.com/iiab/calibre-web/blob/deldesir-media-upload/cps/constants.py#L145-L147) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails:
+Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/deldesir-media-upload/cps/constants.py#L145-L147)) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails:
 
 **Video formats:**
 
