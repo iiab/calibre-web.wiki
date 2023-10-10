@@ -31,9 +31,7 @@ OGV | Not yet tested | Not yet tested | Not yet tested
 ... | ... | ... | ...
 Some video formats (MKV...) will not be able to play via the browser due to lack of native support or missing codecs. This is up to the user to circumvent this issue using plugins.
 
-We recommend and prefer either MP4 or WebM format. They can be played natively.
-
-As regards the persistence of metadata for each uploaded medium, this will be extracted automatically (work in progress).
+We recommend and prefer MP4 or WebM, as these can be played without hassle in most all browsers.
 
 **Image formats:**
 
@@ -49,13 +47,15 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 
-N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover, while for images, the image itself is used as the cover. 
+N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. 
 
 #### Download online media
 
 For the moment, we only support YouTube.  A button for downloading videos is displayed if the user's role allows it.  The need is for something like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) to import videos and their metadata.
 
-The challenge is not to enable or ensure downloading of video(s) themselves, but rather how to store metadata of the downloaded files in Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows:
+Important metadata associated with every downloaded video/playlist/channel should be retained automatically, for teachers/students and all.
+
+The challenge is not so much downloading of video(s) themselves, but rather how to store associated metadata in (or alongside) Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a great candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows:
 
 - Copy tables between xklb and Calibre-Web databases: simply <!-- define an interface to --> convert xklb tables to Calibre-Web tables.
 
