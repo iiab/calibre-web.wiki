@@ -53,12 +53,12 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 #### Download online media
 
-For the moment, we only support YouTube. A button for downloading videos is displayed if the user's role allows it.  The need is for something like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) to import videos and their metadata.
+For the moment, we only support YouTube.  A button for downloading videos is displayed if the user's role allows it.  The need is for something like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) to import videos and their metadata.
 
-The challenge is not to enable or ensure downloading of video(s) themselves, but rather how to store metadata of the downloaded files in Calibre-Web's metadata.db database. At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows:
+The challenge is not to enable or ensure downloading of video(s) themselves, but rather how to store metadata of the downloaded files in Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a good candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows:
 
-- Copy tables between xklb and calibre-web databases: Simply define an interface to convert xklb tables into calibre-web tables.
+- Copy tables between xklb and Calibre-Web databases: simply <!-- define an interface to --> convert xklb tables to Calibre-Web tables.
 
-- Update calibre-web's metadata.db to have additional tables we want to have like duration, size, views...
+- Update or supplement `/library/calibre-web/metadata.db` with critical missing table(s) / field(s) like duration, size, views...
 
-- Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for ad-hoc import of videos metadata.
+- Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
