@@ -47,6 +47,14 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 
+** Audio Formats **
+
+[Provide link/context for podcast/audiobook norms at minimum, mentioning those [removing {ogg,wav} support for MP3](https://github.com/canonical/lxd/pull/12383) ?]
+
+** eBook Formats **
+
+[Provide link/context around modern & evolving norm!]
+
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. 
 
 #### Download online media
