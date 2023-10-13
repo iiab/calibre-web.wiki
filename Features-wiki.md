@@ -53,7 +53,7 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 
 **eBook Formats:**
 
-[Provide link/context around modern & evolving norm!]
+[Provide link/context around modern & evolving norms!]
 
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. 
 
