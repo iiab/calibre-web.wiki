@@ -70,3 +70,10 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 - Update or supplement `/library/calibre-web/metadata.db` with critical missing table(s) / field(s) like duration, size, views...
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
+
+### xklb back-end integration
+
+In a dev branch for now:
+
+- [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
+- [PR deldesir/calibre-web#28](https://github.com/deldesir/calibre-web/pull/28)
