@@ -75,5 +75,5 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 
 In a dev branch for now:
 
-- [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
-- [PR deldesir/calibre-web#28](https://github.com/deldesir/calibre-web/pull/28)
+- Support online video download [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
+- Fix url validation and author name [PR deldesir/calibre-web#28](https://github.com/deldesir/calibre-web/pull/28)
