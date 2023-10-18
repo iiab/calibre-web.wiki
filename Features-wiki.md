@@ -84,4 +84,4 @@ In a dev branch for now:
 
 If you later upgrade xklb, make sure that its internal dependencies like yt_dlp (ytp-dlp) are also upgraded, by running:
 
-`pipx upgrade --include-injected xklb`
+`sudo pipx upgrade --include-injected xklb`
