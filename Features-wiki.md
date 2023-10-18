@@ -92,4 +92,4 @@ Finally, you can verify that yt-dlp was upgraded to the [latest release](https:/
 
 `/root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
 
-This should correspond to the yt_dlp version specified by xklb's [pdm.lock around lines 2582-2583](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2582-L2583) (e.g. version `2013.10.13` as of [2023-10-17](https://github.com/chapmanjacobd/library/blob/e93d0f9faea083123a0065adb1667b50ec450e53/pdm.lock#L2582-L2583)).
+This should correspond to the yt_dlp version specified by xklb's [pdm.lock around lines 2582-2583](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2582-L2583) (e.g. yt_dlp version `2013.10.13` as of [2023-10-17](https://github.com/chapmanjacobd/library/blob/e93d0f9faea083123a0065adb1667b50ec450e53/pdm.lock#L2582-L2583)).
