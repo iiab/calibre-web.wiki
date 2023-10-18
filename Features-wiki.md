@@ -85,3 +85,7 @@ In a dev branch for now:
 If you later upgrade xklb, make sure that its internal dependencies like yt_dlp (ytp-dlp) are also upgraded, by running:
 
 `sudo pipx upgrade --include-injected xklb`
+
+You can verify that yt_dlp (yt-dlp) was upgraded to the [latest released version](https://github.com/yt-dlp/yt-dlp/releases), by running:
+
+`/root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
