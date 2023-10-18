@@ -71,7 +71,7 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
 
-### xklb back-end integration
+### xklb and yt-dlp back-end integration
 
 In a dev branch for now:
 
@@ -82,7 +82,7 @@ In a dev branch for now:
 
 `sudo pipx install xklb`
 
-If you later upgrade xklb, make sure that its internal dependencies like ytp-dlp (sometimes referred to as yt_dlp) are also upgraded:
+If you later upgrade xklb, make sure that its internal dependencies like yt-dlp (sometimes referred to as yt_dlp) are also upgraded:
 
 `sudo pipx upgrade --include-injected xklb`
 
