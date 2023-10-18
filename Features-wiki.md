@@ -73,6 +73,14 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 
 ### xklb back-end integration
 
+xklb needs to be installed for things PR #27 below, as a back-end to handle videos / media from from YouTube etc:
+
+`sudo pipx install xklb`
+
+Or later on...
+
+`pipx upgrade --include-injected xklb`
+
 In a dev branch for now:
 
 - Support online video download [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
