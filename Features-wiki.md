@@ -78,7 +78,7 @@ In a dev branch for now:
 - Support online video download [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
 - Fix url validation and author name [PR deldesir/calibre-web#28](https://github.com/deldesir/calibre-web/pull/28)
 
-[xklb](https://github.com/chapmanjacobd/library) needs to be installed for things like PR #27 above — as a back-end to handle videos / media from from YouTube etc:
+[xklb](https://github.com/chapmanjacobd/library) needs to be installed for things like PR #27 above — as a back-end to handle videos / media from YouTube etc:
 
 `sudo pipx install xklb`
 
