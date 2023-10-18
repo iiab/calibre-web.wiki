@@ -86,6 +86,8 @@ If you later upgrade xklb, make sure that its internal dependencies like ytp-dlp
 
 `sudo pipx upgrade --include-injected xklb`
 
+(Whereas `sudo pipx upgrade xklb && sudo pipx reinstall xklb` also works, but is slower and inefficient.)
+
 You can verify that yt-dlp was upgraded to the [latest release](https://github.com/yt-dlp/yt-dlp/releases):
 
 `/root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
