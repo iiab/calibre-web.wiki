@@ -57,7 +57,7 @@ MPEG | Not yet tested | Not yet tested | Not yet tested
 
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. 
 
-#### Download online media
+#### Download Online Media
 
 For the moment, we only support YouTube.  A button for downloading videos is displayed if the user's role allows it.  The need is for something like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) to import videos and their metadata.
 
@@ -71,7 +71,7 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
 
-### xklb and yt-dlp back-end integration
+### xklb and yt-dlp Back-end Integration
 
 In a dev branch for now:
 
