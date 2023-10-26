@@ -93,3 +93,20 @@ Finally, you can verify that yt-dlp was upgraded to the [latest release](https:/
 `sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
 
 This should correspond to the yt_dlp version specified by xklb's [pdm.lock around lines 2582-2583](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2620-L2636) (e.g. yt_dlp version `2013.10.13` as of [2023-10-24](https://github.com/chapmanjacobd/library/blob/5e75c19ea998d2e7c105491a0b2657a98be3b6d6/pdm.lock#L2620-L2636)).
+
+### How do I check logs?
+
+For now:
+
+- `/var/log/calibre-log`
+- `/var/log/yb.log`
+- Run `journalctl -u calibre-web`
+- See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
+- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
+
+### What /tmp folders are used?
+
+For now:
+
+- `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] intially?
+- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
