@@ -113,4 +113,4 @@ For now:
 
 ### Install
 
-Install instructions are quite ready as of 2023-10-26, but will appear soon.  An outline is here: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
+Install instructions are not quite ready as of 2023-10-26, but will appear soon.  An outline is here: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
