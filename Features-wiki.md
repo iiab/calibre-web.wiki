@@ -1,4 +1,4 @@
-[Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an exceptional tool based on [Calibre](https://calibre-ebook.com/) (initial release 2006) for organizing, converting, reading and listening to e-books.  This version of Calibre-Web is being modified for [Internet-in-a-Box](https://internet-in-a-box.org/) to not only allow you to manage your digital books — but also your favorite videos, audiocasts and images — all from an intuitive interface.
+[Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an exceptional tool based on [Calibre](https://calibre-ebook.com/) (initial release 2006) for organizing, converting, reading and listening to e-books.  This is being modified for [Internet-in-a-Box](https://internet-in-a-box.org/) to not only allow you to manage your digital books — but also your favorite videos, audiocasts and images — all from an intuitive interface.
 
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
@@ -110,3 +110,7 @@ For now:
 
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
+
+### Install
+
+Install instructions are quite ready as of 2023-10-26, but will appear soon.  An outline is here: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
