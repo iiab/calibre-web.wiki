@@ -82,7 +82,7 @@ In a dev branch for now:
 
 `sudo pipx install xklb`
 
-If you later upgrade xklb, make sure that its internal dependencies like yt-dlp (sometimes referred to as yt_dlp) are also upgraded:
+If you later upgrade xklb, make sure that its internal dependencies like yt-dlp (yt_dlp with an underscore, in Python contexts) are also upgraded:
 
 `sudo pipx upgrade --include-injected xklb`
 
@@ -92,7 +92,7 @@ Finally, you can verify that yt-dlp was upgraded to the [latest release](https:/
 
 `sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
 
-This should correspond to the yt_dlp version specified by xklb's [pdm.lock around lines 2582-2583](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2620-L2636) (e.g. yt_dlp version `2013.10.13` as of [2023-10-24](https://github.com/chapmanjacobd/library/blob/5e75c19ea998d2e7c105491a0b2657a98be3b6d6/pdm.lock#L2620-L2636)).
+This should correspond to the yt-dlp version specified by xklb's [pdm.lock around lines 2582-2583](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2620-L2636) (e.g. yt-dlp version `2013.10.13` as of [2023-10-24](https://github.com/chapmanjacobd/library/blob/5e75c19ea998d2e7c105491a0b2657a98be3b6d6/pdm.lock#L2620-L2636)).
 
 ### How do I check logs?
 
