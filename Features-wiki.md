@@ -143,7 +143,7 @@ As of 2023-11-01, [Multipass](https://multipass.run/install) is the easiest way 
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to uncover the name of the just-created VM.
 
-4) IIAB and this version of Calibre-Web are now beginning to install (within the VM!)  This takes about 15 minutes typically.  OPTIONALLY, if you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run commands like:
+4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  OPTIONALLY, if you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run commands like:
 
    ```
    sudo su -
@@ -157,6 +157,10 @@ As of 2023-11-01, [Multipass](https://multipass.run/install) is the easiest way 
 
 5) After software install is complete, open a browser and visit http://box/books
 
-You may want to change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command mentioned just above!
+   You may want to change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command mentioned just above!
+
+6) Try it out!
+
+   Get to know Calibre-Web using [IIAB Tips!](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme)
 
 Background/earlier instructions: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
