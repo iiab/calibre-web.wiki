@@ -157,14 +157,14 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
    sudo su -
    pgrep iiab -a
    iiab-apps-to-be-installed
-   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out!
-   ls -lt /etc/iiab/install-flags    # Look for iiab-complete (that confirms software install is complete!)
+   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out.
+   ls -lt /etc/iiab/install-flags    # Look for iiab-complete (which confirms software install is complete).
    iiab-summary
    ```
 
 5) After software install is confirmed complete, open a browser and visit http://box/books
 
-   (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above!)
+   (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above.)
 
 6) Try it out!
 
