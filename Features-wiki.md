@@ -107,4 +107,56 @@ For now:
 
 ### Install
 
-Install instructions are not quite ready as of 2023-10-26, but will appear soon.  An outline is here: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
+As of 2023-11-01, [Multipass](https://multipass.run/install) is the easiest way to install everything!
+
+1) Create a file called `omg.yml` and copy/paste the following cloud-init script into that file:
+
+   ```
+   runcmd:
+     - apt update
+     - export DEBIAN_FRONTEND=noninteractive
+     - apt install libcairo2-dev libgirepository1.0-dev libexiv2-dev libgexiv2-dev python3-dev -y
+     - mkdir /etc/iiab
+     - |
+       cat >> /etc/iiab/local_vars.yml <<EOF
+       calibreweb_install: True
+       calibreweb_enabled: True
+       calibreweb_repo_url: https://github.com/iiab/calibre-web
+       calibreweb_version: master
+       kalite_install: False
+       kalite_enabled: False
+       kiwix_install: False
+       kiwix_enabled: False
+       osm_vector_maps_install: False
+       awstats_install: False
+       awstats_enabled: False
+       matomo_install: False
+       matomo_enabled: False
+       captiveportal_install: False
+       admin_console_install: False
+       admin_console_enabled: False
+       EOF
+     - curl iiab.io/risky.txt | bash &
+   ```
+
+2) Install everything by running: `multipass launch --cloud-init omg.yml`
+
+3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to uncover the name of the just-created VM.
+
+4) IIAB and this version of Calibre-Web are now beginning to install (within the VM!)  This takes about 15 minutes typically.  OPTIONALLY, if you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run commands like:
+
+   ```
+   sudo su -
+   pgrep iiab -a
+   iiab-apps-to-be-installed
+   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils!
+   <Ctrl-c>
+   ls -lt /etc/iiab/install-flags    # Look for iiab-complete (that confirms software install is complete !)
+   iiab-summary
+   ```
+
+5) After software install is complete, open a browser and visit http://box/books
+
+You may want to change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command mentioned just above!
+
+Background/earlier instructions: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
