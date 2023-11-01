@@ -107,7 +107,9 @@ For now:
 
 ### Install
 
-As of 2023-11-01, [Multipass](https://multipass.run/install) is the easiest way to install everything!
+As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way to install everything!
+
+0) Install [Multipass](https://multipass.run/install) onto Linux, Windows or macOS.
 
 1) Create a file called `omg.yml` and copy/paste the following cloud-init script into that file:
 
