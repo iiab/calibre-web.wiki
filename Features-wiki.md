@@ -152,7 +152,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
    pgrep iiab -a
    iiab-apps-to-be-installed
    tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out!
-   ls -lt /etc/iiab/install-flags    # Look for iiab-complete (that confirms software install is complete !)
+   ls -lt /etc/iiab/install-flags    # Look for iiab-complete (that confirms software install is complete!)
    iiab-summary
    ```
 
