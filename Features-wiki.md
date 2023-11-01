@@ -168,6 +168,6 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
 6) Try it out!
 
-   _Get to know Calibre-Web using [IIAB Tips.](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme)_
+   _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
 Background/earlier instructions: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
