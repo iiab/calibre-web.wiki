@@ -53,7 +53,7 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 #### Download Online Media
 
-For the moment, we only support downloading from YouTube.  After you log into Calibre-Web (at http://box/books) a Download is displayed near the top of the page, if your Calibre-Web user's role allows for it.  This works a bit like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html), directly importing videos and their metadata.
+For the moment, we only support downloading from YouTube.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html), allowing you to directly import the educational videos (and their metadata) that your students need.
 
 Important metadata associated with every downloaded video/playlist/channel should be retained automatically, for teachers/students and all.
 
