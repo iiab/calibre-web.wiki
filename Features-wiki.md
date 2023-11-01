@@ -43,7 +43,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 **Audio Formats:**
 
-[Provide link/context for audiobook/podcast/music norms at minimum, mentioning those [removing {ogg,wav} support for MP3](https://github.com/canonical/lxd/pull/12383) ?]
+[Provide link/context for audiobook/podcast/music browser norms, mentioning those [removing {ogg,wav} support for MP3](https://github.com/canonical/lxd/pull/12383) ?]
 
 **eBook Formats:**
 
