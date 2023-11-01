@@ -111,7 +111,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
 0) Install [Multipass](https://multipass.run/install) onto Linux, Windows or macOS.
 
-1) Create a file called `omg.yml` and copy/paste the following cloud-init script into that file:
+1) Create a file called `omg.yml` and copy/paste the following [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script into that file:
 
    ```
    runcmd:
@@ -143,7 +143,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
 2) Install everything by running: `multipass launch --cloud-init omg.yml`
 
-3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to uncover the name of the just-created VM.
+3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to remind yourself of the VM's name.
 
 4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  OPTIONALLY, if you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run commands like:
 
@@ -151,8 +151,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
    sudo su -
    pgrep iiab -a
    iiab-apps-to-be-installed
-   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils!
-   <Ctrl-c>
+   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out!
    ls -lt /etc/iiab/install-flags    # Look for iiab-complete (that confirms software install is complete !)
    iiab-summary
    ```
