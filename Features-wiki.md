@@ -22,14 +22,8 @@ Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_
 |--------------|--------|----------|------
 MP4 | Supported | Supported | Supported
 WEBM | Supported | Supported | Supported
-AVI | Not yet tested | Not yet tested | Not yet tested
-MKV | Not supported | Not supported | Not supported
-M4V | Not yet tested | Not yet tested | Not yet tested
-MPG | Not yet tested | Not yet tested | Not yet tested
-MPEG | Not yet tested | Not yet tested | Not yet tested
-OGV | Not yet tested | Not yet tested | Not yet tested
 ... | ... | ... | ...
-Some video formats (MKV...) will not be able to play via the browser due to lack of native support or missing codecs. This is up to the user to circumvent this issue using plugins.
+Some video formats (MKV, AVI...) will not be able to play via the browser due to lack of native support or missing codecs, so we don't support them. This is up to the user to circumvent this issue.
 
 We recommend and prefer MP4 or WebM, as these can be played without hassle in most all browsers.
 
@@ -41,11 +35,10 @@ JPG | Supported | Supported | Supported
 JPEG | Supported | Supported | Supported
 PNG | Supported | Not yet supported | Not yet supported
 GIF | Not yet tested | Not yet tested | Not yet tested
-MPEG | Not yet tested | Not yet tested | Not yet tested
 [SVG](https://github.com/openzim/python-scraperlib/issues/113) | Not yet tested | Not yet tested | Not yet tested
-MPEG | Not yet tested | Not yet tested | Not yet tested
+MPEG | Not yet tested | Not yet tested | Not ye
 WEBP | Not yet tested | Not yet tested | Not yet tested
-MPEG | Not yet tested | Not yet tested | Not yet tested
+
 
 **Audio Formats:**
 
