@@ -24,9 +24,9 @@ MP4 | Supported | Supported | Supported
 WEBM | Supported | Supported | Supported
 ... | ... | ... | ... 
 
-Some video formats (MKV, AVI...) will not be able to play via the browser due to lack of native support or missing codecs, so we don't support them. This is up to the user to circumvent this issue.
+As of Q4 2023, rarely used video formats (e.g. MKV, AVI... ?) are increasingly being [removed from browsers](https://phoronix.com/news/Mozilla-Eyes-Dropping-Theora).  We too follow these norms.
 
-We recommend and prefer MP4 or WebM, as these can be played without hassle in most all browsers.
+In short for video, we strongly recommend MP4 or WebM in most all cases, as these can be played without hassle in most all browsers.
 
 **Image formats:**
 
