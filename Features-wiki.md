@@ -94,10 +94,9 @@ This should correspond to the yt-dlp version specified by xklb's [pdm.lock aroun
 
 Likewise, your xklb version can be verified using either of these 2 ways:
 
-```
-sudo pipx list | grep xklb
-sudo /root/.local/pipx/venvs/xklb/bin/lb --version
-```
+`sudo pipx list | grep xklb`
+
+`sudo /root/.local/pipx/venvs/xklb/bin/lb --version`
 
 ### How do I check logs?
 
