@@ -82,6 +82,10 @@ If you later upgrade xklb, make sure that its internal dependencies like yt-dlp 
 
 (Whereas `sudo pipx upgrade xklb && sudo pipx reinstall xklb` also works, but is slower and inefficient.)
 
+Optional-but-quick test of xklb:
+
+`/root/.local/pipx/venvs/xklb/bin/lb tubeadd test.db https://youtu.be/6GI0zANA3S4`
+
 Finally, you can verify that yt-dlp was upgraded to the [latest release](https://github.com/yt-dlp/yt-dlp/releases):
 
 `sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
