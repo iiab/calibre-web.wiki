@@ -86,17 +86,17 @@ Optional-but-quick test of xklb:
 
 `/root/.local/pipx/venvs/xklb/bin/lb tubeadd test.db https://youtu.be/6GI0zANA3S4`
 
-Finally, you can verify that yt-dlp was upgraded to the [latest release](https://github.com/yt-dlp/yt-dlp/releases):
+Finally, you can verify that the underlying yt-dlp was upgraded to the [latest release](https://github.com/yt-dlp/yt-dlp/releases):
 
 `sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
 
 This should correspond to the yt-dlp version specified by xklb's [pdm.lock around lines 2620-2636](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2620-L2636) (e.g. yt-dlp version `2013.10.13` as of [2023-10-24](https://github.com/chapmanjacobd/library/blob/5e75c19ea998d2e7c105491a0b2657a98be3b6d6/pdm.lock#L2620-L2636)).
 
-Likewise, your xklb version can be verified as follows:
+Likewise, your xklb version can be verified using of these 2 ways:
 
 ```
+sudo pipx list | grep xklb
 sudo /root/.local/pipx/venvs/xklb/bin/lb --version
-pipx list | grep xklb
 ```
 
 ### How do I check logs?
