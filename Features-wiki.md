@@ -98,7 +98,7 @@ Likewise, your xklb version number can be verified:
 
 `sudo /root/.local/pipx/venvs/xklb/bin/lb --version`
 
-### Integration of yt-dlp Wrapper in Calibre-Web
+### Integration of xklb in Calibre-Web
 
 Xklb is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. The integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
