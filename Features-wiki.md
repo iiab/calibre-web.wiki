@@ -100,9 +100,7 @@ Likewise, your xklb version number can be verified:
 
 Certainly! Below is an explainer for the documentation detailing the integration of an external yt-dlp wrapper in Calibre-Web, focusing on creating a media database, updating the database upon download requests, and implementing custom code to extract information and move files to the Calibre library directory:
 
----
-
-### Integration of yt-dlp Wrapper in Calibre-Web: Documentation Overview
+### Integration of yt-dlp Wrapper in Calibre-Web
 
 #### Introduction
 Xklb is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. The integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
@@ -120,7 +118,7 @@ the integration enables automatic updating of the database. This update process 
 #### 3. Implementing Custom Code for Information Extraction and File Management
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`)
 
-**Key Components of editbooks.py and download.py:**
+###Key Components of editbooks.py and download.py###
 - 
 
 
