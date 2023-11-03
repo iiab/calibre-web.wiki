@@ -102,7 +102,6 @@ Certainly! Below is an explainer for the documentation detailing the integration
 
 ### Integration of yt-dlp Wrapper in Calibre-Web
 
-#### Introduction
 Xklb is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. The integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
