@@ -69,8 +69,8 @@ The challenge is not so much downloading of video(s) themselves, but rather how 
 
 In a dev branch for now:
 
-- Support online video download: [PR deldesir/calibre-web#27](https://github.com/deldesir/calibre-web/pull/27)
-- Fix url validation and author name: [PR deldesir/calibre-web#28](https://github.com/deldesir/calibre-web/pull/28)
+- Support online video download: [PR deldesir/calibre-web-old#27](https://github.com/deldesir/calibre-web-old/pull/27)
+- Fix url validation and author name: [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28)
 
 [xklb](https://github.com/chapmanjacobd/library) needs to be installed for things like PR #27 above — as a back-end to handle videos / media from YouTube etc:
 
@@ -201,4 +201,4 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
    _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
-Background/earlier instructions: https://github.com/deldesir/calibre-web/pull/12#issuecomment-1648625517
+Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517
