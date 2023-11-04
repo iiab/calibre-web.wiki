@@ -148,7 +148,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
    runcmd:
      - mkdir /etc/iiab
      - |
-       cat >> /etc/iiab/local_vars.yml <<EOF
+       cat >> /etc/iiab/local_vars.yml << EOF
        calibreweb_install: True
        calibreweb_enabled: True
        calibreweb_repo_url: https://github.com/iiab/calibre-web
