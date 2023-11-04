@@ -146,9 +146,6 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
    ```
    runcmd:
-     - apt update
-     - export DEBIAN_FRONTEND=noninteractive
-     - apt install libcairo2-dev libgirepository1.0-dev libexiv2-dev libgexiv2-dev python3-dev -y
      - mkdir /etc/iiab
      - |
        cat >> /etc/iiab/local_vars.yml <<EOF
