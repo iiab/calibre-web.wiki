@@ -115,8 +115,8 @@ the integration enables automatic updating of the database. This update process 
 #### 3. Implementing Custom Code for Information Extraction and File Management
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`)
 
-###Key Components of editbooks.py and download.py###
-- 
+### Key Components of editbooks.py and download.py
+When a user initiate a download, a task is triggered calling xklb in background. This task is set up in download.py and called from within editbooks.py.
 
 
 ### How do I check logs?
