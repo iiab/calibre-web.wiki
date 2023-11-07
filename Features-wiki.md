@@ -120,6 +120,10 @@ The integration allows users to implement custom code to extract specific inform
 ### Key Components of editbooks.py and download.py
 When a user initiates a download, a task is triggered calling xklb in background. This task is set up in download.py and called from within editbooks.py.
 
+### Two evolving efforts as of 2023-11-07
+
+- [Use [Calibre-Web's] existing job queuing system for downloads (#9)](https://github.com/iiab/calibre-web/issues/9)
+- [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
 
 ### How do I check logs?
 
