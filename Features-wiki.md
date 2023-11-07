@@ -49,7 +49,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context around modern & evolving norms!]
 
-N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails is being planned. 
+N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFMPEG is being planned. 
 
 #### Download Online Media
 
