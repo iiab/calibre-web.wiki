@@ -175,6 +175,7 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
    ```
    runcmd:
+     - pipx install xklb
      - mkdir /etc/iiab
      - |
        cat >> /etc/iiab/local_vars.yml << EOF
