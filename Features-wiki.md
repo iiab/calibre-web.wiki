@@ -84,6 +84,8 @@ The integration of xklb and yt-dlp provides a robust back-end solution for downl
 To install them both (xklb and yt-dlp) run:
 
 ```bash
+apt update
+apt install pipx -y
 sudo pipx install xklb
 ```
 
