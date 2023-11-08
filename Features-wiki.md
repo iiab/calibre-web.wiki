@@ -66,39 +66,57 @@ The [xklb](https://github.com/chapmanjacobd/library/) command-line application (
 - Update or supplement `/library/calibre-web/metadata.db` with critical missing table(s) / field(s) like duration, size, views...
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
+Certainly, here is the enhanced text formatted in Markdown suitable for a wiki:
+
 
 ### xklb and yt-dlp Back-end Integration
 
-In a dev branch for now:
+The integration of xklb and yt-dlp provides a robust back-end solution for handling online video downloads and addressing various fixes. 
 
-- Support online video download: [PR deldesir/calibre-web-old#27](https://github.com/deldesir/calibre-web-old/pull/27)
-- Fix url validation and author name: [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28)
+- **Online Video Download Support:** Implemented in [PR iiab/calibre-web#6](https://github.com/iiab/calibre-web/pull/6)
+- **Fixes for URL Validation and Author Name:** Resolved in [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28)
+- **Download task:** Improved in [PR iiab/calibre/web#18](https://github.com/iiab/calibre-web/pull/18)
+[xklb](https://github.com/chapmanjacobd/library) is a crucial component that should be installed to manage operations like those in PR #27.
 
-[xklb](https://github.com/chapmanjacobd/library) needs to be installed for things like PR #27 above — as a back-end to handle videos / media from YouTube etc:
+```bash
+sudo pipx install xklb
+```
 
-`sudo pipx install xklb`
+When upgrading xklb, ensure its internal dependencies, such as yt-dlp, are also updated:
 
-If you later upgrade xklb, make sure that its internal dependencies like yt-dlp (yt_dlp with an underscore, in Python contexts) are also upgraded:
+```bash
+sudo pipx upgrade --include-injected xklb
+```
 
-`sudo pipx upgrade --include-injected xklb`
+Please note, an alternate method for upgrading xklb exists, but it might be slower and less efficient:
 
-(Whereas `sudo pipx upgrade xklb && sudo pipx reinstall xklb` also works, but is slower and inefficient.)
+```bash
+sudo pipx upgrade xklb && sudo pipx reinstall xklb
+```
 
-Optional-but-quick test of xklb:
+For a quick test of xklb functionality:
 
-`sudo /root/.local/pipx/venvs/xklb/bin/lb tubeadd test.db https://youtu.be/6GI0zANA3S4`
+```bash
+sudo /root/.local/pipx/venvs/xklb/bin/lb tubeadd test.db https://youtu.be/6GI0zANA3S4
+```
 
-Finally, you can verify that the underlying yt-dlp was upgraded to the [latest release](https://github.com/yt-dlp/yt-dlp/releases):
+Ensure yt-dlp is updated to the latest release:
 
-`sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version`
+```bash
+sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version
+```
 
-This should correspond to the yt-dlp version specified by xklb's [pdm.lock around lines 2270-2286](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2270-L2286) (e.g. yt-dlp version `2013.10.13` as of [2023-11-02](https://github.com/chapmanjacobd/library/blob/24e9cd618560265b0efb1da37a39ff7f6ea7e6d0/pdm.lock#L2270-L2286)).
+Check the yt-dlp version as specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2270-L2286), for example, yt-dlp version `2013.10.13` as of [November 2, 2023](https://github.com/chapmanjacobd/library/blob/24e9cd618560265b0efb1da37a39ff7f6ea7e6d0/pdm.lock#L2270-L2286).
 
-Likewise, your xklb version number can be verified:
+To verify the xklb version:
 
-`sudo pipx list | grep xklb`
+```bash
+sudo pipx list | grep xklb
+sudo /root/.local/pipx/venvs/xklb/bin/lb --version
+```
 
-`sudo /root/.local/pipx/venvs/xklb/bin/lb --version`
+This integration ensures a streamlined back-end for handling media from sources like YouTube, validating URLs, and enhancing functionalities within the calibre-web-old project.
+
 
 ### Integration of xklb in Calibre-Web
 
