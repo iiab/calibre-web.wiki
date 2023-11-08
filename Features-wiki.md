@@ -84,9 +84,11 @@ The integration of xklb and yt-dlp provides a robust back-end solution for downl
 To install them both (xklb and yt-dlp) run:
 
 ```bash
-sudo apt update
-sudo apt install pipx -y
-sudo pipx install xklb
+sudo su -
+apt update
+apt install pipx -y
+pipx install xklb
+pipx ensurepath
 ```
 
 🍒 GURU TIPS 🍒
@@ -94,26 +96,26 @@ sudo pipx install xklb
 For a quick test of xklb functionality:
 
 ```bash
-sudo /root/.local/pipx/venvs/xklb/bin/lb tubeadd test.db https://youtu.be/6GI0zANA3S4
+lb tubeadd test.db https://youtu.be/6GI0zANA3S4
 ```
 
 If you upgrade xklb, ensure that its internal dependencies (such as yt-dlp) are also updated:
 
 ```bash
-sudo pipx upgrade --include-injected xklb
+pipx upgrade --include-injected xklb
 ```
 
 An alternate (slower) method to upgrade xklb:
 
 ```bash
-sudo pipx upgrade xklb && sudo pipx reinstall xklb
+pipx upgrade xklb && pipx reinstall xklb
 ```
 
 To check xklb version:
 
 ```bash
-sudo pipx list | grep xklb
-sudo /root/.local/pipx/venvs/xklb/bin/lb --version
+lb --version
+pipx list | grep xklb
 ```
 
 To check yt-dlp version:
@@ -180,6 +182,7 @@ As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way t
      - apt update
      - apt install pipx -y
      - pipx install xklb
+     - pipx ensurepath
      - mkdir /etc/iiab
      - |
        cat >> /etc/iiab/local_vars.yml << EOF
