@@ -175,6 +175,8 @@ As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way t
 
    ```
    runcmd:
+     - apt update
+     - apt install pipx -y
      - pipx install xklb
      - mkdir /etc/iiab
      - |
