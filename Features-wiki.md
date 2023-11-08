@@ -167,7 +167,7 @@ For now:
 
 ### Install
 
-As of 2023-11-01, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass](https://multipass.run/install) onto Linux, Windows or macOS.
 
