@@ -53,7 +53,7 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 #### Download Online Media
 
-We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html), allowing you to directly import the educational videos (and their metadata) that your students need.
+We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
 Important metadata associated with every downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
