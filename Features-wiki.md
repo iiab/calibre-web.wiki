@@ -103,7 +103,7 @@ If you upgrade xklb, ensure that its internal dependencies (such as yt-dlp) are 
 sudo pipx upgrade --include-injected xklb
 ```
 
-An alternate method for upgrading xklb also exists, but is slower:
+An alternate (slower) method to upgrade xklb:
 
 ```bash
 sudo pipx upgrade xklb && sudo pipx reinstall xklb
