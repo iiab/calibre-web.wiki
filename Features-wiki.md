@@ -93,6 +93,12 @@ pipx ensurepath
 
 🍒 GURU TIPS 🍒
 
+Instead of the above 2 lines, this can also work if other CLI users truly need access:
+
+```bash
+PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install xklb
+```
+
 For a quick test of xklb functionality:
 
 ```bash
