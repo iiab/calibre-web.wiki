@@ -159,22 +159,6 @@ When a user initiates a download, a task is triggered calling xklb in background
 - [Use [Calibre-Web's] existing job queuing system for downloads (#9)](https://github.com/iiab/calibre-web/issues/9)
 - [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
 
-### How do I check logs?
-
-For now:
-
-- `/var/log/calibre-log`
-- `/var/log/yb.log`
-- Run `journalctl -u calibre-web`
-- See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
-- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
-
-### What /tmp folders are used?
-
-For now:
-
-- `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
-- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
 
 ### Install
 
@@ -244,3 +228,27 @@ As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way t
    _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
 Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517
+
+
+## Troubleshooting
+
+If (EXPLAIN WHAT EXACT KINDS OF SITUATIONS!) then open your browser's console by pressing **F12** (or `CTRL` + `SHIFT` + `J`, or `⌘` + `OPTION` + `J`) and then click **Console**.
+
+Please post a screenshot of BOTH (1) what is not working, and (2) console's error messages — after you click **New issue** at: https://github.com/iiab/calibre-web/issues
+
+### How do I check logs?
+
+For now:
+
+- `/var/log/calibre-log`
+- `/var/log/yb.log`
+- Run `journalctl -u calibre-web`
+- See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
+- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
+
+### What /tmp folders are used?
+
+For now:
+
+- `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
+- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
