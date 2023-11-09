@@ -75,8 +75,8 @@ Certainly, here is the enhanced text formatted in Markdown suitable for a wiki:
 
 The integration of xklb and yt-dlp provides a robust back-end solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
 
-- **Online Video Download Support:** Implemented in [PR #6](https://github.com/iiab/calibre-web/pull/6) and described in [#7](https://github.com/iiab/calibre-web/issues/7)
-- **Download task:** Improved in [PR #18](https://github.com/iiab/calibre-web/pull/18)
+- **Online Video Download Support:** Described in [#7](https://github.com/iiab/calibre-web/issues/7), and implemented by [PR #6](https://github.com/iiab/calibre-web/pull/6).
+- **Download Tasks Tracking:** Described in [#8](https://github.com/iiab/calibre-web/issues/8), implemented by [PR #10](https://github.com/iiab/calibre-web/pull/10), and improved with [PR #18](https://github.com/iiab/calibre-web/pull/18).
 
 <!-- Support online video download: [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/27) -->
 <!-- **Fixes for URL Validation and Author Name:** Resolved in [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28) -->
