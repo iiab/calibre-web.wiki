@@ -160,7 +160,7 @@ When a user initiates a download, a task is triggered calling xklb in background
 - [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
 
 
-### Install
+## Install
 
 As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
