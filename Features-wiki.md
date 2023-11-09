@@ -232,7 +232,9 @@ Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pul
 
 ## Troubleshooting
 
-If (EXPLAIN WHAT EXACT KINDS OF SITUATIONS!) then open your browser's console by pressing **F12** (or `CTRL` + `SHIFT` + `J`, or `⌘` + `OPTION` + `J`) and then click **Console**.
+In cases where specific functions or features within Calibre-Web do not work as expected, for instance, experiencing learning media downloads failures, do as explained below.
+
+Open your browser's console by pressing **F12** (or `CTRL` + `SHIFT` + `J`, or `⌘` + `OPTION` + `J`) and then click **Console**.
 
 Please post a screenshot of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into https://github.com/iiab/calibre-web/issues — Thank You!
 
