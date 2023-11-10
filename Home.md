@@ -238,7 +238,7 @@ If the `Download` button (or similar features) fail for you, in a repeated way:
 
 - Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into https://github.com/iiab/calibre-web/issues.
 
-- You can also inspect Network activity (Network tab) in your browser's console:
+- You can also inspect Network activity, in your browser's console **Network** tab:
     - Look for requests related to the download process.
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
