@@ -236,7 +236,12 @@ If the `Download` button (or similar features) fail for you, in a repeated way:
 
 - Please open your browser's console by pressing **F12** (or `CTRL`+`SHIFT`+`J`, or `⌘`+`OPTION`+`J`) and then click **Console**.
 
-- Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into https://github.com/iiab/calibre-web/issues — Thank You!
+- Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into https://github.com/iiab/calibre-web/issues.
+
+- You can also check for Network Issues:
+  - Ensure that you inspect the traffic in the network tab (easily findable if you are using Firefox
+  - Verify that there are some error codes.
+
 
 ### How do I check logs?
 
