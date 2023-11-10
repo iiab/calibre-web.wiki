@@ -139,8 +139,8 @@ Finally, you can verify that your yt-dlp version corresponds to the version spec
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
-The integration process involves setting up a database within Calibre-Web to store information related to the media content when doing:
-    `lb tubeadd <database> url --verbose`
+The integration process involves setting up a database within Calibre-Web to store information related to the media content when doing
+    `lb tubeadd <database> url --verbose`.
 This database is designed to catalog metadata fields or indices that encompass essential details about the media, such as title, description, duration, and more. The creation of this database is essential for streamlined organization and quick reference of media content.
 
 #### 2. Updating the Database upon Download Requests
@@ -149,7 +149,7 @@ Upon receiving download requests for media files with
 the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data, ensuring that the system remains up-to-date and accurately reflects the current status of the media library within Calibre-Web.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
-The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`)
+The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`).
 
 ### Key Components of editbooks.py and download.py
 When a user initiates a download, a task is triggered calling xklb in background. This task is set up in download.py and called from within editbooks.py.
