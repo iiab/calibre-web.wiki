@@ -136,7 +136,7 @@ Finally, you can verify that your yt-dlp version corresponds to the version spec
 
 ### Integration of xklb in Calibre-Web
 
-Xklb is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. The integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
+**xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
 The integration process involves setting up a database within Calibre-Web to store information related to the media content when doing:
