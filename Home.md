@@ -199,11 +199,11 @@ As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way t
 
 2) Install everything by running:
 
-   `multipass launch 24.04 --cloud-init omg.yml`
+   `multipass launch 24.04 -m 2G --cloud-init omg.yml`
 
    Or if the latest Ubuntu 24.04 LTS pre-release does not work for any reason, please try:
 
-   `multipass launch 22.04 --cloud-init omg.yml`
+   `multipass launch 22.04 -m 2G --cloud-init omg.yml`
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to remind yourself of the VM's name.
 
