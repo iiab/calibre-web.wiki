@@ -172,6 +172,7 @@ As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way t
      - apt install pipx -y
      - pipx install xklb
      - pipx ensurepath
+     - curl https://raw.githubusercontent.com/deldesir/lb-wrapper/main/yb > /usr/local/bin/yb
      - mkdir /etc/iiab
      - |
        cat >> /etc/iiab/local_vars.yml << EOF
