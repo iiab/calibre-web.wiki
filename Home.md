@@ -67,9 +67,6 @@ The [xklb](https://github.com/chapmanjacobd/library/) command-line application (
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
 
-There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube playlist. Additionally, if the collection name is not unique, a suffix is added to distinguish between multiple collections.
-
-Once a bookshelf is created, the downloaded videos are dynamically added to it. This feature ensures that your educational content remains up-to-date and relevant without the need for too much manual intervention.
 
 ### xklb and yt-dlp Back-end Integration
 
