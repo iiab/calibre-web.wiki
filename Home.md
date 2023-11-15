@@ -222,7 +222,7 @@ If the `Download` button (or similar features) fail for you, in a repeated way:
 
 ### How do I check logs?
 
-As of 2023-11-14, for now you need to set (or verify!) these 2 settings BEFORE testing:
+As of 2023-11-14, please set (or verify!) these 2 settings BEFORE testing:
 
 1. Log in to Calibre-Web (e.g. http://box.lan/books) then click **Admin** (by Tasks button, on top) **> Configuration / Edit Basic Configuration > Logfile Configuration**
 2. Set (or verify!) these 2 settings:
