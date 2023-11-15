@@ -233,7 +233,7 @@ As of 2023-11-14, for now you need to set (or verify!) these 2 settings BEFORE t
 For now:
 
 - `/var/log/calibre-log`
-- `/var/log/yb.log`
+- `/var/log/xklb.log`
 - Run `journalctl -u calibre-web`
 - See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
 - See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
