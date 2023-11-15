@@ -40,7 +40,6 @@ GIF | Not yet tested | Not yet tested | Not yet tested
 MPEG | Not yet tested | Not yet tested | Not yet tested
 WEBP | Not yet tested | Not yet tested | Not yet tested
 
-
 **Audio Formats:**
 
 [Provide link/context for audiobook/podcast/music browser norms, mentioning those [removing {ogg,wav} support for MP3](https://github.com/canonical/lxd/pull/12383) ?]
@@ -137,7 +136,6 @@ sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version
 
 Finally, you can verify that your yt-dlp version corresponds to the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2533-L2549), for example yt-dlp version `2013.10.13` as of [November 8, 2023](https://github.com/chapmanjacobd/library/blob/e96edb0a80337bffa316562e719765aeeca55131/pdm.lock#L2533-L2549).
 
-
 ### Integration of xklb in Calibre-Web
 
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
@@ -162,6 +160,8 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 - [Use [Calibre-Web's] existing job queuing system for downloads (#9)](https://github.com/iiab/calibre-web/issues/9)
 - [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
+
+
 ## Install
 
 As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way to install everything!
@@ -197,7 +197,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
    ```
 
 5) After software install is confirmed complete, open a browser and visit http://box/books
-
+///
    (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above.)
 
 6) Try it out!
@@ -219,7 +219,6 @@ If the `Download` button (or similar features) fail for you, in a repeated way:
     - Look for requests related to the download process.
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
-
 
 ### How do I check logs?
 
