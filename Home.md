@@ -166,38 +166,11 @@ As of 2023-11-08, the Multipass virtual machine (VM) system is the easiest way t
 
 0) Install [Multipass](https://multipass.run/install) onto Linux, Windows or macOS.
 
-1) Create a file called `omg.yml` and copy/paste the following [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script into that file:
+1) If you're on Linux, run: `curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml`
 
-   ```
-   runcmd:
-     - apt update
-     - apt install pipx -y
-     - pipx install xklb
-     - ln -s /root/.local/bin/lb /usr/local/bin/lb
-     - curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/lb-wrapper > /usr/local/bin/lb-wrapper
-     - chmod a+x /usr/local/bin/lb-wrapper
-     - mkdir /etc/iiab
-     - |
-       cat >> /etc/iiab/local_vars.yml << EOF
-       calibreweb_install: True
-       calibreweb_enabled: True
-       calibreweb_repo_url: https://github.com/iiab/calibre-web
-       calibreweb_version: master
-       kalite_install: False
-       kalite_enabled: False
-       kiwix_install: False
-       kiwix_enabled: False
-       osm_vector_maps_install: False
-       awstats_install: False
-       awstats_enabled: False
-       matomo_install: False
-       matomo_enabled: False
-       captiveportal_install: False
-       admin_console_install: False
-       admin_console_enabled: False
-       EOF
-     - curl iiab.io/risky.txt | bash &
-   ```
+   Or if you're on Windows or macOS, create a file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
+
+<!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
 2) Install everything by running:
 
