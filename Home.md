@@ -67,9 +67,11 @@ The [xklb](https://github.com/chapmanjacobd/library/) command-line application (
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
 
-There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
+If you after clicking "Download to IIAB" you specify the URL for a YouTube channel or playlist, a Calibre-Web bookshelf will be auto-created the store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time.
 
-Once a bookshelf is created, the downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention.
+<!-- There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube channel or playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
+
+After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
 
 ### xklb and yt-dlp Back-end Integration
 
