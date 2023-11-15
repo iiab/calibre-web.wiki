@@ -166,7 +166,7 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
-0) Install [Multipass](https://multipass.run/install) onto Linux, Windows or macOS.
+0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
 1) If you're on Linux, run: `curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml`
 
@@ -197,7 +197,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
    ```
 
 5) After software install is confirmed complete, open a browser and visit http://box/books
-///
+
    (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above.)
 
 6) Try it out!
