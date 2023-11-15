@@ -55,6 +55,8 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
+If after clicking "Download to IIAB" you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
+
 Important metadata associated with every downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
 <!-- The challenge is not so much downloading of video(s) themselves, but rather how to store associated metadata in (or alongside) Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a great candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows: -->
@@ -66,8 +68,6 @@ The [xklb](https://github.com/chapmanjacobd/library/) command-line application (
 - Update or supplement `/library/calibre-web/metadata.db` with critical missing table(s) / field(s) like duration, size, views...
 
 - Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
-
-If after clicking "Download to IIAB" you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
 
 <!-- There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube channel or playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
 
