@@ -83,7 +83,9 @@ The integration of xklb and yt-dlp provides a robust back-end solution for downl
 <!-- Support online video download: [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/27) -->
 <!-- **Fixes for URL Validation and Author Name:** Resolved in [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28) -->
 
-To install them both (xklb and yt-dlp) run:
+🍒 GURU TIPS 🍒
+
+If you choose to manually install them (xklb and yt-dlp) run:
 
 ```bash
 sudo su -
@@ -93,10 +95,8 @@ pipx install xklb
 ln -s /root/.local/bin/lb /usr/local/bin/lb
 ```
 
-🍒 GURU TIPS 🍒
-
 Instead of the above 2 lines, this can also work:<br>
-(if so, remember to prepend subsequent pipx commands with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
+(but if so, remember to prepend every subsequent pipx commands with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
 
 ```bash
 PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install xklb
