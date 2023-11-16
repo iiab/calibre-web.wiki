@@ -147,7 +147,7 @@ This database is designed to catalog metadata fields or indices that encompass e
 
 #### 2. Updating the Database upon Download Requests
 Upon receiving download requests for media files with 
-    `lb dl <database> --video <url> --extrator-config {"writthumbnail:True"} --verbose`,
+    `lb dl <database> --video <url> --extrator-config {"writethumbnail:True"} --verbose`,
 the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data, ensuring that the system remains up-to-date and accurately reflects the current status of the media library within Calibre-Web.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
