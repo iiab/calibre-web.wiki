@@ -208,6 +208,8 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
    2) Click the "Download to IIAB" button on top, and paste in the URL of a YouTube video (or URL of a very small YouTube channel/playlist).
 
+      _Respect authors and creative people who are publishing learning content for your students.  Contact them directly if you have any doubts!  As with a photocopier, it's your responsibility to learn about what educational fair use is allowed (and is not allowed) in your country._
+
    3) After your download has begun, click the "Tasks" button on top, to monitor your ongoing downloads.
 
    4) Finally, click "Internet in a Box" in the top-left, to explore books/videos as a student.  Check out the "Shelves" (left side of page, near the bottom) if you've downloaded any YouTube channels or playlists.
