@@ -133,7 +133,7 @@ To check yt-dlp version:
 sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version
 ```
 
-Finally, you can verify that your yt-dlp version corresponds to the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2533-L2549), for example yt-dlp version `2013.10.13` as of [November 8, 2023](https://github.com/chapmanjacobd/library/blob/e96edb0a80337bffa316562e719765aeeca55131/pdm.lock#L2533-L2549).
+Finally, you can verify that your yt-dlp version corresponds to the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2533-L2549), for example yt-dlp version `2013.10.13` as of [November 16, 2023](https://github.com/chapmanjacobd/library/blob/e96edb0a80337bffa316562e719765aeeca55131/pdm.lock#L2533-L2549).
 
 ### Integration of xklb in Calibre-Web
 
@@ -153,7 +153,7 @@ the integration enables automatic updating of the database. This update process 
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`).
 
 ### Key Components of editbooks.py and download.py
-When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in [download.py](https://github.com/iiab/calibre-web/blob/master/cps/tasks/download.py), which is [can also be?] called from [editbooks.py](https://github.com/iiab/calibre-web/blob/master/cps/editbooks.py). It is executed through a Python subprocess, using bash script: [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper)
+When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in [download.py](https://github.com/iiab/calibre-web/blob/master/cps/tasks/download.py) which is [can also be?] called from [editbooks.py](https://github.com/iiab/calibre-web/blob/master/cps/editbooks.py). It is executed through a Python subprocess, using bash script: [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper)
 
 ### Two evolving efforts as of 2023-11-07
 
