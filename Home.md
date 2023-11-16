@@ -212,7 +212,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
    3) After your download has begun, click the "Tasks" button on top, to monitor your ongoing downloads.
 
-      FYI the page will update itself, so you do not need to reload/refresh your browser.
+      FYI the page will update itself, so you don't need to reload/refresh your browser.
 
    4) Finally, click "Internet in a Box" in the top-left, to explore books/videos as a student.  Check out the "Shelves" (left side of page, near the bottom) if you've downloaded any YouTube channels or playlists.
 
