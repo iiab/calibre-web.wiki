@@ -50,7 +50,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
 
-#### Download Online Media
+### Download Online Media
 
 We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
