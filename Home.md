@@ -196,7 +196,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
    iiab-summary
    ```
 
-5) After software install is confirmed complete, open a browser and visit http://box/books
+5) After software install is confirmed complete, open a browser and visit: http://box/books
 
    (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above.)
 
