@@ -201,6 +201,17 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
 6) Try it out!
 
+   1) Click on "Guest" in the top-right to log in:
+
+      Username: `Admin`<br>
+      Password: `changeme`
+
+   2) Click the "Download to IIAB" button on top, and paste in the URL of a YouTube video (or URL of a very small YouTube channel/playlist).
+
+   3) After your download has begun, click the "Tasks" button to monitor your ongoing downloads.
+
+   4) Finally, click "Internet in a Box" in the top-left, to explore books/videos and "Shelves" (bookshelves) as a student.
+
    _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
 Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517
