@@ -52,9 +52,9 @@ N.B. For videos, an image extracted from the video using the FFmpeg library is u
 
 ### Download Online Media
 
-We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a Download button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
+We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
-If after clicking "Download to IIAB" you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
+If after clicking **Download to IIAB** you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
 
 Important metadata associated with every downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
@@ -201,16 +201,16 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
 6) Try it out!
 
-   1) Click on "Guest" in the top-right to log in:
+   1) Click on **Guest** in the top-right to log in:
 
       Username: `Admin`<br>
       Password: `changeme`
 
-   2) Click the "Download to IIAB" button on top, and paste in the URL of a YouTube video (or URL of a very small YouTube channel/playlist).
+   2) Click the **Download to IIAB** button on top, and paste in the URL of a YouTube video (or URL of a very small YouTube channel/playlist).
 
       _Respect authors and creative people who are publishing learning content for your students.  Contact them directly if you have any doubts!  As with a school photocopier, it's your responsibility to learn about what [Educational Fair Use](https://en.wikipedia.org/wiki/Fair_use) is allowed (and is not allowed) in your country._
 
-   3) After your download has begun, click the "Tasks" button on top, to monitor your ongoing downloads.
+   3) After your download has begun, click the **Tasks** button on top, to monitor your ongoing downloads.
 
       FYI the page will update itself, so you don't need to reload/refresh your browser.
 
@@ -223,7 +223,7 @@ Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pul
 
 ## Troubleshooting
 
-If the `Download` button (or similar features) fail for you, in a repeated way:
+If the **Download to IIAB** button (or similar features) fail for you, in a repeated way:
 
 - Please open your browser's console by pressing **F12** (or `CTRL`+`SHIFT`+`J`, or `⌘`+`OPTION`+`J`) and then click **Console**.
 
