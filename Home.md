@@ -217,9 +217,9 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
    4) Finally, click **Internet in a Box** in the top-left, to explore books/videos as a student.  Check out the **Shelves** (left side of page, near the bottom) if you've downloaded any YouTube channels or playlists.
 
-   _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
+      _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
-Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517
+<!-- Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517 -->
 
 
 ## Troubleshooting
