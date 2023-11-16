@@ -189,7 +189,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
    sudo su -
    pgrep iiab -a
    iiab-apps-to-be-installed
-   cat /etc/IIAB/iiab_state.yml
+   cat /etc/iiab/iiab_state.yml
    tail -f /var/log/cloud-init-output.log    # A watched pot never boils, so use <CTRL-C> to break out! 🫖
    tail -f /opt/iiab/iiab/iiab-install.log
    ls -lt /etc/iiab/install-flags    # LOOK FOR "iiab-complete" (which confirms software install is complete)
