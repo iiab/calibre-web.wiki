@@ -95,7 +95,7 @@ ln -s /root/.local/bin/lb /usr/local/bin/lb
 
 🍒 GURU TIPS 🍒
 
-Instead of the above 2 lines, this can also work, if other CLI users truly need access:<br>
+Instead of the above 2 lines, this can also work:<br>
 (if so, remember to prepend subsequent pipx commands with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
 
 ```bash
