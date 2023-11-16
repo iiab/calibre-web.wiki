@@ -208,7 +208,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
    2) Click the "Download to IIAB" button on top, and paste in the URL of a YouTube video (or URL of a very small YouTube channel/playlist).
 
-   3) After your download has begun, click the "Tasks" button to monitor your ongoing downloads.
+   3) After your download has begun, click the "Tasks" button on top, to monitor your ongoing downloads.
 
    4) Finally, click "Internet in a Box" in the top-left, to explore books/videos and "Shelves" (bookshelves) as a student.
 
