@@ -91,7 +91,7 @@ sudo su -
 apt update
 apt install pipx -y
 pipx install xklb
-pipx ensurepath
+ln -s /root/.local/bin/lb /usr/local/bin/lb
 ```
 
 🍒 GURU TIPS 🍒
