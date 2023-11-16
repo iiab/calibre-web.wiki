@@ -85,7 +85,7 @@ The integration of xklb and yt-dlp provides a robust back-end solution for downl
 
 🍒 GURU TIPS 🍒
 
-If you choose to manually install them (xklb and yt-dlp) run:
+If you choose to manually install them (xklb and yt-dlp), simply run:
 
 ```bash
 sudo su -
