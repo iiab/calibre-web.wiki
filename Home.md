@@ -153,7 +153,7 @@ the integration enables automatic updating of the database. This update process 
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`).
 
 ### Key Components of editbooks.py and download.py
-When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in download.py and called from within editbooks.py. It is executed through a Python subprocess, utilizing a bash script located at `/usr/local/bin/yb`. [This bash script](https://github.com/deldesir/lb-wrapper) wraps `xklb` commands, and its existence is crucial for the proper functioning of the integration.
+When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in [download.py](https://github.com/iiab/calibre-web/blob/master/cps/tasks/download.py), which is [can also be?] called from [editbooks.py](https://github.com/iiab/calibre-web/blob/master/cps/editbooks.py). It is executed through a Python subprocess, using bash script: [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper)
 
 ### Two evolving efforts as of 2023-11-07
 
