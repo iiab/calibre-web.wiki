@@ -3,6 +3,7 @@
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
 ### E-books & Audiobooks...
+---
 
 Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
 
