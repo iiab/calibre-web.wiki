@@ -12,13 +12,14 @@ Administrators can customize which Calibre-Web file formats are allowed after lo
 The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable uploads & downloads** in future.)
 
 ### ...plus Videos & Images
+---
 
 In addition to e-book and audiobook file formats, Internet-in-a-Box extends Calibre-Web capabilities by adding support for common video and image formats. The aim is to help you organize learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
 Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails:
 
 **Video formats:**
-
+---
 | Video format | Upload | Playback | Cover
 |--------------|--------|----------|------
 MP4 | Supported | Supported | Supported
@@ -52,6 +53,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
 
 ### Download Online Media
+---
 
 We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
@@ -73,6 +75,7 @@ Update or supplement `/library/calibre-web/metadata.db` with critical missing ta
 After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
 
 ### xklb and yt-dlp Back-end Integration
+---
 
 [xklb](https://github.com/chapmanjacobd/library) must be installed, which will also install [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
@@ -137,6 +140,7 @@ sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version
 Finally, you can verify that your yt-dlp version corresponds to the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2533-L2549), for example yt-dlp version `2013.10.13` as of [November 16, 2023](https://github.com/chapmanjacobd/library/blob/e96edb0a80337bffa316562e719765aeeca55131/pdm.lock#L2533-L2549).
 
 ### Integration of xklb in Calibre-Web
+---
 
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
@@ -154,6 +158,7 @@ the integration enables automatic updating of the database. This update process 
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`).
 
 ### Key Components of editbooks.py and download.py
+---
 When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in [download.py](https://github.com/iiab/calibre-web/blob/master/cps/tasks/download.py) which is [can also be?] called from [editbooks.py](https://github.com/iiab/calibre-web/blob/master/cps/editbooks.py). It is executed through a Python subprocess, using bash script: [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper)
 
 ### Two evolving efforts as of 2023-11-07
@@ -163,6 +168,7 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 
 ## Install
+----
 
 As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
@@ -224,6 +230,7 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
 
 ## Troubleshooting
+---
 
 If the **Download to IIAB** button (or similar features) fail for you, in a repeated way:
 
