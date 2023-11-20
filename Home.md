@@ -187,8 +187,6 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 ## Install
 
----
-
 As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
@@ -250,8 +248,6 @@ As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way t
 
 ## Troubleshooting
 
----
-
 If the **Download to IIAB** button (or similar features) fail for you, in a repeated way:
 
 - Please open your browser's console by pressing **F12** (or `CTRL`+`SHIFT`+`J`, or `⌘`+`OPTION`+`J`) and then click **Console**.
@@ -263,6 +259,7 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
 
+---
 
 ### How do I check logs?
 
