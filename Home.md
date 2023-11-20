@@ -197,7 +197,7 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 - [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
 
 
-## Install
+## :wrench: Installation
 
 As of 2023-11-15, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
