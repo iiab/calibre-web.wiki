@@ -5,14 +5,21 @@
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
 1. [About](#about)
-   1. [E-books & Audiobooks...](#ebooks-&-audiobooks...)
-   2. [...plus Videos & Images](#...plus-video-&-images)
+   1. [E-books & Audiobooks...](#e-books-&-audiobooks)
+   2. [...plus Videos & Images](#plus-videos-&-images)
 2. [Download Online Media](#download-online-media)
-3. [Back-End](#backend)
+3. [Back-End](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
-
+   2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
+   3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
+   4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
 3. [Installation](#wrench-installation)
 4. [Troubleshooting](#troubleshooting)
+   1. [How do I check logs?](#how-do-i-check-logs)
+   2. [What /tmp folders are used?](#what-tmp-folders-are-used)
+
+
+## About
 
 ### E-books & Audiobooks...
 
@@ -94,6 +101,8 @@ Update or supplement `/library/calibre-web/metadata.db` with critical missing ta
 
 After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
 
+
+## :gear: Back-end
 
 ### xklb and yt-dlp Back-end Integration
 
