@@ -5,8 +5,8 @@
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
 1. [About](#about)
-   1. [E-books & Audiobooks...](#e-books-&-audiobooks...)
-   2. [...plus Videos & Images](#...plus-videos-&-images)
+   1. [E-books and Audiobooks](#e-books-and-audiobooks)
+   2. [Videos and Images](#videos-and-images)
 2. [Download Online Media](#download-online-media)
 3. [Back-End](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
@@ -21,7 +21,7 @@
 
 ## About
 
-### E-books & Audiobooks...
+### E-books and Audiobooks
 
 ---
 
@@ -29,10 +29,10 @@ Administrators can customize which Calibre-Web file formats are allowed after lo
 
 🍒 GURU TIP 🍒
 
-The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable uploads & downloads** in future.)
+The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable uploads and downloads** in future.)
 
 
-### ...plus Videos & Images
+### Videos and Images
 
 ---
 
