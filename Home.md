@@ -5,8 +5,8 @@
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
 1. [About](#about)
-   1. [E-books & Audiobooks...](#e-books-&-audiobooks)
-   2. [...plus Videos & Images](#plus-videos-&-images)
+   1. [E-books & Audiobooks...](#e-books-&-audiobooks...)
+   2. [...plus Videos & Images](#...plus-videos-&-images)
 2. [Download Online Media](#download-online-media)
 3. [Back-End](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
