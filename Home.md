@@ -185,7 +185,7 @@ This database is designed to catalog metadata fields or indices that encompass e
 #### 2. Updating the Database upon Download Requests
 Upon receiving download requests for media files with 
     `lb dl <database> --video <url> --prefix <download_directory> --write-thumbnail --format='bestvideo[height<=720]+bestaudio/best[height<=720]' --verbose`
-([PR #48](https://github.com/iiab/calibre-web/pull/48)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
+([PR #54](https://github.com/iiab/calibre-web/pull/54)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory (`/library/calibre-web/`).
