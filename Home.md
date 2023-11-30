@@ -286,21 +286,17 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
 
 ---
 
-As of 2023-11-14, please set (or verify!) these 2 settings BEFORE testing:
-
-1. Log in to Calibre-Web (e.g. http://box.lan/books) then click **Admin** (by Tasks button, on top) **> Configuration / Edit Basic Configuration > Logfile Configuration**
-2. Set (or verify!) these 2 settings:
-   1. Log Level: `DEBUG`
-   2. Location and name of logfile: `/var/log/calibre-web.log`
-
 For now:
 
-- `/var/log/calibre-web.log` (as of 2023-11-15, you must set this in advance, see just above!)
+- `/var/log/calibre-web.log` (tips below, if you want to change this)
 - `/var/log/xklb.log`
 - Run `journalctl -u calibre-web`
 - See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
 - See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
-
+  1. To change Calibre-Web logging, log in to Calibre-Web (e.g. http://box.lan/books) then click **Admin** (by Tasks button, on top) **> Configuration / Edit Basic Configuration > Logfile Configuration**
+  2. Then change these 2 settings:
+     1. Log Level: `DEBUG`
+     2. Location and name of logfile: `/var/log/calibre-web.log`
 
 ### What /tmp folders are used?
 
