@@ -75,7 +75,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context around modern & evolving norms!]
 
-N.B. For videos, an image extracted from the video using the FFmpeg library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
+N.B. For videos, an image extracted from the video using the [FFmpeg](https://ffmpeg.org/) library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
 
 
 ### Download Online Media
@@ -208,7 +208,7 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 ## :wrench: Installation
 
-As of 2023-11-29, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of 2023-12-01, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
