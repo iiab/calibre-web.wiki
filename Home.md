@@ -306,3 +306,14 @@ For now:
 
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
+
+### Tweaking video quality
+
+---
+Based on this [discussion](https://github.com/yt-dlp/yt-dlp/issues/5169), we currently use the following options in /usr/local/bin/lb-wrapper ([PR #60](https://github.com/iiab/calibre-web/pull/60)) to download the best available format that is free (i.e webm), has a resolution of 720p, and has a target bitrate up to 2000 kbps. It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate.
+
+```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality
+
+```--format='best'```: This option specifies the initial format to consider. In this case, it's set to 'best', which tells yt-dlp to initially consider the best available quality for both video and audio.
+
+```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution and target bitrate. It prefers formats with a resolution of 720p (res:720) and a target bitrate up to 2000 kbps (tbr~2000).
