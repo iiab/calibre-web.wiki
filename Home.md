@@ -117,7 +117,7 @@ In the past, we've also considered yt-dlp options like:
 
 ```--format='best'```: This option specifies the initial format to consider. In this case, it's set to 'best', which tells yt-dlp to initially consider the best available quality for both video and audio.
 
-```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution and target bitrate.  It prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, allowing for vertical videos) and a target bitrate approximately 2000 kbps (`tbr~2000`).
+```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution and target bitrate.  It prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, allowing for vertical videos, that are 720 pixels wide) — and a target bitrate approximately 2000 kbps (`tbr~2000`).
 
 
 ## :gear: Back-end
