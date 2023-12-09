@@ -8,7 +8,7 @@
    1. [E-books and Audiobooks](#e-books-and-audiobooks)
    2. [Videos and Images](#videos-and-images)
 2. [Download Online Media](#download-online-media)
-   1. [Tweaking Video Quality](tweaking-video-quality)
+   1. [Tweaking Video Quality](#tweaking-video-quality)
 3. [Back-end](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
