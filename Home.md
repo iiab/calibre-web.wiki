@@ -8,13 +8,14 @@
    1. [E-books and Audiobooks](#e-books-and-audiobooks)
    2. [Videos and Images](#videos-and-images)
 2. [Download Online Media](#download-online-media)
+   1. [Tweaking Video Quality](tweaking-video-quality)
 3. [Back-end](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
    3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
-3. [Installation](#wrench-installation)
-4. [Troubleshooting](#troubleshooting)
+4. [Installation](#wrench-installation)
+5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
 
@@ -78,7 +79,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 N.B. For videos, an image extracted from the video using the [FFmpeg](https://ffmpeg.org/) library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
 
 
-### Download Online Media
+## Download Online Media
 
 ---
 
@@ -100,6 +101,23 @@ Update or supplement `/library/calibre-web/metadata.db` with critical missing ta
 <!-- There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube channel or playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
 
 After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
+
+### Tweaking Video Quality
+
+---
+Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), `/usr/local/bin/lb-wrapper` is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target bitrate 1000 kbit/s.
+
+The goal is make sure videos' whiteboards/blackboards are always readable, while preserving valuable space on SD cards.
+
+<!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
+
+In the past, we've also considered yt-dlp options like:
+
+```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality
+
+```--format='best'```: This option specifies the initial format to consider. In this case, it's set to 'best', which tells yt-dlp to initially consider the best available quality for both video and audio.
+
+```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution and target bitrate. It prefers formats with a resolution of 720p (res:720) and a target bitrate up to 2000 kbps (tbr~2000).
 
 
 ## :gear: Back-end
@@ -306,14 +324,3 @@ For now:
 
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
-
-### Tweaking video quality
-
----
-Based on this [discussion](https://github.com/yt-dlp/yt-dlp/issues/5169), we currently use the following options in /usr/local/bin/lb-wrapper ([PR #60](https://github.com/iiab/calibre-web/pull/60)) to download the best available format that is free (i.e webm), has a resolution of 720p, and has a target bitrate up to 2000 kbps. It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate.
-
-```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality
-
-```--format='best'```: This option specifies the initial format to consider. In this case, it's set to 'best', which tells yt-dlp to initially consider the best available quality for both video and audio.
-
-```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution and target bitrate. It prefers formats with a resolution of 720p (res:720) and a target bitrate up to 2000 kbps (tbr~2000).
