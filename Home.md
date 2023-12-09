@@ -107,7 +107,7 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 ---
 Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), `/usr/local/bin/lb-wrapper` is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
-The goal is make sure learning videos' whiteboards/blackboards are always readable, while preserving valuable space on SD cards.
+The goal is to make sure learning videos' whiteboards/blackboards are always readable — while preserving valuable space on SD cards.
 
 <!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
 
