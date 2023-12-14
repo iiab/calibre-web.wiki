@@ -105,7 +105,7 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 ### Tweaking Video Quality
 
 ---
-Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), `/usr/local/bin/lb-wrapper` is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
+Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
 The goal is to make sure learning videos' whiteboards/blackboards are always readable — while preserving valuable space on SD cards.
 
@@ -113,11 +113,11 @@ The goal is to make sure learning videos' whiteboards/blackboards are always rea
 
 In the past, we've also considered yt-dlp options like:
 
-```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.
+```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.  WARNING: MP4 patents  expired around 2018 (after 20 years) so this flag is quite flawed, regardless of its merits.
 
 ```--format best```: Requests best available quality for both video and audio, which yt-dlp [defines](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#sorting-formats) as `--format-sort lang,quality,res,fps,hdr:12,vcodec:vp9.2,channels,acodec,size,br,asr,proto,ext,hasaud,source,id` as of 2023-12-14.
 
-```--format-sort 'res:720,tbr~2000'```: You can change the criteria for being considered the "best" by using `--format-sort`.  WARNING: This operates very differently whether or not you also include  `--format best` !  This particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and target bitrate secondarily.  First it prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Then it favors viewing bitrates of approximately 2000 kbit/s (`tbr~2000`).
+```--format-sort 'res:720,tbr~2000'```: Using `--format-sort` allows you to change the criteria for being considered the "best" (WARNING: this behaves very differently, based on whether-or-not you also include `--format best` !)  Either way, this particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and TBR bitrate secondarily.  First it prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Specifically: `res:720` prefers larger videos, but no larger than 720p and the smallest video if there are no videos less than 720p.  Finally, this example then favors viewing TBR bitrates of approximately 2000 kbit/s (`tbr~2000`).
 
 
 ## :gear: Back-end
