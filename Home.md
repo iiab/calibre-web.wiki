@@ -113,7 +113,7 @@ The goal is to make sure learning videos' whiteboards/blackboards are always rea
 
 In the past, we've also considered yt-dlp options like:
 
-```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.  WARNING: MP4 patents  expired around 2018 (after 20 years) so this flag is quite flawed, regardless of its merits.
+```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.  WARNING: MP4 patents expired around 2018 (after 20 years) so this flag is quite flawed, regardless of its merits.
 
 ```--format best```: Requests best available quality for both video and audio, which yt-dlp [defines](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#sorting-formats) as `--format-sort lang,quality,res,fps,hdr:12,vcodec:vp9.2,channels,acodec,size,br,asr,proto,ext,hasaud,source,id` as of 2023-12-14.
 
