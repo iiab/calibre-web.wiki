@@ -113,11 +113,11 @@ The goal is to make sure learning videos' whiteboards/blackboards are always rea
 
 In the past, we've also considered yt-dlp options like:
 
-```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality
+```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.
 
-```--format='best'```: This option specifies the initial format to consider. In this case, it's set to 'best', which tells yt-dlp to initially consider the best available quality for both video and audio.
+```--format best```: Requests best available quality for both video and audio, which yt-dlp [defines](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#sorting-formats) as `--format-sort lang,quality,res,fps,hdr:12,vcodec:vp9.2,channels,acodec,size,br,asr,proto,ext,hasaud,source,id` as of 2023-12-14.
 
-```--format-sort='res:720,tbr~2000'```: This option instructs yt-dlp to sort the available formats based on resolution primarily, and target bitrate secondarily.  First it prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Then it favors viewing bitrates of approximately 2000 kbps (`tbr~2000`).
+```--format-sort 'res:720,tbr~2000'```: You can change the criteria for being considered the "best" by using `--format-sort`.  WARNING: This operates very differently whether or not you also include  `--format best` !  This particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and target bitrate secondarily.  First it prefers formats with a resolution similar to 720p (`res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Then it favors viewing bitrates of approximately 2000 kbit/s (`tbr~2000`).
 
 
 ## :gear: Back-end
