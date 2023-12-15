@@ -120,11 +120,13 @@ Aligning codecs is a moving target with no perfect solution (definitely an art m
 
 In the past, we've also considered yt-dlp options like:
 
-```--prefer-free-formats```: Prefer video formats with free containers over non-free ones of same quality.  WARNING: MP4 patents expired around 2018 (after 20 years) so this flag is currently quite flawed, regardless of its original (debatable) merits.
+`--prefer-free-formats`: Prefer video formats with free containers over non-free ones of same quality.  WARNING: MP4 patents expired around 2018 (after 20 years) so this flag is currently quite flawed, regardless of its original (debatable) merits.
 
-```--format best```: Requests best available quality for both video and audio, which yt-dlp [defines](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#sorting-formats) as `--format-sort lang,quality,res,fps,hdr:12,vcodec:vp9.2,channels,acodec,size,br,asr,proto,ext,hasaud,source,id` as of 2023-12-14.
+`--format best`: Requests best available quality for both video and audio, which yt-dlp [defines](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#sorting-formats) as `--format-sort lang,quality,res,fps,hdr:12,vcodec:vp9.2,channels,acodec,size,br,asr,proto,ext,hasaud,source,id` as of 2023-12-14.
 
-```--format-sort 'res:720,tbr~2000'```: Using `--format-sort` allows you to change the criteria for being considered the "best" (WARNING: this behaves very differently, based on whether-or-not you ALSO include `--format best` !)  Either Way: This particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and TBR bitrate secondarily.  Firstly, it prefers formats with a resolution similar to 720p: `res:720` prefers larger videos, but no larger than "720p" — and the smallest video if there are no videos less than "720p" (CLARIFICATION: `res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Secondarily, this example then favors viewing TBR bitrates of approximately 2000 kbit/s (`tbr~2000`).
+`--format-sort 'res:720,tbr~2000'`: Using `--format-sort` allows you to change the criteria for being considered the "best" (WARNING: this behaves very differently, based on whether-or-not you ALSO include `--format best` !)  Either Way: This particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and TBR bitrate secondarily.  Firstly, it prefers formats with a resolution similar to 720p: `res:720` prefers larger videos, but no larger than "720p" — and the smallest video if there are no videos less than "720p" (CLARIFICATION: `res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Secondarily, this example then favors viewing TBR bitrates of approximately 2000 kbit/s (`tbr~2000`).
+
+`--format 'bestvideo[height<=720]+bestaudio/best[height<=720]'`: To understand how this works, see [yt-dlp docs](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection) and their [examples](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection-examples).
 
 
 ## :gear: Back-end
