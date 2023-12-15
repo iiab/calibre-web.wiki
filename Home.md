@@ -106,9 +106,11 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 
 ---
 
-Which video/audio compression should be chosen?
+Which video/audio compression should be chosen?  Our 3 goals are:
 
-Our #1 goal is avoiding **bloated media files** that "sabotage" SD cards, drives, Wi-Fi bandwidth AND personal devices in low-income communities.  Our #2 goal is **vivid learning videos** with non-blurry whiteboards/blackboards, and clear illustrations.  Our #3 goal (for blind users especially) is reasonably **comfortable audio quality!**
+1. Avoid **Bloated Media Files** that "sabotage" SD cards, drives, Wi-Fi bandwidth, personal devices AND civic action (interpersonal/family learning) in low-income communities.
+2. **Vivid Learning Videos** with non-blurry whiteboards/blackboards, clear illustrations, and life-like nature/science visualizations.
+3. For blind users especially, reasonably **Comfortable Audio Quality**.
 
 Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
