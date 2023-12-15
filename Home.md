@@ -106,11 +106,11 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 
 ---
 
-Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
-
 Which video/audio compression should be chosen?
 
 Our #1 goal is preserving valuable space on SD cards in low-income communities.  Our #2 goal is vivid learning videos with non-blurry whiteboards/blackboards, and clear illustrations.  Our #3 goal is reasonably comfortable audio quality!
+
+Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
 <!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
 
@@ -199,16 +199,19 @@ Finally, you can verify that your yt-dlp version roughly corresponds with the ve
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
+
 The integration process involves setting up a database within Calibre-Web to store information related to the media content when doing
     `lb tubeadd <database> url --verbose`.
 This database is designed to catalog metadata fields or indices that encompass essential details about the media, such as title, description, duration, and more. The creation of this database is essential for streamlined organization and quick reference of media content.
 
 #### 2. Updating the Database upon Download Requests
+
 Upon receiving download requests for media files with 
     `lb dl <database> --video <url> --prefix <download_directory> --write-thumbnail --format best --format-sort 'tbr~1000' --verbose`
 ([PR #54](https://github.com/iiab/calibre-web/pull/54), [PR #64](https://github.com/iiab/calibre-web/pull/64)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
+
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory: `/library/calibre-web/`
 
 
