@@ -30,7 +30,7 @@ Administrators can customize which Calibre-Web file formats are allowed after lo
 
 🍒 GURU TIP 🍒
 
-The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable uploads and downloads** in future.)
+The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might possibly be renamed to **Enable adding content** in future.)
 
 
 ### Videos and Images
