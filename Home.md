@@ -114,7 +114,7 @@ Which video/audio compression should be chosen?  Our 3 goals are:
 
 Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
-Aligning codecs a moving target (definitely an art more than a science!)  If you're part of a grassroots community or you are a video/audio professional which concrete suggestions that you've made to work here, please [email](https://internet-in-a-box.org/contributing.html) or [post](https://github.com/iiab/iiab/discussions) to let us know!
+Aligning codecs is a moving target with no perfect solution (definitely an art more than a science, evolving year by year!)  If you're part of a grassroots community or you are a video/audio professional which concrete suggestions that you've made to work here, to contribute to others, please do [email](https://internet-in-a-box.org/contributing.html) or [post](https://github.com/iiab/iiab/discussions) to help in all countries!
 
 <!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
 
