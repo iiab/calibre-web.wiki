@@ -240,7 +240,7 @@ As of 2023-12-01, the Multipass virtual machine (VM) system is the easiest way t
 
    `multipass launch 24.04 -m 2G -d 20G --cloud-init omg.yml`
 
-   Or if the latest Ubuntu 24.04 LTS pre-release does not work for any reason, please try:
+   Or if the latest Ubuntu 24.04 LTS pre-release does not work for any reason, please try the older:
 
    `multipass launch 22.04 -m 2G -d 20G --cloud-init omg.yml`
 
