@@ -72,7 +72,7 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context for audiobook/podcast/music browser norms, mentioning those [removing {ogg,wav} support for MP3](https://github.com/canonical/lxd/pull/12383) ?]
 
-**eBook Formats:**
+**E-book Formats:**
 
 [Provide link/context around modern & evolving norms!]
 
