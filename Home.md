@@ -105,9 +105,10 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 ### Tweaking Video Quality
 
 ---
+
 Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
-The goal is to make sure learning videos' whiteboards/blackboards are always readable — while preserving valuable space on SD cards.
+Which video/audio compression should be chosen?  Our #1 goal is preserving valuable space on SD cards in low-income communities.  Our #2 goal is vivid learning videos with non-blurry whiteboards/blackboards, and clear illustrations.  Our #3 goal is reasonably comfortable audio quality!
 
 <!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
 
