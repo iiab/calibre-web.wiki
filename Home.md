@@ -44,8 +44,6 @@ Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_
 
 **Video formats:**
 
----
-
 | Video format | Upload | Playback | Cover
 |--------------|--------|----------|------
 MP4 | Supported | Supported | Supported
@@ -80,8 +78,6 @@ N.B. For videos, an image extracted from the video using the [FFmpeg](https://ff
 
 
 ## Download Online Media
-
----
 
 We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
@@ -309,8 +305,6 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
     - Look for requests related to the download process.
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
-
----
 
 ### How do I check logs?
 
