@@ -288,7 +288,7 @@ You can try upgrading Calibre-Web to the latest IIAB version, AT YOUR OWN RISK:
 ```
 sudo su -
 cd /usr/local/calibre-web-py3
-git pull
+git pull https://github.com/iiab/calibre-web
 cd /opt/iiab/iiab
 ./runrole --reinstall calibre-web
 ```
