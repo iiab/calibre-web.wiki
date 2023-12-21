@@ -290,6 +290,7 @@ sudo su -
 cd /usr/local/calibre-web-py3
 git pull https://github.com/iiab/calibre-web --no-rebase --no-edit
 cd /opt/iiab/iiab
+git pull
 ./runrole --reinstall calibre-web
 ```
 
