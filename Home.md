@@ -102,7 +102,7 @@ After the bookshelf is created, downloaded videos are dynamically added to it. T
 
 ---
 
-Which video/audio compression should be chosen?  Our 3 goals are:
+Which video/audio compression should be chosen?  [Low-income educators](https://github.com/iiab/calibre-web/issues/58#issuecomment-1841292811) can no longer be ignored, in every country.  So our 3 goals are:
 
 1. Avoid **Bloated Media Files** that "sabotage" SD cards, drives, Wi-Fi bandwidth, personal devices AND civic action (interpersonal/family learning) in low-income communities.
 2. **Vivid Learning Videos** with non-blurry whiteboards/blackboards, clear illustrations, and life-like nature/science visualizations.
