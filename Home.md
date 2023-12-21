@@ -25,8 +25,6 @@
 
 ### E-books and Audiobooks
 
----
-
 Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
 
 🍒 GURU TIP 🍒
@@ -35,8 +33,6 @@ The **Enable uploads** checkbox should already be set, for the Admin account (e.
 
 
 ### Videos and Images
-
----
 
 In addition to e-book and audiobook file formats, Internet-in-a-Box extends Calibre-Web capabilities by adding support for common video and image formats. The aim is to help you organize learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
@@ -99,9 +95,8 @@ Update or supplement `/library/calibre-web/metadata.db` with critical missing ta
 
 After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
 
-### Tweaking Video Quality
 
----
+### Tweaking Video Quality
 
 Which video/audio compression should be chosen?  [Low-income educators](https://github.com/iiab/calibre-web/issues/58#issuecomment-1841292811) can no longer be ignored, in every country.  So our 3 goals are:
 
@@ -129,8 +124,6 @@ In the past, we've also considered yt-dlp options like:
 ## :gear: Back-end
 
 ### xklb and yt-dlp Back-end Integration
-
----
 
 [xklb](https://github.com/chapmanjacobd/library) must be installed, which will also install [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
@@ -197,8 +190,6 @@ Finally, you can verify that your yt-dlp version roughly corresponds with the ve
 
 ### Integration of xklb in Calibre-Web
 
----
-
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
@@ -220,14 +211,10 @@ The integration allows users to implement custom code to extract specific inform
 
 ### Key Components of editbooks.py and download.py
 
----
-
 When a user initiates a download, a task is triggered calling xklb in the background. This task is set up in [download.py](https://github.com/iiab/calibre-web/blob/master/cps/tasks/download.py) which is [can also be?] called from [editbooks.py](https://github.com/iiab/calibre-web/blob/master/cps/editbooks.py). It is executed through a Python subprocess, using bash script: [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper)
 
 
 ### Two evolving efforts as of 2023-11-07
-
----
 
 - [Use [Calibre-Web's] existing job queuing system for downloads (#9)](https://github.com/iiab/calibre-web/issues/9)
 - [Automate bookshelves' creation and population (#11)](https://github.com/iiab/calibre-web/issues/11)
@@ -293,9 +280,8 @@ As of 2023-12-01, the Multipass virtual machine (VM) system is the easiest way t
 
 <!-- Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517 -->
 
-### Upgrading
 
----
+### Upgrading
 
 AT YOUR OWN RISK:
 
@@ -321,9 +307,8 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
 
-### How do I check logs?
 
----
+### How do I check logs?
 
 For now:
 
@@ -337,9 +322,8 @@ For now:
      1. Log Level: `DEBUG`
      2. Location and name of logfile: `/var/log/calibre-web.log`
 
-### What /tmp folders are used?
 
----
+### What /tmp folders are used?
 
 For now:
 
