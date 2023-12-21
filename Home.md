@@ -15,6 +15,7 @@
    3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
 4. [Installation](#wrench-installation)
+   1. [Upgrading](#upgrading)
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
@@ -291,6 +292,20 @@ As of 2023-12-01, the Multipass virtual machine (VM) system is the easiest way t
       _Get to know Calibre-Web using [IIAB Tips](https://github.com/iiab/iiab/tree/master/roles/calibre-web#calibre-web-readme) — more tips will be added very soon, based on [your feedback!](https://github.com/iiab/iiab/discussions)_
 
 <!-- Background/earlier instructions: https://github.com/deldesir/calibre-web-old/pull/12#issuecomment-1648625517 -->
+
+### Upgrading
+
+---
+
+AT YOUR OWN RISK:
+
+```
+sudo su -
+cd /usr/local/calibre-web-py3
+git pull
+cd /opt/iiab/iiab
+./runrole --reinstall calibre-web
+```
 
 
 ## Troubleshooting
