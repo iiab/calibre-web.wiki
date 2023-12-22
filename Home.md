@@ -1,6 +1,6 @@
 # Calibre-Web
 
-_"Build your own YouTube/Vimeo Learning Library using IIAB!"_
+_"Build your own YouTube/Vimeo Learning Library using Internet-in-a-Box!"_
 
 [Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an exceptional tool based on [Calibre](https://calibre-ebook.com/) (initial release 2006) for organizing, converting, reading and listening to e-books.  Starting in 2023, this is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow you to collect and organize digital books — but also the learning videos, audiocasts and images most needed by your community or family — all thanks to Calibre-Web's familiar and intuitive interface!
 
