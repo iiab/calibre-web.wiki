@@ -283,7 +283,9 @@ As of 2023-12-01, the Multipass virtual machine (VM) system is the easiest way t
 
 ### Upgrading
 
-You can try upgrading Calibre-Web to the latest IIAB version, AT YOUR OWN RISK:
+Do you have an Internet-in-a-Box with any version of Calibre-Web already installed?  
+
+If so, you can upgrade it to IIAB's latest version of Calibre-Web:
 
 ```
 sudo su -
