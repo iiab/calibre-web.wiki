@@ -124,7 +124,7 @@ Which video/audio compression should be chosen?  [Low-income educators](https://
 
 Thanks to the discussion at [yt-dlp #5169](https://github.com/yt-dlp/yt-dlp/issues/5169), [/usr/local/bin/lb-wrapper](https://github.com/iiab/calibre-web/blob/master/scripts/lb-wrapper) is evolving (based on [PR #60](https://github.com/iiab/calibre-web/pull/60), [PR #62](https://github.com/iiab/calibre-web/pull/62) and [PR #63](https://github.com/iiab/calibre-web/pull/63)) towards a target (viewing) bitrate of 1000 kbit/s.
 
-Aligning codecs is a moving target with no perfect solution (definitely an art more than a science, evolving year by year!)  If you happen to be a video/audio professional which concrete suggestions for low-income educators, we ask you to please [email](https://internet-in-a-box.org/contributing.html) or [post](https://github.com/iiab/iiab/discussions) — helping us to get this right for all countries!
+Aligning codecs is a moving target with no perfect solution (definitely an art more than a science, evolving year by year!)  If you happen to be a video/audio professional which concrete suggestions for low-income educators — we ask you to please [email](https://internet-in-a-box.org/contributing.html) or [post](https://github.com/iiab/iiab/discussions) — helping us to get this right for all countries!
 
 <!-- It allows for flexibility by considering various formats but still prioritizes quality aspects like resolution and bitrate. -->
 
