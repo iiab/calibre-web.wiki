@@ -286,7 +286,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
    multipass list
    ```
 
-4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into the VM using its actual name from above:
+4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into your VM using its actual name from above:
 
    ```
    multipass shell <VM-NAME>
@@ -316,7 +316,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 5) After software install is confirmed complete, open a browser and visit: http://box/books
 
-   (Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` output above.  Running `hostname -I` within the VM does the exact same thing, showing the VM's IP Addresses.)
+   (Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` output above.  Running `hostname -I` within your VM does the exact same thing, showing your VM's IP Addresses.)
 
    Alternatively, your VM's IP Addresses can be obtained from the Host PC, by running `multipass list` or:
 
