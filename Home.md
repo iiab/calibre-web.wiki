@@ -316,7 +316,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 5) After software install is confirmed complete, open a browser and visit: http://box/books
 
-   (Change "box" in the URL above, to one of the IP addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` commands' output, as mentioned above.)
+   (Change "box" in the URL above, to one of the IP Addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` commands' output, as mentioned above.)
 
    Your VM's IP Addresses can also be obtained by running `multipass list` or:
 
