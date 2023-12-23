@@ -262,11 +262,11 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
-2) Install everything by running:
+2) On Linux, install everything by running:
 
    `multipass launch 24.04 -m 2G -d 20G --cloud-init omg.yml`
 
-   Or if the latest Ubuntu 24.04 LTS pre-release does not work for any reason, please try the older:
+   Conversely on Windows or macOS — or if the above latest Ubuntu 24.04 LTS pre-release does not work for any reason — use this older version instead:
 
    `multipass launch 22.04 -m 2G -d 20G --cloud-init omg.yml`
 
