@@ -142,7 +142,7 @@ To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's
 
 Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi CPU's (in low-income regions without steady electricity especially!)
 
-**So: educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
+**So: educating educators showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
 
 
 ## :gear: Back-end
