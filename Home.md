@@ -266,7 +266,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    `multipass launch 24.04 -m 2G -d 20G --cloud-init omg.yml`
 
-   Conversely on Windows or macOS — or if the above 24.04 does not work for any reason — use this older version instead:
+   Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead:
 
    `multipass launch 22.04 -m 2G -d 20G --cloud-init omg.yml`
 
