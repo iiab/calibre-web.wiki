@@ -140,7 +140,9 @@ Local community videos should be compressed BEFORE uploading them to IIAB!  Of c
 
 To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's WiFi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
 
-Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially!)  **So: educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
+Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially!)
+
+**So: educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
 
 
 ## :gear: Back-end
