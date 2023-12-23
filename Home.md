@@ -266,22 +266,29 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.  Run `multipass list` to remind yourself of the VM's name.
 
-4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  OPTIONALLY, if you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run commands like:
+4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  If you want to monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run:
 
    ```
    sudo su -
+   tail -f /var/log/cloud-init-output.log
+   ```
+
+   🍒 GURU TIPS 🍒
+
+   OPTIONAL IIAB-related commands, if you're curious about other ways to monitor install progress:
+
+   ```
    pgrep iiab -a
    iiab-apps-to-be-installed
    cat /etc/iiab/iiab_state.yml
-   tail -f /var/log/cloud-init-output.log    # A watched pot never boils, so use <CTRL-C> to break out! 🫖
-   tail -f /opt/iiab/iiab/iiab-install.log
+   tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out! 🫖
    ls -lt /etc/iiab/install-flags    # LOOK FOR "iiab-complete" (which confirms software install is complete)
    iiab-summary
    ```
 
 5) After software install is confirmed complete, open a browser and visit: http://box/books
 
-   (Change "box" in the URL above, to one of the IP addresses that appear near the very bottom of the `iiab-summary` command's output, as mentioned just above.)
+   (Change "box" in the URL above, to one of the IP addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` commands' output, as mentioned just above.)
 
 6) Try it out!
 
