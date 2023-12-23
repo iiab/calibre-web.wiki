@@ -250,6 +250,12 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
+   To verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases), run:
+
+   ```
+   multipass version
+   ```
+
 1) If you're on Linux, run: `curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml`
 
    Or if you're on Windows or macOS, create a file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
