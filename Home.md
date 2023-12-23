@@ -318,6 +318,12 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    (Change "box" in the URL above, to one of the IP addresses that appear near the bottom of `tail -f /var/log/cloud-init-output.log` or `iiab-summary` commands' output, as mentioned above.)
 
+   Your VM's IP Addresses can also be obtained by running `multipass list` or:
+
+   ```
+   multipass info <VM-NAME>
+   ```
+
 6) Try it out!
 
    1) Click on **Guest** in the top-right to log in:
