@@ -14,6 +14,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    3. [Don't judge a book by its Cover!](#dont-judge-a-book-by-its-cover)
 2. [Download Online Media](#download-online-media)
    1. [Tweaking Video Quality](#tweaking-video-quality)
+   2. [Warning about overweight videos!](#warning-about-overweight-videos)
 3. [Back-end](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
@@ -133,7 +134,7 @@ In the past, we've also considered yt-dlp options like:
 `--format 'bestvideo[height<=720]+bestaudio/best[height<=720]'`: To understand how this works, see [yt-dlp docs](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection) and their [examples](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection-examples).
 
 
-### Warning about overweight videos!
+## Warning about overweight videos!
 
 Local community videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators or parents will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
 
