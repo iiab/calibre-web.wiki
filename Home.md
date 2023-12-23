@@ -268,7 +268,13 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    Run `multipass list` to remind yourself of the VM's name.
 
-4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  To monitor its install progress, log into the VM (`multipass shell <VM-NAME>`) and then run:
+4) IIAB and [this version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within the VM!)  This takes about 15 minutes typically.  To monitor its install progress, log into the VM using its actual name from above:
+
+   ```
+   multipass shell <VM-NAME>
+   ```
+
+   And then run:
 
    ```
    sudo su -
