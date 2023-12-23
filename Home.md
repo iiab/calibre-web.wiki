@@ -104,12 +104,10 @@ Important metadata associated with every downloaded video/playlist/channel is re
 
 <!-- The challenge is not so much downloading of video(s) themselves, but rather how to store associated metadata in (or alongside) Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a great candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows: -->
 
-The [xklb](https://github.com/chapmanjacobd/library/) command-line application ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126), explained further below) enables ETL-like integration / translation as follows:
+The [xklb](https://github.com/chapmanjacobd/library/) command-line application ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126), explained further below) enables ETL-like integration / translation — building on [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) to import of video/playlist/channel metadata.
 
 <!-- - Copy tables between xklb and Calibre-Web databases: simply define an interface to convert xklb tables to Calibre-Web tables.
 Update or supplement `/library/calibre-web/metadata.db` with critical missing table(s) / field(s) like duration, size, views... -->
-
-- Build upon [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) for (ad-hoc?) import of video/playlist/channel metadata.
 
 <!-- There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube channel or playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
 
