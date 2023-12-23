@@ -143,7 +143,7 @@ In the past, we've also considered yt-dlp options like:
 
 ### xklb and yt-dlp Back-end Integration
 
-[xklb](https://github.com/chapmanjacobd/library) must be installed, which will also install [yt-dlp](https://github.com/yt-dlp/yt-dlp).
+[xklb](https://github.com/chapmanjacobd/library) must be installed, which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
 The integration of **xklb** and **yt-dlp** provides a robust back-end solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
 
