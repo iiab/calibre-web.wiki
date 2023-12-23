@@ -79,7 +79,9 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context around modern & evolving norms!]
 
-N.B. For videos, an image extracted from the video using the [FFmpeg](https://ffmpeg.org/) library is used as the cover — while for images, the image itself is used as the cover. Post-processing of videos and thumbnails with FFmpeg is being considered. 
+N.B. Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other case, we try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos using [FFmpeg](https://ffmpeg.org/).  For illustrations, maps and photos, the image itself can automatically be turned into cover art.
+
+Finally, for "overweight videos" that educators might have accidentally uploaded to IIAB (videos should be compressed BEFORE uploading them to IIAB!) FFmpeg post-processing may be considered in future.  So that IIAB's WiFi hotspot continues to function smoothly for all students.
 
 
 ## Download Online Media
