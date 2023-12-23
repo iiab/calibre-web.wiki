@@ -87,12 +87,6 @@ Major websites like YouTube and Vimeo typically offer static image cover art to 
 
 Whereas for illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
-WARNING: Local community videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators or parents will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
-
-To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's WiFi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
-
-Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially!)  **So: educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
-
 
 ## Download Online Media
 
@@ -137,6 +131,15 @@ In the past, we've also considered yt-dlp options like:
 `--format-sort 'res:720,tbr~2000'`: Using `--format-sort` allows you to change the criteria for being considered the "best" (WARNING: this behaves very differently, based on whether-or-not you ALSO include `--format best` !)  Either Way: This particular example would instruct yt-dlp to sort the available formats based on resolution primarily, and TBR bitrate secondarily.  Firstly, it prefers formats with a resolution similar to 720p: `res:720` prefers larger videos, but no larger than "720p" — and the smallest video if there are no videos less than "720p" (CLARIFICATION: `res:720` actually refers to the minimum dimension, e.g. allowing for vertical videos, that are 720 pixels wide instead of 720 pixels high).  Secondarily, this example then favors viewing TBR bitrates of approximately 2000 kbit/s (`tbr~2000`).
 
 `--format 'bestvideo[height<=720]+bestaudio/best[height<=720]'`: To understand how this works, see [yt-dlp docs](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection) and their [examples](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#format-selection-examples).
+
+
+### Warning about overweight videos!
+
+Local community videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators or parents will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
+
+To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's WiFi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
+
+Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially!)  **So: educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
 
 
 ## :gear: Back-end
