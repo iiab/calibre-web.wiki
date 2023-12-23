@@ -89,7 +89,7 @@ Whereas for illustrations, maps and photos, the image itself can automatically b
 
 WARNING: Local community videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators or parents will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
 
-To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam IIAB's WiFi learning hotspot), Band-Aids like FFmpeg post-processing within IIAB might be considered in future.
+To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's WiFi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
 
 Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially).  So educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical! ✅
 
