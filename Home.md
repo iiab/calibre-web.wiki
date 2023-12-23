@@ -273,7 +273,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
    tail -f /var/log/cloud-init-output.log
    ```
 
-   You'll know it done when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and a few IP Addresses about 10 lines above that.
+   You'll know it done when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and a few IP Addresses about 10 lines below that.
 
    🍒 GURU TIPS 🍒
 
