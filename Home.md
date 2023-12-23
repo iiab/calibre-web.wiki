@@ -79,9 +79,11 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context around modern & evolving norms!]
 
-N.B. Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other case, we try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos using [FFmpeg](https://ffmpeg.org/).  For illustrations, maps and photos, the image itself can automatically be turned into cover art.
+N.B. Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other case, we will try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos using [FFmpeg](https://ffmpeg.org/).  For illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
-Finally, for "overweight videos" that educators might have accidentally uploaded to IIAB (videos should be compressed BEFORE uploading them to IIAB!) FFmpeg post-processing may be considered in future.  So that IIAB's WiFi hotspot continues to function smoothly for all students.
+Local videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators will sometimes try to upload "overweight videos" (HD, Ultra HD, etc) from their phones to IIAB.
+
+To help impatient/naive educators recover, FFmpeg post-processing within IIAB might be considered in future.  So that IIAB's WiFi hotspot continues to function smoothly for all students.
 
 
 ## Download Online Media
