@@ -29,7 +29,9 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 
 ### E-books and Audiobooks
 
-Administrators can customize which Calibre-Web file formats are allowed after logging in, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
+Calibre-Web's longstanding support for E-books and audiobooks is what makes it great!
+
+Administrators can fine-tune which such file formats are allowed after logging in to Calibre-Web, under **Admin > Edit Basic Configuration > Feature Configuration** — by adding or removing file formats in the **Allowed Upload Fileformats** section.
 
 🍒 GURU TIP 🍒
 
@@ -38,9 +40,11 @@ The **Enable uploads** checkbox should already be set, for the Admin account (e.
 
 ### Videos and Images
 
-In addition to e-book and audiobook file formats, Internet-in-a-Box extends Calibre-Web capabilities by adding support for common video and image formats. The aim is to help you organize learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
+Internet-in-a-Box is extending Calibre-Web's E-book and audio capabilities — by adding support for common video and image formats.
 
-Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails:
+The aim is to help you organize the most meaningful learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
+
+Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails a.k.a. posters:
 
 
 **Video formats:**
