@@ -96,7 +96,7 @@ Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU'
 
 ## Download Online Media
 
-We support downloading from popular videos platforms.  After you log into Calibre-Web (at http://box/books) a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
+We support downloading from popular videos platforms like YouTube and Vimeo.  After you log into Calibre-Web (at http://box/books) a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it).  This works a bit like command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
 
 If after clicking **Download to IIAB** you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them.  If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name.  Finally a suitable subset of the channel or playlist's videos (e.g. 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
 
