@@ -138,7 +138,7 @@ In the past, we've also considered yt-dlp options like:
 
 Local community videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators or parents will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
 
-To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's WiFi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
+To help impatient/naive uploaders recover (after they unwittingly pollute IIAB's storage/drive, or worse jam up IIAB's Wi-Fi learning hotspot), Band-Aid workarounds like FFmpeg post-processing within IIAB might be considered in future.
 
 Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi CPU's (in low-income regions without steady electricity especially!)
 
