@@ -85,11 +85,13 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other cases, we will try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos, using [FFmpeg](https://ffmpeg.org/).
 
-Finally for illustrations, maps and photos, the image itself can automatically be turned into cover art.
+Whereas for illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
-WARNING: Local videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) from their phones to IIAB.
+WARNING: Local videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators will nevertheless sometimes try to upload "overweight videos" (HD, Ultra HD, etc) directly from their phones to IIAB.
 
-To help these impatient/naive educators recover, FFmpeg post-processing within IIAB might be considered in future, _to put their videos on a diet!_  So that IIAB's WiFi hotspot continues to function smoothly for all students.
+To help impatient/naive educators recover (after they unwittingly pollute IIAB's storage/drive, or worse jam IIAB's WiFi learning hotspot), FFmpeg post-processing within IIAB might be considered in future.
+
+Of course putting such videos on a diet is NOT easy on low-end Raspberry Pi CPU's (in low-income regions without steady electricity especially).  So educating educators(TM) showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical! ✅
 
 
 ## Download Online Media
