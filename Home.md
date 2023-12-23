@@ -303,7 +303,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    🍒 GURU TIPS 🍒
 
-   These 6 IIAB-related commands are 100% OPTIONAL, if you're curious about other ways to monitor install progress — and confirm software installation is complete:
+   These 6 IIAB-related commands are 100% OPTIONAL, just if you're curious about other ways to monitor install progress — and confirm software installation is complete:
 
    ```
    pgrep iiab -a
