@@ -11,6 +11,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 1. [About](#about)
    1. [E-books and Audiobooks](#e-books-and-audiobooks)
    2. [Videos and Images](#videos-and-images)
+   3. [Don't judge a book by its Cover!](#dont-judge-a-book-by-its-cover)
 2. [Download Online Media](#download-online-media)
    1. [Tweaking Video Quality](#tweaking-video-quality)
 3. [Back-end](#gear-back-end)
@@ -79,7 +80,9 @@ WEBP | Not yet tested | Not yet tested | Not yet tested
 
 [Provide link/context around modern & evolving norms!]
 
-N.B. Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other case, we will try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos using [FFmpeg](https://ffmpeg.org/).  For illustrations, maps and photos, the image itself can automatically be turned into cover art.
+### Don't judge a book by its Cover!
+
+Major websites like YouTube and Vimeo typically offer static image cover art to showcase each video/song/podcast/etc.  In other case, we will try to auto-extract cover art (a.k.a. thumbnail, a.k.a. poster) from the beginning of videos using [FFmpeg](https://ffmpeg.org/).  For illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
 Local videos should be compressed BEFORE uploading them to IIAB!  Of course, impatient/naive educators will sometimes try to upload "overweight videos" (HD, Ultra HD, etc) from their phones to IIAB.
 
