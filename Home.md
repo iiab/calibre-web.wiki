@@ -299,7 +299,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
    tail -f /var/log/cloud-init-output.log
    ```
 
-   You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with a few IP Addresses ~10 lines below that, and ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
+   You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with a few IP Addresses ~10 lines below, and ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
 
    🍒 GURU TIPS 🍒
 
