@@ -262,7 +262,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
    curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
    ```
 
-   Or if you're on Windows or macOS, create a file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
+   Or if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
