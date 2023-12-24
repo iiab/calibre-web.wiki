@@ -368,7 +368,7 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
 
 - Please open your browser's console by pressing **F12** (or `CTRL`+`SHIFT`+`J`, or `⌘`+`OPTION`+`J`) and then click **Console**.
 
-- Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into: https://github.com/iiab/calibre-web/issues
+- Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into: [github.com/iiab/calibre-web/issues](https://github.com/iiab/calibre-web/issues)
 
 - You can also inspect Network activity, in your browser console's **Network** tab:
     - Look for requests related to the download process.
@@ -384,7 +384,7 @@ For now:
 - `/var/log/xklb.log`
 - Run `journalctl -u calibre-web`
 - See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
-- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend
+- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within [github.com/iiab/iiab/tree/master/roles/calibre-web#backend](https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend)
   1. To change Calibre-Web logging, log in to Calibre-Web (e.g. http://box.lan/books) then click **Admin** (by Tasks button, on top) **> Configuration / Edit Basic Configuration > Logfile Configuration**
   2. Then change these 2 settings:
      1. Log Level: `DEBUG`
