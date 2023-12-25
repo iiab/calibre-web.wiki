@@ -301,9 +301,11 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with a few IP Addresses ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
 
+   After software install is confirmed complete, use <CTRL-C> to break out of the above scrolling output.
+
    🍒 GURU TIPS 🍒
 
-   These 6 IIAB-related commands are 100% OPTIONAL, just if you're curious about other ways to monitor install progress — and confirm software install is complete:
+   The 6 IIAB-related commands below are 100% OPTIONAL — just if you're curious about other ways to monitor install progress — and confirm software install is complete:
 
    ```
    pgrep iiab -a
