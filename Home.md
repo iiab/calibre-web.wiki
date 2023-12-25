@@ -328,7 +328,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 7) Try it out!
 
-   1) Click on **Guest** in the top-right to log in:
+   1) Click on **Guest** in the top-right of the web page to log in:
 
       Username: `Admin`<br>
       Password: `changeme`
