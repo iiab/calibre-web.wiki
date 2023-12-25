@@ -320,7 +320,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
    _Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `/var/log/cloud-init-output.log` or `iiab-summary` output above.  Likewise you can run `hostname -I` within your VM to do the exact same thing, showing your VM's IP Address(es)._
 
-   Alternatively, your VM's IP Address(es) can be obtained from a completely separate Terminal window on your Host PC/Mac, by running `multipass list` or:
+   Alternatively, your VM's IP Address(es) can be obtained from a completely separate Terminal window on your Host PC or Mac, by running `multipass list` or:
 
    ```
    multipass info <VM-NAME>
