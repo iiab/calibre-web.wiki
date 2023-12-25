@@ -299,7 +299,7 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
    tail -f /var/log/cloud-init-output.log
    ```
 
-   You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with a few IP Addresses ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
+   You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with IP Address(es) ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
 
 5) After software install is confirmed complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
 
@@ -318,9 +318,9 @@ As of December 2023, the Multipass virtual machine (VM) system is the easiest wa
 
 6) Open a browser and visit: http://box/books
 
-   (Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `/var/log/cloud-init-output.log` or `iiab-summary` output above.  Running `hostname -I` within your VM does the exact same thing, showing your VM's IP Addresses.)
+   _Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `/var/log/cloud-init-output.log` or `iiab-summary` output above.  Likewise you can run `hostname -I` within your VM to do the exact same thing, showing your VM's IP Address(es)._
 
-   Alternatively, your VM's IP Addresses can be obtained from the Host PC, by running `multipass list` or:
+   Alternatively, your VM's IP Address(es) can be obtained from a completely separate Terminal window on your Host PC/Mac, by running `multipass list` or:
 
    ```
    multipass info <VM-NAME>
