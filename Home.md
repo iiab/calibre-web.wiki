@@ -25,6 +25,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
+   3. [How covers are set for downloaded videos?](#how-covers-are-set-for-downloaded-videos)
 
 
 ## About
@@ -399,3 +400,50 @@ For now:
 
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
+
+
+### How covers are set for downloaded videos
+If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L268-L276:
+
+1. Check Directory Existence
+
+The function first checks whether the directory of the video file exists:
+
+```python
+if os.path.isdir(os.path.dirname(row['path'])):
+```
+
+2. Iterate Through Files
+
+It then iterates through each file in the video file's directory:
+
+```python
+for file in os.listdir(os.path.dirname(row['path'])):
+```
+
+3. Check for Suitable Cover Image
+
+For each file, the function checks if it meets the criteria for a suitable cover image:
+
+```python
+if file.lower().endswith(('.webp', '.jpg', '.png', '.gif')) and os.path.splitext(file)[0] == os.path.splitext(os.path.basename(row['path']))[0]:
+```
+
+4. Set Cover File Path
+
+If a suitable cover image is found, the cover file path is set, and the loop breaks:
+
+```python
+cover_file_path = os.path.join(os.path.dirname(row['path']), file)
+break
+```
+
+5. Handle No Cover Found
+
+If no suitable cover file is found, a default cover file path is set:
+
+```python
+else:
+    log.warning('Cannot find .webp file, using default cover')
+    cover_file_path = os.path.splitext(tmp_file_path)[0] + '.cover.jpg'
+```
