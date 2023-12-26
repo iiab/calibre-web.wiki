@@ -89,6 +89,8 @@ Major websites like YouTube and Vimeo typically offer static image cover art to 
 
 Whereas for illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
+Instead of letterboxing to make cover art fut into a square, we choose to crop (similar to the appearance of Google Photos onin its mobile app).  As of 2023-12-27 this is not quite yet fully working — but very soon will be working, and explained hereunder. 
+
 
 ## Download Online Media
 
