@@ -89,7 +89,7 @@ Major websites like YouTube and Vimeo typically offer static image cover art to 
 
 Whereas for illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
-Instead of [letterboxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)) to make cover art fut into a square, we choose to crop (similar to the appearance of Google Photos, in its mobile app).  As of 2023-12-27 this is not quite yet fully working — but very soon will be working, and explained hereunder. 
+Instead of [letterboxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)) that shrinks cover art too much, we choose to crop cover art so that it fits into a square (this is similar to the appearance of Google Photos, in its mobile app).  As of 2023-12-27 this is not quite yet fully working — but very soon will. 
 
 
 ## Download Online Media
