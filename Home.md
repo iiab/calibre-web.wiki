@@ -193,7 +193,7 @@ If you upgrade xklb, ensure that its internal dependencies (such as yt-dlp) are 
 pipx upgrade --include-injected xklb
 ```
 
-An alternate (slower) method to upgrade xklb:
+An alternate (stronger but slower!) method to upgrade xklb:
 
 ```bash
 pipx upgrade xklb && pipx reinstall xklb
@@ -207,6 +207,12 @@ pipx list | grep xklb
 ```
 
 To check yt-dlp version:
+
+```bash
+sudo yt-dlp --version
+```
+
+Or if necessary:
 
 ```bash
 sudo /root/.local/pipx/venvs/xklb/bin/yt-dlp --version
