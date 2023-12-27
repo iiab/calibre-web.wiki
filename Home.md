@@ -187,16 +187,17 @@ For a quick test of xklb functionality:
 lb tubeadd test.db https://youtu.be/6GI0zANA3S4
 ```
 
-If you upgrade xklb, ensure that its internal dependencies (such as yt-dlp) are also updated:
+If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  This (fast) technique almost always works:
 
 ```bash
 pipx upgrade --include-injected xklb
 ```
 
-An alternate (stronger but slower!) method to upgrade xklb:
+A more guaranteed (but slower!) method:
 
 ```bash
-pipx upgrade xklb && pipx reinstall xklb
+pipx uninstall xklb
+pipx reinstall xklb
 ```
 
 To revert to a prior version, e.g. 2.2.202:
