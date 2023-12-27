@@ -199,6 +199,13 @@ An alternate (stronger but slower!) method to upgrade xklb:
 pipx upgrade xklb && pipx reinstall xklb
 ```
 
+To revert to a prior version, e.g. 2.2.202:
+
+```bash
+pipx uninstall xklb
+pipx install xklb==2.2.202
+```
+
 To check xklb version:
 
 ```bash
