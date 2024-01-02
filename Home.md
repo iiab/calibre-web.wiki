@@ -25,6 +25,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
+   3. [Known Issues](#known-issues)
 
 
 ## About
@@ -464,3 +465,6 @@ For now:
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
 
 
+### Known Issues
+
+Please if you possibly can, help us work on these important [known issues](https://github.com/iiab/calibre-web/issues) !
