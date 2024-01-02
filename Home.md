@@ -146,7 +146,7 @@ If after clicking **Download to IIAB** you specify the URL for a YouTube channel
 
 Important metadata associated with every downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
-<!-- The challenge is not so much downloading of video(s) themselves, but rather how to store associated metadata in (or alongside) Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a great candidate ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126)) to enable ETL-like integration / translation as follows: -->
+<!-- The challenge is not so much downloading of video(s) themselves, but rather how to store associated metadata in (or alongside) Calibre-Web's metadata.db database.  At first glance, the [xklb](https://github.com/chapmanjacobd/library/) command-line application seems a great candidate to enable ETL-like integration / translation as follows: -->
 
 The [xklb](https://github.com/chapmanjacobd/library/) command-line application ([usage](https://github.com/chapmanjacobd/library/blob/main/xklb/lb.py#L47-L126), explained further below) enables ETL-like integration / translation — building on [xklb's merge feature](https://github.com/chapmanjacobd/library/blob/main/xklb/scripts/merge_dbs.py) to import useful video/playlist/channel metadata.
 
