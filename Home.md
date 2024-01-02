@@ -25,7 +25,6 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
-   3. [How covers are set for downloaded videos?](#how-covers-are-set-for-downloaded-videos)
 
 
 ## About
@@ -47,8 +46,7 @@ Internet-in-a-Box is extending Calibre-Web's E-book and audio capabilities — b
 
 The aim is to help you organize the most meaningful learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
-Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated covers a.k.a. thumbnails a.k.a. posters:
-
+Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated [covers a.k.a. thumbnails a.k.a. posters](https://github.com/iiab/calibre-web/wiki/Home/_edit#dont-judge-a-book-by-its-cover):
 
 **Video formats:**
 
@@ -89,8 +87,54 @@ Major websites like YouTube and Vimeo typically offer static image cover art to 
 
 Whereas for illustrations, maps and photos, the image itself can automatically be turned into cover art.
 
-We crop rectangular cover art so that it fits into a square ([PR #80](https://github.com/iiab/calibre-web/pull/80)) allowing users to browse video/book titles, similar to the squares appearing in Google Photos' mobile app. 
- CLARIFICATION: We avoid [letter-boxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)), as that "archivist's approach" shrinks cover art too much. 
+We crop rectangular cover art so that it fits into a square ([PR #80](https://github.com/iiab/calibre-web/pull/80)) allowing users to browse video/book titles, similar to the squares appearing in Google Photos' mobile app.  CLARIFICATION: We avoid [letter-boxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)), as that "archivist's approach" shrinks cover art too much.
+
+How is cover art chosen?  The 5-step write-up below is not yet complete (e.g. it only applies to "Download to IIAB" button) but it's a start:
+
+If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L268-L276:
+
+1. Check Directory Existence
+
+The function first checks whether the directory of the video file exists:
+
+```python
+if os.path.isdir(os.path.dirname(row['path'])):
+```
+
+2. Iterate Through Files
+
+It then iterates through each file in the video file's directory:
+
+```python
+for file in os.listdir(os.path.dirname(row['path'])):
+```
+
+3. Check for Suitable Cover Image
+
+For each file, the function checks if it meets the criteria for a suitable cover image:
+
+```python
+if file.lower().endswith(('.webp', '.jpg', '.png', '.gif')) and os.path.splitext(file)[0] == os.path.splitext(os.path.basename(row['path']))[0]:
+```
+
+4. Set Cover File Path
+
+If a suitable cover image is found, the cover file path is set, and the loop breaks:
+
+```python
+cover_file_path = os.path.join(os.path.dirname(row['path']), file)
+break
+```
+
+5. Handle No Cover Found
+
+If no suitable cover file is found, a default cover file path is set:
+
+```python
+else:
+    log.warning('Cannot find .webp file, using default cover')
+    cover_file_path = os.path.splitext(tmp_file_path)[0] + '.cover.jpg'
+```
 
 
 ## Download Online Media
@@ -420,48 +464,3 @@ For now:
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
 
 
-### How covers are set for downloaded videos
-If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L268-L276:
-
-1. Check Directory Existence
-
-The function first checks whether the directory of the video file exists:
-
-```python
-if os.path.isdir(os.path.dirname(row['path'])):
-```
-
-2. Iterate Through Files
-
-It then iterates through each file in the video file's directory:
-
-```python
-for file in os.listdir(os.path.dirname(row['path'])):
-```
-
-3. Check for Suitable Cover Image
-
-For each file, the function checks if it meets the criteria for a suitable cover image:
-
-```python
-if file.lower().endswith(('.webp', '.jpg', '.png', '.gif')) and os.path.splitext(file)[0] == os.path.splitext(os.path.basename(row['path']))[0]:
-```
-
-4. Set Cover File Path
-
-If a suitable cover image is found, the cover file path is set, and the loop breaks:
-
-```python
-cover_file_path = os.path.join(os.path.dirname(row['path']), file)
-break
-```
-
-5. Handle No Cover Found
-
-If no suitable cover file is found, a default cover file path is set:
-
-```python
-else:
-    log.warning('Cannot find .webp file, using default cover')
-    cover_file_path = os.path.splitext(tmp_file_path)[0] + '.cover.jpg'
-```
