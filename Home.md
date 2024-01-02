@@ -193,6 +193,8 @@ Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi
 
 **So: educating educators showing them how to _compress their own videos in advance_ (on their own phones, or even by sending their videos thru WhatsApp) is critical to keeping videos lightweight!** ✅
 
+2024-01-01 WARNING: Long videos and large channels/playlists do not yet work ([#79](https://github.com/iiab/calibre-web/issues/79)).
+
 
 ## :gear: Back-end
 
@@ -397,7 +399,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
       Username: `Admin`<br>
       Password: `changeme`
 
-   2) Click the **Download to IIAB** button on top, and paste in the URL of a short YouTube video (or URL of a very small YouTube channel/playlist).  2023-12-29 WARNING: Long videos and large channels/playlists do not yet work ([#79](https://github.com/iiab/calibre-web/issues/79)).
+   2) Click the **Download to IIAB** button on top, and paste in the URL of a short YouTube video (or URL of a very small YouTube channel/playlist).  2024-01-01 WARNING: Long videos and large channels/playlists do not yet work ([#79](https://github.com/iiab/calibre-web/issues/79)).
 
       _Respect authors and creative people who are publishing learning content for your students.  Contact them directly if you have any doubts!  As with a school photocopier, it's your responsibility to learn about what [Educational Fair Use](https://en.wikipedia.org/wiki/Fair_use) is allowed (and is not allowed) in your country._
 
