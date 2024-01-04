@@ -354,6 +354,8 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    multipass list
    ```
 
+   _WARNING: If your Host PC is Windows ([#3354](https://github.com/canonical/multipass/issues/3354)) beware of the top-most IP Address after reboot!_
+
 4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into your VM:
 
    ```
