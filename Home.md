@@ -348,7 +348,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.
 
-   To remind yourself of the VM's name (box) and IP address(es), run:
+   Get used to checking the VM's IP address(es) (which can change every time you reboot the VM!) by running:
 
    ```
    multipass list
