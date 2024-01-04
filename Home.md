@@ -344,7 +344,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
 
-   _WARNING: The VM MUST be named `box` on Windows ([#3346](https://github.com/canonical/multipass/issues/3346)) otherwise the VM can never be rebooted!_
+   _WARNING: The VM MUST be named `box` on Windows, otherwise the VM can never be rebooted!_ ([#3346](https://github.com/canonical/multipass/issues/3346))
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.
 
@@ -354,7 +354,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    multipass list
    ```
 
-   _WARNING: If your Host PC is Windows ([#3354](https://github.com/canonical/multipass/issues/3354)) beware of the top-most IP Address after reboot!_
+   _WARNING: If you're on Windows, avoid the top-most IP Address (shown above) after rebooting the VM!_ ([#3354](https://github.com/canonical/multipass/issues/3354))
 
 4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into your VM:
 
