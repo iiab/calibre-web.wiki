@@ -368,7 +368,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    sudo tail -f /var/log/cloud-init-output.log
    ```
 
-   You'll know it's done (e.g. 5 to 20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with IP Address(es) ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
+   You'll know it's done (e.g. 2-to-20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with IP Address(es) ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
 
 5) After software install is confirmed complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
 
@@ -377,8 +377,8 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    The 7 IIAB-related commands below are 100% OPTIONAL — just if you're curious about other ways to monitor install progress — and confirm software install is complete:
 
    ```
-   sudo -i                           # Change username to root
-   pgrep iiab -a                     # Check for running processes
+   sudo -i                           # Change to superuser (root)
+   pgrep iiab -a                     # Are IIAB installer programs still running?
    iiab-apps-to-be-installed
    cat /etc/iiab/iiab_state.yml
    tail -f /opt/iiab/iiab/iiab-install.log    # A watched pot never boils, so use <CTRL-C> to break out! 🫖
