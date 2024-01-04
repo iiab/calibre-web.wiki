@@ -316,7 +316,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
 0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
-   To verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases), run:
+   Pre-releases of Multipass 1.13 or 1.14 have been tested to work very well, and are strongly recommended.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases) by running:
 
    ```
    multipass version
@@ -335,27 +335,29 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 2) If you're on Linux, install everything by running:
 
    ```
-   multipass launch 24.04 -m 2G -d 20G --cloud-init omg.yml
+   multipass launch 24.04 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
 
-   Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead:
+   If you're on Windows or macOS, install everything by running: <!-- Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead: -->
 
    ```
-   multipass launch 22.04 -m 2G -d 20G --cloud-init omg.yml
+   multipass launch -m 2G -d 20G -n box --cloud-init omg.yml
    ```
+
+   _WARNING: The VM MUST be named `box` on Windows ([#3346](https://github.com/canonical/multipass/issues/3346)) otherwise the VM can never be rebooted!_
 
 3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.
 
-   To remind yourself of the VM's name, run:
+   To remind yourself of the VM's name and IP address(es), run:
 
    ```
    multipass list
    ```
 
-4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into your VM using its actual name from above:
+4) IIAB and its new [video-enhanced version of Calibre-Web](https://github.com/iiab/calibre-web) are now beginning to install (within your VM!) To monitor its install progress, log into your VM:
 
    ```
-   multipass shell <VM-NAME>
+   multipass shell box
    ```
 
    And then run:
@@ -389,7 +391,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    Alternatively, your VM's IP Address(es) can be obtained from a completely separate Terminal window on your Host PC or Mac, by running `multipass list` or:
 
    ```
-   multipass info <VM-NAME>
+   multipass info box
    ```
 
 7) Try it out!
