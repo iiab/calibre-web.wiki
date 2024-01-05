@@ -215,7 +215,7 @@ The integration of **xklb** and **yt-dlp** provides a robust back-end solution f
 If you must install them manually (xklb and yt-dlp), simply run:
 
 ```bash
-sudo su -
+sudo -i
 apt update
 apt install pipx -y
 pipx install xklb
@@ -425,7 +425,7 @@ Do you have an Internet-in-a-Box with any recent version of Calibre-Web already 
 If so, you can upgrade it to IIAB's latest video-enhanced version of Calibre-Web:
 
 ```
-sudo su -
+sudo -i
 cd /usr/local/calibre-web-py3
 git pull https://github.com/iiab/calibre-web --no-rebase --no-edit
 cd /opt/iiab/iiab
