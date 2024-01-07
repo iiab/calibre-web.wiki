@@ -378,7 +378,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
    You'll know it's done (e.g. 2-to-20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with IP Address(es) ~10 lines below, and then ~10 more line below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 615: /dev/tty: No such device or address"
 
-5) After software install is confirmed complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
+5) After software install is complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
 
    🍒 GURU TIPS 🍒
 
