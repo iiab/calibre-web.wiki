@@ -322,6 +322,8 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    multipass version
    ```
 
+   **WARNING: Many Windows PCs and laptops require that you turn on "VIRTUALIZATION" in your computer's BIOS.  To change your BIOS settings, immediately right after you turn on your computer, you likely have to hit ESC or F2 or F10 or similar.**
+
 1) If you're on Linux, run:
 
    ```
