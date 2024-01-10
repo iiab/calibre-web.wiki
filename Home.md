@@ -326,7 +326,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
    **WARNING: Both Windows 10+ Home and Windows 10+ Pro should work.  BUT IF DO NOT FULLY UPDATE your Windows 10 or 11 PC/Laptop, EXPECT MULTIPASS TO FAIL (it might ask you to install Oracle VM VirtualBox, instead of Microsoft's Hyper-V, and other nightmares!)**
 
-   **RECAP: Before installing Multipass, use "Windows Update" to fully update your PC/laptop before to begin.  Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!)**
+   **RECAP: Before installing Multipass, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop before to begin.  Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!)**
 
 1) If you're on Linux, run:
 
