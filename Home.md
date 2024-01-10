@@ -322,7 +322,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
    multipass version
    ```
 
-   **WARNING: Many Windows PCs and laptops require that you turn on Hardware "VIRTUALIZATION" in your computer's BIOS.  To change your BIOS settings, turn on your computer and IMMEDIATELY (within seconds!) hit ESC or F2 or F10 or similar.**
+   **WARNING: Many Windows PCs and laptops require that you turn on Hardware "VIRTUALIZATION" in your computer's BIOS.  To [change your BIOS settings](https://bce.berkeley.edu/enabling-virtualization-in-your-pc-bios.html), turn on your computer and IMMEDIATELY (within seconds!) hit ESC, F1, F2 or F10 or similar.**
 
    **WARNING: Windows 10+ "Pro" should definitely work.  Windows 10+ "Home" might also work starting in 2024.  Either way, IF DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL (it might ask you to install Oracle VM VirtualBox, instead of Microsoft's Hyper-V, and other nightmares!)**
 
