@@ -324,7 +324,9 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
    **WARNING: Many Windows PCs and laptops require that you turn on Hardware "VIRTUALIZATION" in your computer's BIOS.  To change your BIOS settings, turn on your computer and IMMEDIATELY (within seconds!) you likely have to hit ESC or F2 or F10 or similar.**
 
-   **WARNING: "Windows Home" makes this very complicated.  Use "Windows Pro" instead, if possible.  Reason: Multipass is far easier to use with Windows Pro's built-in Microsoft Hyper-V.  (Or if you're forced to use Windows Home, then you'll also need to install Oracle VM VirtualBox.)**
+   **WARNING: Both Windows 10+ Home and Windows 10+ Pro should work.  BUT IF DO NOT FULLY UPDATE your Windows 10 or 11 PC/Laptop, EXPECT MULTIPASS TO FAIL (it might ask you to install Oracle VM VirtualBox, instead of Microsoft's Hyper-V, and other nightmares!)**
+
+   **RECAP: Before installing Multipass, use "Windows Update" to fully update your PC/laptop before to begin.  Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!)**
 
 1) If you're on Linux, run:
 
