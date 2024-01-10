@@ -314,9 +314,9 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 As of January 2024, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
-0) Install [Multipass](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
+0) Install [Multipass 1.13+](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
-   Pre-releases of Multipass 1.13 or 1.14 have been tested to work very well, and are strongly recommended.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases) by running:
+   Pre-releases of Multipass 1.14 have been tested to work very well, and are strongly recommended.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases) by running:
 
    ```
    multipass version
