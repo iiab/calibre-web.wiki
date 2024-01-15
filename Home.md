@@ -22,6 +22,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
 4. [Installation](#wrench-installation)
    1. [Upgrading](#upgrading)
+   2. [How do I test a pull request (PR) ?](#how-do-i-test-a-pull-request-pr-)
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
@@ -430,7 +431,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
 ### Upgrading
 
-Do you have an Internet-in-a-Box with any recent version of Calibre-Web already installed?  
+Do you have an Internet-in-a-Box with any recent version of Calibre-Web already installed?
 
 If so, you can upgrade it to IIAB's latest video-enhanced version of Calibre-Web:
 
@@ -442,6 +443,34 @@ cd /opt/iiab/iiab
 git pull https://github.com/iiab/iiab --no-rebase --no-edit
 ./runrole --reinstall calibre-web
 ```
+
+
+### How do I test a pull request (PR) ?
+
+1. Start with any Internet-in-a-Box where a very recent version of [Calibre-Web is already installed](#wrench-installation).
+2. Let's say you want to test PR #96, just as an example!
+3. Browse to the PR's website.  Example: https://github.com/iiab/calibre-web/pull/96
+4. Right-click on the BLUE link on the RIGHT side, then click "Copy link address" (or similar).  Example:
+![image](https://github.com/iiab/calibre-web/assets/2458907/c0b0a1aa-a1f0-4ed1-9374-1686d90c59b1)
+5. Paste the URL into any blank document.  Example:
+   ```
+   https://github.com/deldesir/calibre-web/tree/deldesir-database
+   ```
+6. Remove `/tree/` from the middle of the URL.  _Replace those 6 characters with one single blank space._  Example:
+   ```
+   https://github.com/deldesir/calibre-web deldesir-database
+   ```
+7. Copy your own results from STEP 6 (both parts, including the space in the middle!) so that you're ready to paste this, as part of STEP 9 below.
+8. Shell into your IIAB (e.g. run `multipass shell box`).  Or use ssh if you prefer.
+9. Run these commands within your IIAB VM: (the **bold part** below is just an example... _paste in your own results from STEP 6 above, INSTEAD OF THE BOLD PART!_)
+
+   > sudo -i<br>
+cd /usr/local/calibre-web-py3<br>
+git pull https://github.com/iiab/calibre-web --no-rebase --no-edit<br>
+git pull **https://github.com/deldesir/calibre-web deldesir-database** --no-rebase --no-edit<br>
+cd /opt/iiab/iiab<br>
+git pull https://github.com/iiab/iiab --no-rebase --no-edit<br>
+./runrole --reinstall calibre-web
 
 
 ## Troubleshooting
