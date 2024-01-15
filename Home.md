@@ -460,8 +460,8 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
 
 ### How do I check logs?
 
-For now:
-You'll see error messages in the Tasks' view for failed downloads.
+First, click the **Tasks** button (to the right of **Download to IIAB**) to see error messages from particular downloads that might have failed.
+
 Additionally, you can read the following log files:
 - `/var/log/calibre-web.log` (tips below, if you want to change this)
 - `/var/log/xklb.log`
