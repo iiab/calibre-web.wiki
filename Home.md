@@ -462,7 +462,7 @@ git pull https://github.com/iiab/iiab --no-rebase --no-edit
    ```
 7. Copy your own results from STEP 6 (both parts, including the space in the middle!) so that you're ready to paste this, as part of STEP 9 below.
 8. Shell into your IIAB (e.g. run `multipass shell box`).  Or use ssh if you prefer.
-9. Run these commands within your IIAB VM: (the **bold part** below is just an example... _paste in your own results from STEP 6 above, INSTEAD OF THE BOLD PART!_)
+9. Run these 7 commands within your IIAB VM: (the **bold part** below is just an example... _paste in your own results from STEP 6 above, INSTEAD OF THE BOLD PART!_)
 
    > sudo -i<br>
 cd /usr/local/calibre-web-py3<br>
