@@ -448,7 +448,7 @@ git pull https://github.com/iiab/iiab --no-rebase --no-edit
 ### How do I test a pull request (PR) ?
 
 1. Start with any Internet-in-a-Box where a very recent version of [Calibre-Web is already installed](#wrench-installation).
-2. Let's say you want to test PR #96, just as an example!
+2. Let's say you want to test PR #96 (just as an example!) among other [pull requests](https://github.com/iiab/calibre-web/pulls).
 3. Browse to the PR's website.  Example: https://github.com/iiab/calibre-web/pull/96
 4. Right-click on the BLUE link on the RIGHT side, then click "Copy link address" (or similar).  Example:
 ![image](https://github.com/iiab/calibre-web/assets/2458907/c0b0a1aa-a1f0-4ed1-9374-1686d90c59b1)
