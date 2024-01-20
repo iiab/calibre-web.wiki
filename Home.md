@@ -431,7 +431,7 @@ As of January 2024, the Multipass virtual machine (VM) system is the easiest way
 
 ### Upgrading
 
-Do you have an Internet-in-a-Box with any recent version of [Calibre-Web already installed](https://github.com/iiab/calibre-web/wiki#wrench-installation)?
+Do you have an Internet-in-a-Box with any recent version of [Calibre-Web already installed](https://github.com/iiab/calibre-web/wiki#wrench-installation) ?
 
 If so, you can upgrade it to IIAB's latest video-enhanced version of Calibre-Web:
 
