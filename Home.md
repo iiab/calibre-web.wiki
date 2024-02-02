@@ -281,18 +281,18 @@ Finally, you can verify that your yt-dlp version _roughly corresponds_ with the 
 
 ### Integration of xklb in Calibre-Web
 
-**xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
+**xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database (`library/calibre-web/xklb-metadata.db`) to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
 #### 1. Creating a Database for Media Information
 
-The integration process involves setting up a database within Calibre-Web to store information related to the media content when doing
-    `lb tubeadd <database> url --verbose`.
-This database is designed to catalog metadata fields or indices that encompass essential details about the media, such as title, description, duration, and more. The creation of this database is essential for streamlined organization and quick reference of media content.
+The integration process involves the automatic setup of `xklb-metadata.db` within Calibre-Web to store information related to the media content when a URL is provided via the _Download to IIAB_ button. In the background, an external script (lb-wrapper) is run, ensuring the following command is run on behalf of the user, creating and updating the database:
+    `lb tubeadd <database> url -vv`.
+This database is designed to catalog metadata fields or indices that encompass essential details about the media, such as title, description, duration, and more.
 
 #### 2. Updating the Database upon Download Requests
 
 Upon receiving download requests for media files with 
-    `lb dl <database> --video <url> --prefix <download_directory> --write-thumbnail --format best --format-sort 'tbr~1000' --verbose`
+    `lb dl <database> --video <url> --prefix <download_directory> --write-thumbnail --format best --format-sort 'tbr~1000' -vv`
 ([PR #63](https://github.com/iiab/calibre-web/pull/63), [PR #64](https://github.com/iiab/calibre-web/pull/64)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
