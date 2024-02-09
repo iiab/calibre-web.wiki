@@ -292,8 +292,8 @@ This database is designed to catalog metadata fields or indices that encompass e
 #### 2. Updating the Database upon Download Requests
 
 Upon receiving download requests for media files with 
-    `lb dl <database> --video <url> --prefix <download_directory> --write-thumbnail --format best --format-sort 'tbr~1000' -vv`
-([PR #63](https://github.com/iiab/calibre-web/pull/63), [PR #64](https://github.com/iiab/calibre-web/pull/64)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
+    `lb dl <database> --video --search <url> --prefix <download_directory> --write-thumbnail --format best --format-sort 'tbr~1000' -vv`
+([example](https://github.com/iiab/calibre-web/blob/ac244a85e1bd128d6760eb2415016233db29fa1d/scripts/lb-wrapper#L52C96-L52C104)) the integration enables automatic updating of the database. This update process involves registering information about the downloaded media, including paths to the downloaded files. The database is structured to accommodate this new data.
 
 #### 3. Implementing Custom Code for Information Extraction and File Management
 
