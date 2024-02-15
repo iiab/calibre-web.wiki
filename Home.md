@@ -485,6 +485,19 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
     - Pay attention to the response headers and content for potential error messages.
 
 
+### [TODO] Supporting redownloading videos with the same ID
+Currrently our fork of Calibre-Web doesn't support redownloading videos with the same ID because xklb will not attempt to download something if it has been downloaded before. However, here are some good reasons why we must work on implementing this feature:
+
+1. **Dynamic Content**: Video content on platforms like YouTube can be subject to [change](https://support.google.com/youtube/topic/9257530) due to various reasons such as updates, edits, or revisions by the content creator or platform administrators. Users may want to ensure they have the most up-to-date version of the content.
+
+2. **Metadata Updates**: Video metadata, including titles, descriptions, and tags, may be [altered](https://support.google.com/youtube/answer/57404) over time. Users may need to fetch the latest metadata associated with the video, ensuring that their local copies remain synchronized with changes made on the platform.
+
+3. **Bookshelf Management**: Videos often belong to multiple bookshelves, and users may want to download or update these videos individually or as part of a bookshelf.
+
+4. **Error Handling and Recovery**: Sometimes, downloads may fail due to network issues, server errors, or other technical reasons. We need a mechanism for error recovery, allowing users to retry failed downloads.
+
+5. **Archival and Preservation**: For archival purposes or personal collections, it's important to have a reliable mechanism to update and maintain local copies of online content. Users should be able to preserve the integrity of their collections and access the latest versions of the content they care about.
+
 ### How do I check logs?
 
 First, click the **Tasks** button (to the right of **Download to IIAB**) to see error messages from particular downloads that might have failed.
