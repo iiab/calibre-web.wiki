@@ -313,7 +313,8 @@ When a user initiates a download, a task is triggered calling xklb in the backgr
 
 
 ### [TODO] Supporting redownloading videos with the same ID
-Currrently our fork of Calibre-Web doesn't support redownloading videos with the same ID because xklb will not attempt to download something if it has been downloaded before. However, here are some good reasons why we must work on implementing this feature:
+
+Currrently our fork of Calibre-Web doesn't support redownloading videos with the same ID because xklb will not attempt to download something if it has been downloaded before (see February 2024 discussion on [PR #125](https://github.com/iiab/calibre-web/pull/125)).  However, here are some good reasons why we must work on implementing this feature:
 
 1. **Dynamic Content**: Video content on platforms like YouTube can be subject to [change](https://support.google.com/youtube/topic/9257530) due to various reasons such as updates, edits, or revisions by the content creator or platform administrators. Users may want to ensure they have the most up-to-date version of the content.
 
