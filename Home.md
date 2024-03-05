@@ -142,7 +142,7 @@ else:
 
 ## Download Online Media
 
-We support downloading from various online platforms including YouTube and Vimeo. For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
+We support downloading from popular videos platforms like YouTube and Vimeo. For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
 
 - Standard video URLs (e.g., https://www.youtube.com/watch?v=KFVdHDMcepw)
 - Short URLs (e.g., "youtu.be/KFVdHDMcepw")
