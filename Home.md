@@ -190,7 +190,7 @@ To tailor this behavior according to your specific needs, such as accommodating 
 
 5. Save the changes to `constants.py`.
 
-6. Restart the Calibre-Web service to apply the changes. You can do this using the appropriate command for your system, such as `sudo service calibre-web restart`.
+6. Restart the Calibre-Web service to apply the changes. You can do this using the appropriate command for your system, such as `sudo systemctl restart calibre-web`.
 
 By following these steps, you can customize the maximum number of videos that Calibre-Web will download when using the **Download to IIAB** feature.
 
