@@ -13,12 +13,13 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    2. [Videos and Images](#videos-and-images)
    3. [Don't judge a book by its Cover!](#dont-judge-a-book-by-its-cover)
 2. [Download Online Media](#download-online-media)
+   1. [Setting the Maximum Number of Videos to Download](setting-the-maximum-number-of-videos-to-download)
    1. [Tweaking Video Quality](#tweaking-video-quality)
    2. [Warning about overweight videos!](#warning-about-overweight-videos)
 3. [Back-end](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
-   3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
+   3. [Key Components of editbooks.py anddownload.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
    5. [[TODO] Supporting redownloading videos with the same ID](#todo-supporting-redownloading-videos-with-the-same-id)
 4. [Installation](#wrench-installation)
@@ -169,6 +170,29 @@ Update or supplement `/library/calibre-web/metadata.db` with critical missing ta
 <!-- There is also this enhanced functionality added for managing online media by automatically creating bookshelves when the URL denotes a collection, such as a YouTube channel or playlist. Additionally, if the collection name is not unique, a numbered suffix is added to distinguish between multiple collections.
 
 After the bookshelf is created, downloaded videos are dynamically added to it. This feature ensures that your educational content remains categorized and relevant without the need for too much manual intervention. -->
+
+
+### Setting the Maximum Number of Videos to Download
+
+When you submit a playlist URL containing more than 100 videos, Calibre-Web automatically sorts these videos in the background based on their views per day, leveraging metadata stored in the xklb-metadata.db database. Following this sorting process, Calibre-Web proceeds to download the top 100 videos from the playlist and organizes them into a bookshelf named after the playlist title as explained in the [previous section](#download-online-media).
+
+Even if a playlist contains 100 or fewer videos, Calibre-Web still performs sorting based on views per day. This ensures that the most relevant and popular content is prioritized for download.
+
+To tailor this behavior according to your specific needs, such as accommodating playlists with more videos or adjusting the sorting criteria, you can customize the maximum number of videos to download by following the steps below:
+
+1. After installing Calibre-Web, locate the file `constants.py` in the installation directory. Typically, this file is located at `/usr/local/calibre-web-py3/cps/constants.py`.
+
+2. Open `constants.py` in a text editor of your choice.
+
+3. In `constants.py`, find the line that defines `MAX_VIDEOS_PER_DOWNLOAD`. This should be around line 52.
+
+4. Modify the value assigned to `MAX_VIDEOS_PER_DOWNLOAD` according to your preference. The default value is 100. Change it to your desired maximum number of videos to download.
+
+5. Save the changes to `constants.py`.
+
+6. Restart the Calibre-Web service to apply the changes. You can do this using the appropriate command for your system, such as `sudo service calibre-web restart`.
+
+By following these steps, you can customize the maximum number of videos that Calibre-Web will download when using the **Download to IIAB** feature.
 
 
 ### Tweaking Video Quality
