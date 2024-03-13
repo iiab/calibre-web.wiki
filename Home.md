@@ -178,7 +178,7 @@ When you submit a playlist URL containing more than 100 videos, Calibre-Web auto
 
 Even if a playlist contains 100 or fewer videos, Calibre-Web still performs sorting based on views per day. This ensures that the most relevant and popular content is prioritized for download.
 
-To tailor this behavior according to your specific needs, such as accommodating playlists with more videos or adjusting the sorting criteria, you can customize the maximum number of videos to download by following the steps below:
+To tailor this behavior according to your specific needs, such as accommodating playlists with more or less videos, you can customize the maximum number of videos to download by following the steps below:
 
 1. After installing Calibre-Web, locate the file `constants.py` in the installation directory. Typically, this file is located at `/usr/local/calibre-web-py3/cps/constants.py`.
 
