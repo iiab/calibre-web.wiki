@@ -19,7 +19,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 3. [Back-end](#gear-back-end)
    1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
-   3. [Key Components of editbooks.py anddownload.py](#key-components-of-editbookspy-and-downloadpy)
+   3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
    5. [[TODO] Supporting redownloading videos with the same ID](#todo-supporting-redownloading-videos-with-the-same-id)
 4. [Installation](#wrench-installation)
