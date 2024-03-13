@@ -13,7 +13,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    2. [Videos and Images](#videos-and-images)
    3. [Don't judge a book by its Cover!](#dont-judge-a-book-by-its-cover)
 2. [Download Online Media](#download-online-media)
-   1. [Setting the Maximum Number of Videos to Download](setting-the-maximum-number-of-videos-to-download)
+   1. [Setting the Maximum Number of Videos to Download](#setting-the-maximum-number-of-videos-to-download)
    2. [Tweaking Video Quality](#tweaking-video-quality)
    3. [Warning about overweight videos!](#warning-about-overweight-videos)
 3. [Back-end](#gear-back-end)
