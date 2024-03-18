@@ -364,7 +364,7 @@ Currrently our fork of Calibre-Web doesn't support redownloading videos with the
 
 ## :wrench: Installation
 
-As of February 2024, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of March 2024, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass 1.13.1+](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
