@@ -394,7 +394,7 @@ As of March 2024, the Multipass virtual machine (VM) system is the easiest way t
    multipass launch 24.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
 
-   If you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead: -->
+   Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead: -->
 
    ```
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
