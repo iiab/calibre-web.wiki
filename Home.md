@@ -312,7 +312,7 @@ yt-dlp --version
 ~/.local/share/pipx/venvs/xklb/bin/yt-dlp --version
 ```
 
-Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2488-L2506), for example yt-dlp version `2024.3.10` as of [March 29, 2024](https://github.com/chapmanjacobd/library/blob/5cf18a1c7744a2ca4a34217abeb9a89911b20d58/pdm.lock#L2488-L2506).
+Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2490-L2508), for example yt-dlp version `2024.3.10` as of [April 9, 2024](https://github.com/chapmanjacobd/library/blob/8449356c33bebfabac2563782dbf6d9eb87ccded/pdm.lock#L2490-L2508).
 
 
 ### Integration of xklb in Calibre-Web
