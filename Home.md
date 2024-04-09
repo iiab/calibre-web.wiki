@@ -260,7 +260,7 @@ ln -s /root/.local/bin/lb /usr/local/bin/lb
 ```
 
 Instead of the above 2 lines, this can also work:<br>
-(but if so, remember to prepend every subsequent pipx commands with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
+(but if so, remember to prepend every subsequent [pipx](https://realpython.com/python-pipx/) command with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
 
 ```bash
 PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install xklb
