@@ -384,8 +384,6 @@ As of April 2024, the Multipass virtual machine (VM) system is the easiest way t
    curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
    ```
 
-   (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).)
-
    Or if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
@@ -395,6 +393,8 @@ As of April 2024, the Multipass virtual machine (VM) system is the easiest way t
    ```
    multipass launch 24.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
+
+   (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).)
 
    Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead: -->
 
