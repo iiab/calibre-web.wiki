@@ -308,8 +308,9 @@ pipx list | grep xklb
 To check yt-dlp version:
 
 ```bash
-yt-dlp --version
-~/.local/share/pipx/venvs/xklb/bin/yt-dlp --version
+yt-dlp --version                                           # e.g. if /usr/local/bin/yt-dlp symlink exists
+/root/.local/pipx/venvs/xklb/bin/yt-dlp --version          # e.g. on Ubuntu 23.10 and Debian 12
+/root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04
 ```
 
 Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2587-L2605), for example yt-dlp version `2024.4.9` as of [April 30, 2024](https://github.com/chapmanjacobd/library/blob/653f9de203c266bd0ce46cbe63f1ca4d9d5fa118/pdm.lock#L2587-L2605).
