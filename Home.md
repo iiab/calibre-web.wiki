@@ -320,6 +320,8 @@ Finally, you can verify that your yt-dlp version _roughly corresponds_ with the 
 
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of a database (`/library/calibre-web/xklb-metadata.db`) to store media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval.
 
+ASIDE: Two associated database files (`xklb-metadata.db-shm` for shared memory and `xklb-metadata.db-wal` for rollback journal) are temporary and [can generally be ignored](https://stackoverflow.com/questions/7778723/what-are-the-db-shm-and-db-wal-extensions-in-sqlite-databases).
+
 #### 1. Creating a Database for Media Information
 
 The integration process involves the automatic setup of `xklb-metadata.db` within Calibre-Web to store information related to the media content when a URL is provided via the _Download to IIAB_ button. In the background, an external script (lb-wrapper) is run, ensuring the following command is run on behalf of the user, creating and updating the database:
