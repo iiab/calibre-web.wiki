@@ -25,6 +25,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 4. [Installation](#wrench-installation)
    1. [Upgrading](#upgrading)
    2. [How do I test a pull request (PR) ?](#how-do-i-test-a-pull-request-pr-)
+   3. [Can I transplant an old Calibre-Web and its content, to a new IIAB?](#can-i-transplant-an-old-calibre-web-and-its-content-to-a-new-iiab)
 5. [Troubleshooting](#troubleshooting)
    1. [How do I check logs?](#how-do-i-check-logs)
    2. [What /tmp folders are used?](#what-tmp-folders-are-used)
@@ -525,6 +526,20 @@ git pull **https://github.com/deldesir/calibre-web deldesir-database** --no-reba
 cd /opt/iiab/iiab<br>
 git pull https://github.com/iiab/iiab --no-rebase --no-edit<br>
 ./runrole --reinstall calibre-web
+
+
+### Can I transplant an old Calibre-Web and its content, to a new IIAB?
+
+The safest approach is to transplant the older Calibre-Web and all of your content _together._
+
+WARNING: Do not upgrade Calibre-Web!
+
+1. Install the latest IIAB Calibre-Web onto your NEW IIAB.  (Ironically, it won't actually be used.  Most crucially, this installs xklb and yt-dlp.)  Then:
+   1. Run `sudo systemctl stop calibre-web`
+   2. Run `sudo mv /library/calibre-web /library/calibre-web.bkp`
+2. On your OLD IIAB, run `sudo systemctl stop calibre-web`
+   1. Copy the older `/library/calibre-web` (including all of its contents) to your NEW IIAB, ideally using `rsync -av` to carefully preserve all permissions etc.
+3. Reboot your NEW IIAB, and try it!
 
 
 ## Troubleshooting
