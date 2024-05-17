@@ -311,7 +311,7 @@ To check yt-dlp version:
 ```bash
 yt-dlp --version                                           # e.g. if /usr/local/bin/yt-dlp symlink exists
 /root/.local/pipx/venvs/xklb/bin/yt-dlp --version          # e.g. on Ubuntu 23.10 and Debian 12
-/root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04
+/root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
 Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2598-L2616), for example yt-dlp version `2024.4.9` as of [May 17, 2024](https://github.com/chapmanjacobd/library/blob/8f935dad45e546bcef1dab2247bec54d823bdec8/pdm.lock#L2598-L2616).
@@ -395,12 +395,12 @@ As of May 2024, the Multipass virtual machine (VM) system is the easiest way to 
 2) If you're on Linux, install everything by running:
 
    ```
-   multipass launch 24.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   multipass launch 24.10 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
 
    (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).)
 
-   Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.04 does not work on Linux — use this older version instead: -->
+   Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.10 does not work on Linux — use this older version instead: -->
 
    ```
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
