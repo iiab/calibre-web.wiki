@@ -61,7 +61,7 @@ MP4 | Supported | Supported | Supported
 WEBM | Supported | Supported | Supported
 ... | ... | ... | ... 
 
-As of Q4 2023, rarely used video formats (e.g. MKV, AVI... ?) are increasingly being [removed from browsers](https://phoronix.com/news/Mozilla-Eyes-Dropping-Theora).  We too try to follow these norms.  Design will evolve per community needs — see discussion on ["Remove unsupported formats" (PR #16)](https://github.com/iiab/calibre-web/pull/16).
+As of Q4 2023, rarely used video formats (e.g. MKV, AVI... ?) were increasingly being [removed from browsers](https://phoronix.com/news/Mozilla-Eyes-Dropping-Theora).  We too try to follow these norms.  Design will evolve per community needs — see discussion on ["Remove unsupported formats" (PR #16)](https://github.com/iiab/calibre-web/pull/16).
 
 _In short for video, we strongly recommend MP4 or WebM in most all cases, as these can be played without hassle in most browsers._
 
