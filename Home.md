@@ -142,7 +142,7 @@ else:
 ```
 
 
-CAUTION: Calibre-Web sneakily renames each .webp cover file (originating by yt-dlp) to cover.jpg (https://github.com/iiab/calibre-web/blob/348651c55f6c3227edbc8c35b6d50b283eac1195/cps/editbooks.py#L933), even despite graphic internals remaining WebP!  This is very sloppy, but as of May 2024 we're going to continue to live with this (respecting Calibre-Web's awkward-but-still-functional upstream decision).
+CAUTION: Calibre-Web sneakily renames each .webp cover file (originating from yt-dlp) to cover.jpg (https://github.com/iiab/calibre-web/blob/348651c55f6c3227edbc8c35b6d50b283eac1195/cps/editbooks.py#L933), even despite graphic internals remaining WebP!  This is very sloppy, but as of May 2024 we're going to continue to live with this (respecting Calibre-Web's awkward-but-still-functional upstream decision).
 
 
 ## Download Online Media
