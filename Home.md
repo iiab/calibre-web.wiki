@@ -142,6 +142,9 @@ else:
 ```
 
 
+CAUTION: Calibre-Web sneakily renames each .webp cover files to cover.jpg (https://github.com/iiab/calibre-web/blob/348651c55f6c3227edbc8c35b6d50b283eac1195/cps/editbooks.py#L933) despite the graphic internals remaining WebP.  This is very sloppy, but as of May 2024 we're going to continue to live with this, respecting Calibre-Web's awkward-but-still-functional upstream decision.
+
+
 ## Download Online Media
 
 We support downloading from popular videos platforms like YouTube and Vimeo. For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
