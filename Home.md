@@ -96,7 +96,7 @@ We crop rectangular cover art so that it fits into a square ([PR #80](https://gi
 
 How is cover art chosen?  The 5-step write-up below is not yet complete (e.g. it only applies to "Download to IIAB" button) but it's a start:
 
-If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L270-L274:
+If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/db9d1e8f62412d1c3c7938dfd7c5eeb51d1f8c60/cps/uploader.py#L270C17-L274C34:
 
 1. Check Directory Existence
 
