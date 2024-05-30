@@ -96,7 +96,7 @@ We crop rectangular cover art so that it fits into a square ([PR #80](https://gi
 
 How is cover art chosen?  The 5-step write-up below is not yet complete (e.g. it only applies to "Download to IIAB" button) but it's a start:
 
-If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L268-L276:
+If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/e83c81e516257ee0625a1aea48a294d95cbcf860/cps/uploader.py#L270-L274:
 
 1. Check Directory Existence
 
@@ -116,10 +116,10 @@ for file in os.listdir(os.path.dirname(row['path'])):
 
 3. Check for Suitable Cover Image
 
-For each file, the function checks if it meets the criteria for a suitable cover image:
+For each file, the function checks if it meets the criteria for a suitable cover image (by checking if the cover image is named after the `video_id`):
 
 ```python
-if file.lower().endswith(('.webp', '.jpg', '.png', '.gif')) and os.path.splitext(file)[0] == os.path.splitext(os.path.basename(row['path']))[0]:
+if file.lower().endswith(('.webp', '.jpg', '.png', '.gif')) and os.path.splitext(file)[0] == video_id:
 ```
 
 4. Set Cover File Path
