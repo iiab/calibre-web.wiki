@@ -344,8 +344,8 @@ The integration allows users to implement custom code to extract specific inform
 
 _NB_ Here's a great way to see the actual content (e.g. schema and tables) of any .db (i.e. SQLite) file:
 
-- Run: PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install datasette
-- Run: `datasette /library/calibre-web/xklb-metadata.db -h 0.0.0.0 -p 8080`
+- Run as root: `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install datasette`
+- Run as root: `datasette /library/calibre-web/xklb-metadata.db -h 0.0.0.0 -p 8080`
 - Then browse to: http://box:8080
 
 
