@@ -342,7 +342,11 @@ Upon receiving download requests for media files with
 
 The integration allows users to implement custom code to extract specific information from the media and manage the associated files. By leveraging user-defined scripts or code snippets, it becomes possible to extract targeted details from the media content and efficiently move the files to the Calibre-Web library directory: `/library/calibre-web/`
 
-_NB_ `datasette /library/calibre-web/xklb-metadata.db -h 0.0.0.0 -p 8080`
+_NB_ Here's a great way to see the actual content (e.g. schema and tables) of any .db (i.e. SQLite) file:
+
+- Run: PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install datasette
+- Run: `datasette /library/calibre-web/xklb-metadata.db -h 0.0.0.0 -p 8080`
+- Then browse to: http://box:8080
 
 
 ### Key Components of editbooks.py and download.py
