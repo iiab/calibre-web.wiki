@@ -22,6 +22,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
    5. [[TODO] Supporting redownloading videos with the same ID](#todo-supporting-redownloading-videos-with-the-same-id)
+   6. [Testing](#testing)
 4. [Installation](#wrench-installation)
    1. [Upgrading](#upgrading)
    2. [How do I test a pull request (PR) ?](#how-do-i-test-a-pull-request-pr-)
@@ -373,6 +374,13 @@ Currrently our fork of Calibre-Web doesn't support redownloading videos with the
 4. **Error Handling and Recovery**: Sometimes, downloads may fail due to network issues, server errors, or other technical reasons. We need a mechanism for error recovery, allowing users to retry failed downloads.
 
 5. **Archival and Preservation**: For archival purposes or personal collections, it's important to have a reliable mechanism to update and maintain local copies of online content. Users should be able to preserve the integrity of their collections and access the latest versions of the content they care about.
+
+
+### Testing
+
+Example, to be expanded upon:
+
+- https://github.com/deldesir/tests/blob/main/test_yt_dlp_tbr.py
 
 
 ## :wrench: Installation
