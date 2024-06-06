@@ -290,17 +290,17 @@ pipx uninstall xklb
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.8.052:
+To revert to a prior version, e.g. 2.8.055:
 
 ```bash
-pipx install --force xklb==2.8.052
+pipx install --force xklb==2.8.055
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.8.052
+pipx install xklb==2.8.055
 ```
 
 To check xklb version:
@@ -318,7 +318,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2651-L2669), for example yt-dlp version `2024.5.27` as of [June 1, 2024](https://github.com/chapmanjacobd/library/blob/f64c178fa5a4513d38d3c21194849aec7d0efd57/pdm.lock#L2651-L2669).
+Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2651-L2669), for example yt-dlp version `2024.5.27` as of [June 1, 2024](https://github.com/chapmanjacobd/library/blob/7d0ea1f3ae712c0dd4085007a4a0fb0263ada3d4/pdm.lock#L2651-L2669).
 
 
 ### Integration of xklb in Calibre-Web
