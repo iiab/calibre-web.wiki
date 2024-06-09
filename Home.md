@@ -290,17 +290,17 @@ pipx uninstall xklb
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.8.055:
+To revert to a prior version, e.g. 2.8.059:
 
 ```bash
-pipx install --force xklb==2.8.055
+pipx install --force xklb==2.8.059
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.8.055
+pipx install xklb==2.8.059
 ```
 
 To check xklb version:
