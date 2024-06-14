@@ -318,7 +318,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2651-L2669), for example yt-dlp version `2024.5.27` as of [June 9, 2024](https://github.com/chapmanjacobd/library/blob/62a3f12ebf652be3646efcc7e01e4d198c2610d3/pdm.lock#L2651-L2669).
+Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2651-L2669), for example yt-dlp version `2024.5.27` as of [June 14, 2024](https://github.com/chapmanjacobd/library/blob/62a3f12ebf652be3646efcc7e01e4d198c2610d3/pdm.lock#L2651-L2669).
 
 
 ### Integration of xklb in Calibre-Web
@@ -378,7 +378,7 @@ Currrently our fork of Calibre-Web doesn't support redownloading videos with the
 
 ### Testing
 
-Example, to be expanded upon, with CI/CD needing become more automated: (using GitHub Actions, Ruff, etc)
+Example, to be expanded upon, with CI/CD needing to become more automated soon: (using GitHub Actions, Ruff, etc)
 
 - https://github.com/deldesir/tests/blob/main/test_yt_dlp_tbr.py
 
