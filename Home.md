@@ -505,7 +505,7 @@ As of June 2024, the Multipass virtual machine (VM) system is the easiest way to
 
 Do you have an Internet-in-a-Box with a **very recent** version of [Calibre-Web already installed](https://github.com/iiab/calibre-web/wiki#wrench-installation) ?
 
-If so, you can upgrade it to IIAB's latest video-enhanced version of Calibre-Web:
+If so, you can upgrade it to the latest video-enhanced version of IIAB Calibre-Web:
 
 ```
 sudo -i
