@@ -52,7 +52,7 @@ Internet-in-a-Box is extending Calibre-Web's E-book and audio capabilities — b
 
 The aim is to help you organize the most meaningful learning videos, illustrations and photos — rather than just traditional books.  <!-- the file formats traditionally associated with... manage their media, ensuring a smooth reading experience directly in their browser. -->
 
-Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated [covers a.k.a. thumbnails a.k.a. posters](https://github.com/iiab/calibre-web/wiki/Home/_edit#dont-judge-a-book-by-its-cover):
+Below is a list of the media formats (proposed in [EXTENSIONS_AUDIO, EXTENSIONS_VIDEO, EXTENSIONS_IMAGE](https://github.com/iiab/calibre-web/blob/cce14bfa0df86ae3e0adbfdaaa8a45a76ad106fb/cps/constants.py#L154-L156)) we've been working on to ensure full support, including upload, playback and display of associated [covers a.k.a. thumbnails a.k.a. posters](https://github.com/iiab/calibre-web/wiki#dont-judge-a-book-by-its-cover):
 
 **Video formats:**
 
