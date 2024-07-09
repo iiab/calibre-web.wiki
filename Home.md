@@ -277,7 +277,7 @@ For a quick test of xklb functionality:
 lb tubeadd test.db https://youtu.be/6GI0zANA3S4
 ```
 
-If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  This (fast) approach almost always works:
+If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  This (fast) approach often works: (but is not guaranteed!)
 
 ```bash
 pipx upgrade --include-injected xklb
