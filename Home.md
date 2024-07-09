@@ -509,7 +509,7 @@ If so, you can upgrade it to the latest video-enhanced version of IIAB Calibre-W
 
 ```
 sudo -i
-pipx upgrade --include-injected xklb
+pipx reinstall xklb
 cd /usr/local/calibre-web-py3
 git pull https://github.com/iiab/calibre-web --no-rebase --no-edit
 cd /opt/iiab/iiab
