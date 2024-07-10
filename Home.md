@@ -283,11 +283,11 @@ If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be 
 pipx upgrade --include-injected xklb
 ```
 
-Alternative method: (slower but guaranteed!)
+Alternative method, that works better to upgrade yt-dlp: (slower but guaranteed!)
 
 ```bash
-pipx uninstall xklb
-pipx reinstall xklb
+pipx uninstall xklb    # 1st line MAY BE needed
+pipx reinstall xklb    # 2nd line ALWAYS needed
 ```
 
 To revert to a prior version, e.g. 2.8.067:
