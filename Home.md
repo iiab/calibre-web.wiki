@@ -286,8 +286,8 @@ pipx upgrade --include-injected xklb
 Alternative method, that works better to upgrade yt-dlp: (slower but guaranteed!)
 
 ```bash
-pipx uninstall xklb    # 1st line MAY BE needed
-pipx reinstall xklb    # 2nd line ALWAYS needed
+pipx uninstall xklb    # 1st line MAY BE needed?
+pipx reinstall xklb    # 2nd line ALWAYS needed!
 ```
 
 To revert to a prior version, e.g. 2.8.071:
@@ -318,7 +318,9 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2665-L2683), for example yt-dlp version `2024.7.9` as of [July 15, 2024](https://github.com/chapmanjacobd/library/blob/693728f5c4a5741098df8362b00083c6e08d25c2/pdm.lock#L2665-L2683).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2665-L2683), for example yt-dlp "stable" version `2024.7.9` as of [July 15, 2024](https://github.com/chapmanjacobd/library/blob/693728f5c4a5741098df8362b00083c6e08d25c2/pdm.lock#L2665-L2683).
+
+Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip).
 
 
 ### Integration of xklb in Calibre-Web
