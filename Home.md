@@ -540,6 +540,7 @@ git pull https://github.com/iiab/iiab --no-rebase --no-edit
 9. Run these 7 commands within your IIAB VM: (the **bold part** below is just an example... _paste in your own results from STEP 6 above, INSTEAD OF THE BOLD PART!_)
 
    > sudo -i<br>
+pipx reinstall xklb<br>
 cd /usr/local/calibre-web-py3<br>
 git pull https://github.com/iiab/calibre-web --no-rebase --no-edit<br>
 git pull **https://github.com/deldesir/calibre-web deldesir-database** --no-rebase --no-edit<br>
