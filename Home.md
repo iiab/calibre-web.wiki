@@ -97,7 +97,7 @@ We crop rectangular cover art so that it fits into a square ([PR #80](https://gi
 
 How is cover art chosen?  The 5-step write-up below is not yet complete (e.g. it only applies to "Download to IIAB" button) but it's a start:
 
-If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/63ff431a002f1615296a3295e602a2a189a41a9f/cps/uploader.py#L270C16-L282C88:
+If a matching cover is found in the video file's directory, it is set as the cover; otherwise, a default cover is used. Here is how it's done in https://github.com/iiab/calibre-web/blob/b9b057edb744f2751096782981b84961f645a668/cps/uploader.py#L273-L286:
 
 1. Check Directory Existence
 
@@ -290,17 +290,17 @@ pipx uninstall xklb    # 1st line MAY BE needed
 pipx reinstall xklb    # 2nd line ALWAYS needed
 ```
 
-To revert to a prior version, e.g. 2.8.070:
+To revert to a prior version, e.g. 2.8.071:
 
 ```bash
-pipx install --force xklb==2.8.070
+pipx install --force xklb==2.8.071
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.8.070
+pipx install xklb==2.8.071
 ```
 
 To check xklb version:
@@ -318,7 +318,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2668-L2686), for example yt-dlp version `2024.7.9` as of [July 12, 2024](https://github.com/chapmanjacobd/library/blob/4433118e896905c3b04147a9864443c3c52830d8/pdm.lock#L2668-L2686).
+Finally, you can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2665-L2683), for example yt-dlp version `2024.7.9` as of [July 15, 2024](https://github.com/chapmanjacobd/library/blob/693728f5c4a5741098df8362b00083c6e08d25c2/pdm.lock#L2665-L2683).
 
 
 ### Integration of xklb in Calibre-Web
