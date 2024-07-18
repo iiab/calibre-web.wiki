@@ -510,7 +510,19 @@ As of July 2024, the Multipass virtual machine (VM) system is the easiest way to
 
 Do you have an Internet-in-a-Box with a **very recent** version of [Calibre-Web already installed](https://github.com/iiab/calibre-web/wiki#wrench-installation) ?
 
-If so, you can upgrade it to the latest video-enhanced version of IIAB Calibre-Web:
+If so, you can upgrade it to the latest (video-enhanced version of) IIAB Calibre-Web in about 1 minute, by running:
+
+```
+sudo iiab-update -f
+```
+
+If you also want to upgrade Ansible and IIAB core software including Admin Console, run the following instead: (which that takes a few minutes)
+
+```
+sudo iiab-update
+```
+
+Finally, here are the older/manual steps for upgrading Calibre-Web, just for the record:
 
 ```
 sudo -i
