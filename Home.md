@@ -319,7 +319,11 @@ yt-dlp --version                                           # e.g. if /usr/local/
 
 You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2665-L2683), for example yt-dlp "stable" version `2024.7.9` as of [July 15, 2024](https://github.com/chapmanjacobd/library/blob/693728f5c4a5741098df8362b00083c6e08d25c2/pdm.lock#L2665-L2683).
 
-Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip).
+Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
+
+```
+pipx inject --pip-args="--upgrade --pre" -f xklb yt-dlp[default]
+```
 
 
 ### Integration of xklb in Calibre-Web
