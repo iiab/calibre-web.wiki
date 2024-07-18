@@ -325,6 +325,8 @@ Finally, yt-dlp offers [2 other release channels (nightly, master)](https://gith
 pipx inject --pip-args="--upgrade --pre" -f xklb yt-dlp[default]
 ```
 
+If you choose the "nightly" rolling release of yt-dlp, also consider installing it **automatically** during your IIAB Calibre-Web initial install ([example](https://github.com/iiab/iiab/blob/3d6a11635278543680636e767f078e0acb61c7d2/roles/calibre-web/tasks/install.yml#L90-L91)), and **regularly** upgrade it using the [iiab-update](#upgrading) command ([example](https://github.com/iiab/iiab/blob/3d6a11635278543680636e767f078e0acb61c7d2/scripts/iiab-update#L55-L56)).
+
 
 ### Integration of xklb in Calibre-Web
 
