@@ -516,7 +516,7 @@ If so, use [iiab-update](https://github.com/iiab/iiab/blob/master/scripts/iiab-u
 sudo iiab-update -f
 ```
 
-If you also want to upgrade Ansible and IIAB core software including Admin Console, run the following instead: (takes a few more minutes)
+If you also want to upgrade Ansible and IIAB core software including Admin Console, run the following instead: (takes a few more minutes!)
 
 ```
 sudo iiab-update
