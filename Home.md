@@ -534,6 +534,8 @@ git pull https://github.com/iiab/iiab --no-rebase --no-edit
 ./runrole --reinstall calibre-web
 ```
 
+In all cases, please [back up everything](https://github.com/iiab/iiab/tree/master/roles/calibre-web#back-up-everything) — to protect your books and videos/media as necessary!
+
 
 ### How do I test a pull request (PR) ?
 
