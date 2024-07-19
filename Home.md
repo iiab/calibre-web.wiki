@@ -512,7 +512,7 @@ As of July 2024, the Multipass virtual machine (VM) system is the easiest way to
 
 Do you have an Internet-in-a-Box with a **very recent** version of [Calibre-Web already installed](https://github.com/iiab/calibre-web/wiki#wrench-installation) ?
 
-If so, use [iiab-update](https://github.com/iiab/iiab/blob/master/scripts/iiab-update) to upgrade to the latest (video-enhanced version of) IIAB Calibre-Web in about 1 minute, by running:
+If so, use [iiab-update](https://github.com/iiab/iiab/blob/master/scripts/iiab-update) to [upgrade](https://wiki.iiab.io/go/FAQ#Can_I_upgrade_IIAB_software%3F) to the latest (video-enhanced version of) IIAB Calibre-Web in about 1 minute, by running:
 
 ```
 sudo iiab-update -f
