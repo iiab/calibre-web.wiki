@@ -432,7 +432,7 @@ As of July 2024, the Multipass virtual machine (VM) system is the easiest way to
 
    🍒 GURU TIPS 🍒
 
-   _WARNING: Keep the VM named `box` on Windows, to simplify your life!_  Why?  In 2024 Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#3346](https://github.com/canonical/multipass/issues/3346)) _otherwise the VM can never be rebooted!_
+   _WARNING: Keep the VM named `box` on Windows, to simplify your life!_  Why?  In 2024 Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)) _otherwise the VM can never be rebooted!_
 
    So if you must create a 2nd IIAB VM on Windows, then you MUST during first boot of the VM: (1) set `iiab_hostname:` in the VM's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to the exact same hostname set by Multipass, AND (2) verify that `/etc/hostname` is likewise correct.
 
