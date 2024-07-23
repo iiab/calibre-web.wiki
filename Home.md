@@ -289,17 +289,17 @@ Alternative method, that works better to upgrade yt-dlp: (slower but guaranteed!
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.9.002:
+To revert to a prior version, e.g. 2.9.004:
 
 ```bash
-pipx install --force xklb==2.9.002
+pipx install --force xklb==2.9.004
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.9.002
+pipx install xklb==2.9.004
 ```
 
 To check xklb version:
@@ -317,7 +317,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2607-L2625), for example yt-dlp "stable" version `2024.7.16` as of [July 22, 2024](https://github.com/chapmanjacobd/library/blob/a23ae3495ffeaa400fc47162184b61b8e44a0798/pdm.lock#L2607-L2625).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2607-L2625), for example yt-dlp "stable" version `2024.7.16` as of [July 23, 2024](https://github.com/chapmanjacobd/library/blob/f253959d6de2c980fe42238ede2b908ef762c4a8/pdm.lock#L2607-L2625).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
@@ -325,7 +325,7 @@ Finally, yt-dlp offers [2 other release channels (nightly, master)](https://gith
 pipx inject --pip-args="--upgrade --pre" -f xklb yt-dlp[default]
 ```
 
-If you choose the "nightly" rolling release of yt-dlp, also consider installing it **automatically** during your IIAB Calibre-Web initial install ([example](https://github.com/iiab/iiab/blob/ae2327e23a25f7ec247139e17eead3cac6bfe8b4/roles/calibre-web/tasks/install.yml#L86-L110)), and **regularly** upgrade it using the [iiab-update](#upgrading) command ([example](https://github.com/iiab/iiab/blob/ae2327e23a25f7ec247139e17eead3cac6bfe8b4/scripts/iiab-update#L63-L67)).
+If you choose the "nightly" rolling release of yt-dlp, also consider installing it **automatically** during your IIAB Calibre-Web initial install ([example](https://github.com/iiab/iiab/blob/411240da746fdebc607a61cbe6d5b806f289d498/roles/calibre-web/tasks/install.yml#L90-L114)), and **regularly** upgrade it using the [iiab-update](#upgrading) command ([example](https://github.com/iiab/iiab/blob/ae2327e23a25f7ec247139e17eead3cac6bfe8b4/scripts/iiab-update#L63-L67)).
 
 
 ### Integration of xklb in Calibre-Web
