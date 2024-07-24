@@ -563,9 +563,9 @@ BOLD PART!_)
 sudo git pull **https://github.com/deldesir/calibre-web deldesir-database** --no-rebase --no-edit<br>
 sudo iiab-update -f<br>
 
-   If it asks you to set an email address, go ahead and do that.
+   If the "git pull" command above requires an email address, go ahead and set *any* email address.
 
-   Just for the record, here is the old way...
+   Finally, here are the older/manual steps, just for the record:
 
    > sudo -i<br>
 cd /usr/local/calibre-web-py3<br>
