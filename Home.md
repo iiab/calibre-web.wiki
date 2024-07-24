@@ -16,8 +16,8 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    1. [Setting the Maximum Number of Videos to Download](#setting-the-maximum-number-of-videos-to-download)
    2. [Tweaking Video Quality](#tweaking-video-quality)
    3. [Warning about overweight videos!](#warning-about-overweight-videos)
-3. [Back-end](#gear-back-end)
-   1. [xklb and yt-dlp Back-end Integration](#xklb-and-yt-dlp-back-end-integration)
+3. [Backend](#gear-backend)
+   1. [xklb and yt-dlp Backend Integration](#xklb-and-yt-dlp-backend-integration)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
    3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
@@ -238,13 +238,13 @@ Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi
 2024-01-01 WARNING: Long videos and large channels/playlists do not yet work ([#79](https://github.com/iiab/calibre-web/issues/79)).
 
 
-## :gear: Back-end
+## :gear: Backend
 
-### xklb and yt-dlp Back-end Integration
+### xklb and yt-dlp Backend Integration
 
 [xklb](https://github.com/chapmanjacobd/library) must be installed, which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
-The integration of **xklb** and **yt-dlp** provides a robust back-end solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
+The integration of **xklb** and **yt-dlp** provides a robust backend solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
 
 - **Online Video Download Support:** Described in [#7](https://github.com/iiab/calibre-web/issues/7), and implemented by [PR #6](https://github.com/iiab/calibre-web/pull/6).
 - **Download Tasks Tracking:** Described in [#8](https://github.com/iiab/calibre-web/issues/8) and [#9](https://github.com/iiab/calibre-web/issues/9), implemented by [PR #10](https://github.com/iiab/calibre-web/pull/10), and improved with [PR #18](https://github.com/iiab/calibre-web/pull/18).
@@ -277,13 +277,13 @@ For a quick test of xklb functionality:
 lb tubeadd test.db https://youtu.be/6GI0zANA3S4
 ```
 
-If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  This (fast) approach often works: (but is not guaranteed!)
+If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  Unfortunately, the approach below often fails to upgrade yt-dlp: (e.g. if xklb itself does not have an upgrade available)
 
 ```bash
 pipx upgrade --include-injected xklb
 ```
 
-Alternative method, that works better to upgrade yt-dlp: (slower but guaranteed!)
+So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no matter which-or-both have an upgrade available)
 
 ```bash
 pipx reinstall xklb
