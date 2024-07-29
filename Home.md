@@ -317,7 +317,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2607-L2625), for example yt-dlp "stable" version `2024.7.25` as of [July 25, 2024](https://github.com/chapmanjacobd/library/blob/8b15b84b22349f9b6751adf8d84cf2f7694ce3a9/pdm.lock#L2607-L2625).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2607-L2625), for example yt-dlp "stable" version `2024.7.25` as of [July 28, 2024](https://github.com/chapmanjacobd/library/blob/e2c675f5578d646bd689a4759ced6cb22788ee2e/pdm.lock#L2607-L2625).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
