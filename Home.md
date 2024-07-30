@@ -242,9 +242,9 @@ Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi
 
 ### xklb and yt-dlp Backend Integration
 
-[xklb](https://github.com/chapmanjacobd/library) must be installed, which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
+IIAB Calibre-Web installs [xklb](https://github.com/chapmanjacobd/library), which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
-The integration of **xklb** and **yt-dlp** provides a robust backend solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
+This integration of **xklb** and **yt-dlp** provides a robust backend solution for downloading and organizing learning video downloads.  These help streamline handling of media from sources like YouTube, validate URLs for download, etc:
 
 - **Online Video Download Support:** Described in [#7](https://github.com/iiab/calibre-web/issues/7), and implemented by [PR #6](https://github.com/iiab/calibre-web/pull/6).
 - **Download Tasks Tracking:** Described in [#8](https://github.com/iiab/calibre-web/issues/8) and [#9](https://github.com/iiab/calibre-web/issues/9), implemented by [PR #10](https://github.com/iiab/calibre-web/pull/10), and improved with [PR #18](https://github.com/iiab/calibre-web/pull/18).
