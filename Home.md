@@ -518,13 +518,13 @@ If so, use [iiab-update](https://github.com/iiab/iiab/blob/master/scripts/iiab-u
 sudo iiab-update -f
 ```
 
-If your IIAB is a Multipass VM named `box`, you can of course automate the above from the host PC:
+If your IIAB is a Multipass VM named `box`, you can automate the above from your host PC:
 
 ```
 multipass exec box -- sudo iiab-update -f
 ```
 
-The above approaches apply OS apt updates too.  If you **also** want IIAB core software upgraded (Ansible, Admin Console, etc), run the following instead: (takes a few more minutes!)
+FYI the above approaches update your [/opt/iiab/iiab](https://github.com/iiab/iiab) as well.  If you **also** want OS apt updates and upgrading of (Ansible, Admin Console), then run the following instead: (takes a few more minutes!)
 
 ```
 sudo iiab-update
