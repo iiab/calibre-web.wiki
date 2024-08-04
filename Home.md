@@ -524,7 +524,7 @@ If your IIAB is a Multipass VM named `box`, you can automate the above from your
 multipass exec box -- sudo iiab-update -f
 ```
 
-FYI the above approaches update your [/opt/iiab/iiab](https://github.com/iiab/iiab) as well.  If you **also** want OS apt updates and upgrading of (Ansible, Admin Console), then run the following instead: (takes a few more minutes!)
+FYI both above approaches update your [/opt/iiab/iiab](https://github.com/iiab/iiab) as well.  If you **also** want OS apt updates and upgrading of (Ansible, Admin Console), then run the following instead: (takes a few more minutes!)
 
 ```
 sudo iiab-update
