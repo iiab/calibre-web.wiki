@@ -530,6 +530,12 @@ FYI the above approaches update your [/opt/iiab/iiab](https://github.com/iiab/ii
 sudo iiab-update
 ```
 
+If your IIAB is a Multipass VM named box, you can automate the above from your host PC, and reboot the VM for good measure:
+
+```
+multipass exec box sudo iiab-update && multipass restart box
+```
+
 Finally, here are the older/manual steps for upgrading Calibre-Web, just for the record:
 
 ```
