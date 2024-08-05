@@ -518,7 +518,7 @@ If so, use [iiab-update](https://github.com/iiab/iiab/blob/master/scripts/iiab-u
 sudo iiab-update -f
 ```
 
-If your IIAB is a Multipass VM named `box`, you can automate the above from your host PC:
+If your IIAB is a Multipass VM named `box`, you can automate the above from your Host PC:
 
 ```
 multipass exec box -- sudo iiab-update -f
@@ -530,7 +530,7 @@ FYI both above approaches update your [/opt/iiab/iiab](https://github.com/iiab/i
 sudo iiab-update
 ```
 
-If your IIAB is a Multipass VM named box, you can automate the above from your host PC, and reboot the VM for good measure:
+If your IIAB is a Multipass VM named box, you can automate the above from your Host PC, and reboot the VM for good measure:
 
 ```
 multipass exec box sudo iiab-update && multipass restart box
