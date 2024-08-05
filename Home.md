@@ -402,9 +402,9 @@ As of August 2024, the Multipass virtual machine (VM) system is the easiest way 
    multipass version
    ```
 
-   **WARNING: Many Windows PCs and laptops require that you turn on Hardware "VIRTUALIZATION" in your computer's BIOS.  To [change your BIOS settings](https://bce.berkeley.edu/enabling-virtualization-in-your-pc-bios.html), turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2 or F10 or similar.**
+   **WARNING: Windows 10+ "Pro" works best, as Windows 10+ "Home" [also requires](https://multipass.run/docs/driver#supported-drivers) VirtualBox to be installed.**  <!-- Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL!  BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.** --> <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
 
-   **WARNING: Windows 10+ "Pro" should definitely work.  Windows 10+ "Home" might also work, starting in 2024.  Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL (it might ask you to install Oracle VM VirtualBox, instead of Microsoft's Hyper-V, and other nightmares!)  RECAP: BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.**  <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
+   **WARNING: Many Windows PCs and laptops require that you turn on Hardware "VIRTUALIZATION" in your computer's BIOS.  To [change your BIOS settings](https://youtu.be/Bo5IqUXvyxQ?t=72), turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12.**
 
 1) If you're on Linux, run:
 
