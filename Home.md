@@ -289,17 +289,17 @@ So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no 
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.9.043:
+To revert to a prior version, e.g. 2.9.045:
 
 ```bash
-pipx install --force xklb==2.9.043
+pipx install --force xklb==2.9.045
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.9.043
+pipx install xklb==2.9.045
 ```
 
 To check xklb version:
@@ -317,7 +317,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2491-L2509), for example yt-dlp "stable" version `2024.8.6` as of [September 5, 2024](https://github.com/chapmanjacobd/library/blob/970088d5e208fb488712a809e30e6a4cb40a9212/pdm.lock#L2491-L2509).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2507-L2525), for example yt-dlp "stable" version `2024.8.6` as of [September 9, 2024](https://github.com/chapmanjacobd/library/blob/3b4bbb56b366a8201c6a47f072a19a25429f812f/pdm.lock#L2507-L2525).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
