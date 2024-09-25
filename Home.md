@@ -585,7 +585,7 @@ git pull https://github.com/iiab/calibre-web --no-rebase --no-edit<br>
 git pull **https://github.com/deldesir/calibre-web deldesir-database** --no-rebase --no-edit<br>
 cd /opt/iiab/iiab<br>
 git pull https://github.com/iiab/iiab --no-rebase --no-edit<br>
-./runrole --reinstall calibre-web
+./runrole --reinstall calibre-web &nbsp; &nbsp; &nbsp; &#35; Though `systemctl restart calibre-web` is sometimes enough!
 
 
 ### Can I transplant an old Calibre-Web and its content, to a new IIAB?
