@@ -289,17 +289,17 @@ So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no 
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.9.061:
+To revert to a prior version, e.g. 2.9.062:
 
 ```bash
-pipx install --force xklb==2.9.061
+pipx install --force xklb==2.9.062
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.9.061
+pipx install xklb==2.9.062
 ```
 
 To check xklb version:
@@ -317,7 +317,7 @@ yt-dlp --version                                           # e.g. if /usr/local/
 /root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2803-L2821), for example yt-dlp "stable" version `2024.9.27` as of [September 28, 2024](https://github.com/chapmanjacobd/library/blob/06c49df1f8729b945d9e213a5690a25c0987ff90/pdm.lock#L2803-L2821).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L2817-L2835), for example yt-dlp "stable" version `2024.9.27` as of [October 2, 2024](https://github.com/chapmanjacobd/library/blob/763fa70a7f30971591ff36834553dc3909f05c53/pdm.lock#L2817-L2835).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
@@ -392,7 +392,7 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 ## :wrench: Installation
 
-As of September 2024, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of October 2024, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass 1.14.0+](https://multipass.run/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
