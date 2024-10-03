@@ -289,17 +289,17 @@ So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no 
 pipx reinstall xklb
 ```
 
-To revert to a prior version, e.g. 2.9.062:
+To revert to a prior version, e.g. 2.9.063:
 
 ```bash
-pipx install --force xklb==2.9.062
+pipx install --force xklb==2.9.063
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall xklb
-pipx install xklb==2.9.062
+pipx install xklb==2.9.063
 ```
 
 To check xklb version:
