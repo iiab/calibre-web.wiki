@@ -385,7 +385,7 @@ Currrently our fork of Calibre-Web doesn't support redownloading videos with the
 
 ### Testing
 
-Example, to be expanded upon, with CI/CD needing to become more automated soon: (using GitHub Actions, Ruff, etc)
+Example, to be expanded upon, with CI/CD needing to become more automated soon: (using GitHub Actions, Ruff, Selenium, etc)
 
 - https://github.com/deldesir/tests/blob/main/test_yt_dlp_tbr.py
 
