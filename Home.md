@@ -17,7 +17,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
    2. [Tweaking Video Quality](#tweaking-video-quality)
    3. [Warning about overweight videos!](#warning-about-overweight-videos)
 3. [Backend](#gear-backend)
-   1. [xklb and yt-dlp Backend Integration](#xklb-and-yt-dlp-backend-integration)
+   1. [xklb and yt-dlp Installation](#xklb-and-yt-dlp-installation)
    2. [Integration of xklb in Calibre-Web](#integration-of-xklb-in-calibre-web)
    3. [Key Components of editbooks.py and download.py](#key-components-of-editbookspy-and-downloadpy)
    4. [Two evolving efforts as of 2023-11-07](#two-evolving-efforts-as-of-2023-11-07)
