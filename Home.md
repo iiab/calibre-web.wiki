@@ -240,7 +240,7 @@ Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi
 
 ## :gear: Backend
 
-### xklb and yt-dlp Backend Integration
+### xklb and yt-dlp Installation
 
 IIAB Calibre-Web installs [xklb](https://github.com/chapmanjacobd/library), which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
