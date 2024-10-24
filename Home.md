@@ -332,6 +332,8 @@ If you choose the "nightly" rolling release of yt-dlp, also consider installing 
 
 **xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of an additional database (`/library/calibre-web/xklb-metadata.db`) to store additional metadata that Calibre-Web was not originally designed for — e.g. captions/subtitles/transcripts/lyrics.  <!-- media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval. -->
 
+UNRESOLVED: Will audiobooks sometimes violate the assumption that all transcripts are stored on the xklb side (xklb-metadata.db) ?  If so, where exactly will these transcripts be stored on the Calibre-Web side (metadata.db ?) — and how will they be searchable?
+
 ASIDE: Two associated database files (`xklb-metadata.db-shm` for shared memory and `xklb-metadata.db-wal` for rollback journal) are temporary and [can generally be ignored](https://stackoverflow.com/questions/7778723/what-are-the-db-shm-and-db-wal-extensions-in-sqlite-databases).
 
 #### 1. Creating a Database for Media Information
