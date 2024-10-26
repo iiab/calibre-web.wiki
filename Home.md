@@ -248,6 +248,7 @@ This integration of **xklb** and **yt-dlp** provides a robust backend solution f
 
 - **Online Video Download Support:** Described in [#7](https://github.com/iiab/calibre-web/issues/7), and implemented by [PR #6](https://github.com/iiab/calibre-web/pull/6).
 - **Download Tasks Tracking:** Described in [#8](https://github.com/iiab/calibre-web/issues/8) and [#9](https://github.com/iiab/calibre-web/issues/9), implemented by [PR #10](https://github.com/iiab/calibre-web/pull/10), and improved with [PR #18](https://github.com/iiab/calibre-web/pull/18).
+- Searching thru video subtitles/captions/transcripts/lyrics — expected Q3 2024: [PR #244](https://github.com/iiab/calibre-web/pull/244)
 
 <!-- Support online video download: [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/27) -->
 <!-- **Fixes for URL Validation and Author Name:** Resolved in [PR deldesir/calibre-web-old#28](https://github.com/deldesir/calibre-web-old/pull/28) -->
