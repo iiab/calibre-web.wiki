@@ -422,12 +422,12 @@ As of November 2024, the Multipass virtual machine (VM) system is the easiest wa
 2) If you're on Linux, install everything by running:
 
    ```
-   multipass launch 24.10 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
 
    <!-- (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).) -->
 
-   2a. Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 24.10 does not work on Linux — use this older version instead: -->
+   2a. Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 25.04 does not work on Linux — use this older version instead: -->
 
    ```
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
