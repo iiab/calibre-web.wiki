@@ -1,6 +1,4 @@
-# IIAB Calibre-Web
-
-_Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
+_**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**_
 
 [Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an open-source, web-based eBook server based on the popular [Calibre](https://calibre-ebook.com/) eBook management tool (initial release 2006). It provides a user-friendly interface for organizing, converting, reading and listening to e-books.
 
