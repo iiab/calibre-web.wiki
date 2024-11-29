@@ -175,6 +175,9 @@ If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
 2. For comprehensive updates, including OS and Ansible:
    ```bash
    sudo iiab-update
+   ```
+   > Again, this can be automated from your host machine using:
+   ```bash
    multipass exec box sudo iiab-update && multipass restart box
    ```
 
