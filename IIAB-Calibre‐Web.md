@@ -5,6 +5,7 @@ _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**
 Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
 1. **[Getting Started](#1-getting-started)**
+   - [Navigating the Interface](#navigating-the-interface)
 
 2. **Media Management**
    - Supported Media Types
@@ -61,6 +62,28 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
     - Additional Documentation
     - Tutorials and Guides
     - External Links and References
+
+---
+
+## Navigating the Interface
+
+1. **Access the Web Interface**  
+   Open a web browser and navigate to:  
+   ```
+   http://<VM-IP-Address>/books
+   ```
+   Replace `<VM-IP-Address>` with your VM’s actual IP address (from `multipass list` or `hostname -I`).
+
+2. **Log In**  
+   - Username: `Admin`  
+   - Password: `changeme`  
+
+3. **Download a Video**  
+   - Paste a YouTube video URL (or small playlist/channel) using the **Download to IIAB** button.
+   - Monitor progress using the **Tasks** button.
+
+4. **Explore Media**  
+   - Click **Internet in a Box** to view and organize downloaded videos, books, and other media.
 
 ---
 
