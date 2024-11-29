@@ -5,12 +5,8 @@ _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**
 Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
 1. **[Getting Started](#1-getting-started)**
-   - [Installation](#installation)
-     - [Monitoring Installation](#monitoring-installation)
-   - [Navigating the Interface](#navigating-the-interface)
-   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web)
 
-3. **Media Management**
+2. **Media Management**
    - Supported Media Types
      - E-books and Audiobooks
      - Videos and Images
@@ -23,24 +19,25 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - Tweaking Video Quality
      - Download Process and Steps
 
-4. **Metadata Management**
+3. **Metadata Management**
    - Metadata Extraction and Preservation
    - Editing Metadata
    - Metadata Handling
 
-5. **User Guide**
+4. **User Guide**
    - Managing Collections and Bookshelves
    - Searching and Browsing Media
    - Customizing Preferences
 
-6. **Installation and Setup**
-   - System Requirements
-   - Installation Steps
-   - Upgrading IIAB Calibre-Web
+5. **[Installation and Setup](#5-installation-and-setup)**
+   - [System Requirements](#system-requirements)
+   - [Installation Steps](#installation-steps)
+     - [Monitoring Installation](#monitoring-installation)
    - Post-Installation Configuration
    - Configuration Options
+   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web)
 
-7. **Troubleshooting and Known Issues**
+6. **Troubleshooting and Known Issues**
    - Common Issues and Solutions
    - Known Issues and Workarounds
    - How to Check Logs
@@ -48,11 +45,11 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - System Requirements and Compatibility
    - FAQ
 
-8. **Community and Feedback**
+7. **Community and Feedback**
     - Providing Feedback
     - Contributing to IIAB Calibre-Web
 
-9. **Developer Guide**
+8. **Developer Guide**
    - Codebase Overview
    - Endpoints Documentation
    - Backend Development Tips
@@ -60,17 +57,18 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - xklb and yt-dlp Integration
    - Database Schema
 
-10. **Resources**
+9. **Resources**
     - Additional Documentation
     - Tutorials and Guides
     - External Links and References
 
 ---
 
-## 1. Getting Started
+## 5. Installation and Setup
 
 As of November 2024, the Multipass virtual machine (VM) system is the easiest way to install IIAB Calibre-Web. Before you dive in the installation process, ensure the following system requirements are met:
 
+### System Requirements
 - **Operating System**: Linux, Windows 10+ (Pro preferred), or macOS
 - **Hardware**: A computer with at least **8 GB RAM**
 - **Multipass**: Version **1.14.1+** is required. Ensure your version is up-to-date by running:
@@ -79,7 +77,7 @@ As of November 2024, the Multipass virtual machine (VM) system is the easiest wa
   ```
   > ⚠️ **Note for Windows Users**: Windows Home requires VirtualBox for Multipass. Ensure **hardware virtualization** (e.g., Intel VT-x or AMD-V) is enabled in your BIOS. Follow [[this guide](https://youtu.be/Bo5IqUXvyxQ?t=72)](https://youtu.be/Bo5IqUXvyxQ?t=72) for enabling virtualization.
 
-### Installation
+### Installation Steps
 
 1. **Install Multipass**  
    Download and install **Multipass 1.14.1+** from [[multipass.run](https://multipass.run/install)](https://multipass.run/install).
@@ -136,29 +134,7 @@ Once the Multipass VM is running, installation of IIAB Calibre-Web will begin au
    tail -f /opt/iiab/iiab/iiab-install.log
    ```
 
-## Navigating the Interface
-
-1. **Access the Web Interface**  
-   Open a web browser and navigate to:  
-   ```
-   http://<VM-IP-Address>/books
-   ```
-   Replace `<VM-IP-Address>` with your VM’s actual IP address (from `multipass list` or `hostname -I`).
-
-2. **Log In**  
-   - Username: `Admin`  
-   - Password: `changeme`  
-
-3. **Download a Video**  
-   - Paste a YouTube video URL (or small playlist/channel) using the **Download to IIAB** button.
-   - Monitor progress using the **Tasks** button.
-
-4. **Explore Media**  
-   - Click **Internet in a Box** to view and organize downloaded videos, books, and other media.
-
----
-
-## Upgrading IIAB Calibre-Web
+### Upgrading IIAB Calibre-Web
 
 If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
 
