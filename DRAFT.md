@@ -67,7 +67,9 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 
 ---
 
-## Navigating the Interface
+## 1. Getting Started
+
+### Navigating the Interface
 
 1. **Access the Web Interface**  
    Open a web browser and navigate to:  
