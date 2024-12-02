@@ -41,7 +41,6 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Known Issues and Workarounds](#known-issues-and-workarounds) ❌❌❌
    - [How to Check Logs](#how-to-check-logs) ❌❌❌
    - [IIAB Directories Used](#iiab-directories-used) ❌❌❌
-   - [System Requirements and Compatibility](#system-requirements-and-compatibility) ❌❌❌
    - [FAQ](#faq) ❌❌❌
 
 7. **[Community and Feedback](#7-community-and-feedback)** ❌❌❌
