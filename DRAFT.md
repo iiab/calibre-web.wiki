@@ -14,7 +14,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Supported Formats](#supported-formats)
      - [Uploading Process](#uploading-process)
    - [Downloading Media](#downloading-media)
-     - [Supported Platforms and URLs](#supported-platforms-and-urls)
+     - [Supported URLs](#supported-urls)
      - [Tweaking Video Quality](#tweaking-video-quality)
      - [Download Process and Steps](#download-process-and-steps)
 
@@ -107,7 +107,7 @@ Use the **Upload** button to upload any ebook, audiobook or video.
 ### Downloading Media
 We support downloading from popular videos platforms like YouTube and Vimeo.
 
-#### Supported Platforms and URLs
+#### Supported URLs
 For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
 - Standard video URLs (e.g., https://www.youtube.com/watch?v=KFVdHDMcepw)
 - Short URLs (e.g., "youtu.be/KFVdHDMcepw")
