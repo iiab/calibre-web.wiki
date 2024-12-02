@@ -97,18 +97,30 @@ IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, 
 
 ### Uploading Media
 
+Use the **Upload** button to upload any ebook, audiobook or video.
+
 #### Uploading Process
-1. Navigate to the **Upload Media** section.
-2. Select the desired file(s) from your source directory.
-3. Assign relevant metadata or edit existing details before confirming the upload.
-4. Review the uploaded media in your library.
+1. Select the desired file(s) from your source directory.
+2. Assign relevant metadata or edit existing details before confirming the upload.
+3. Review the uploaded media in your library.
 
 ### Downloading Media
-
-Leverage IIAB Calibre-Web's robust downloading capabilities to fetch media from supported platforms.
+We support downloading from popular videos platforms like YouTube and Vimeo.
 
 #### Supported Platforms and URLs
-Download videos, audiobooks, or other media from platforms like YouTube, Vimeo, or publicly available URLs, ensuring compatibility with multiple sources.
+For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
+- Standard video URLs (e.g., https://www.youtube.com/watch?v=KFVdHDMcepw)
+- Short URLs (e.g., "youtu.be/KFVdHDMcepw")
+- Playlists URLs (e.g., https://www.youtube.com/playlist?list=PLJicmE8fK0EiFngx7wBddZDzxogj-shyW)
+- Individual video URLs from playlists (e.g., https://www.youtube.com/watch?v=KFVdHDMcepw&list=PLJicmE8fK0EiFngx7wBddZDzxogj-shyW&pp=iAQB)
+- Playlists of playlists (e.g., https://www.youtube.com/@TEDEd/playlists)
+- Channel URLs (e.g., https://www.youtube.com/@TEDEd)
+
+For Vimeo, while experimental, we can handle basic URLs. Do note that Vimeo covers are not currently working.
+
+After you log into Calibre-Web (at http://box/books), a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it). This works a bit like the command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
+
+If after clicking **Download to IIAB** you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them. If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name. Finally, a suitable subset of the channel or playlist's videos (e.g., 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
 
 #### Tweaking Video Quality
 <!-- TODO: enable adjustments of video quality settings, resolution, and formats before the download process to optimize storage usage or viewing preferences. Currently this is done in constants.py -->
@@ -117,6 +129,12 @@ Download videos, audiobooks, or other media from platforms like YouTube, Vimeo, 
 1. Enter the URL of the desired video via the **Download to IIAB** button.
 <!-- 2. Select download preferences, such as quality, format. -->
 2. Monitor the download progress in **Tasks** page and review the item once complete.
+
+---
+
+## 3. Metadata Management
+
+Important metadata associated with every uploaded or downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
 ---
 
