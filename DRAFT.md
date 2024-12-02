@@ -11,7 +11,6 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 
 2. **[Media Management](#2-media-management)** ✅❌❌
    - [Uploading Media](#uploading-media) ✅❌❌
-     - [Supported Formats](#supported-formats) ✅❌❌
      - [Uploading Process](#uploading-process) ✅❌❌
    - [Downloading Media](#downloading-media) ✅❌❌
      - [Supported URLs](#supported-urls) ✅✅✅
@@ -91,10 +90,7 @@ Feel free to adjust the status of any sections as needed!
 
 ## 2. Media Management
 
-Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats.
-
-#### Supported Formats
-IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
+Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
 
 ### Uploading Media
 
