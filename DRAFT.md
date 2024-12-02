@@ -33,6 +33,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Monitoring Installation](#monitoring-installation) ✅✅❌
    - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
    - [Configuration Options](#configuration-options) ✅❌❌
+     - [Enable Uploads](#enable-uploads) ✅✅❌
    - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
 
 6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ❌❌❌
