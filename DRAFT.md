@@ -93,7 +93,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats.
 
 #### Supported Formats
-IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, PDF, MP4, MP3, JPEG, and PNG, ensuring seamless integration into your library.
+IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
 
 #### Uploading Process
 1. Navigate to the **Upload Media** section.
