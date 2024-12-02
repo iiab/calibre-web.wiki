@@ -33,7 +33,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Installation Steps](#installation-steps) ✅✅❌
      - [Monitoring Installation](#monitoring-installation) ✅✅❌
    - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
-   - [Configuration Options](#configuration-options) ❌❌❌
+   - [Configuration Options](#configuration-options) ✅❌❌
    - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
 
 6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ❌❌❌
@@ -208,6 +208,11 @@ Once the Multipass VM is running, installation of IIAB Calibre-Web will begin au
    pgrep iiab -a
    tail -f /opt/iiab/iiab/iiab-install.log
    ```
+
+### Configuration Options
+
+#### Enable Uploads
+The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might be renamed to **Enable adding content** in future.)
 
 ### Upgrading IIAB Calibre-Web
 
