@@ -36,12 +36,12 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Enable Uploads](#enable-uploads) ✅✅❌
    - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
 
-6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ❌❌❌
-   - [Common Issues and Solutions](#common-issues-and-solutions) ❌❌❌
-   - [Known Issues and Workarounds](#known-issues-and-workarounds) ❌❌❌
-   - [How to Check Logs](#how-to-check-logs) ❌❌❌
-   - [IIAB Directories Used](#iiab-directories-used) ❌❌❌
-   - [FAQ](#faq) ❌❌❌
+6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ✅❌❌
+   - [Common Issues and Solutions](#common-issues-and-solutions) ✅❌❌
+   - [Known Issues and Workarounds](#known-issues-and-workarounds) ✅❌❌
+   - [How to Check Logs](#how-to-check-logs) ✅❌❌
+   - [IIAB Directories Used](#iiab-directories-used) ✅❌❌
+   - [FAQ](#faq) ✅✅❌
 
 7. **[Community and Feedback](#7-community-and-feedback)** ❌❌❌
     - [Providing Feedback](#providing-feedback) ❌❌❌
@@ -238,5 +238,10 @@ If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
    multipass exec box sudo iiab-update && multipass restart box
    ```
 
-
+## 6. Troubleshooting and Known Issues
+### Common Issues and Solutions
+### Known Issues and Workarounds
+### How to Check Logs
+### IIAB Directories Used
+### FAQ
 
