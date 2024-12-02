@@ -274,4 +274,16 @@ Also, look into these log files:
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
 
 ### FAQ
+#### _Can I transplant an old Calibre-Web and its content, to a new IIAB?_
+
+The safest approach is to transplant the older Calibre-Web and all of your content _together._
+
+WARNING: Do not upgrade Calibre-Web!
+
+1. Install the latest IIAB Calibre-Web onto your NEW IIAB.  (Ironically, it won't actually be used.  Most crucially, this installs xklb and yt-dlp.)  Then:
+   1. Run `sudo systemctl stop calibre-web`
+   2. Run `sudo mv /library/calibre-web /library/calibre-web.bkp`
+2. On your OLD IIAB, run `sudo systemctl stop calibre-web`
+   1. Copy the older `/library/calibre-web` (including all of its contents) to your NEW IIAB, ideally using `rsync -av` to carefully preserve all permissions etc.
+3. Reboot your NEW IIAB, and try it!
 
