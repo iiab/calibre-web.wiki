@@ -10,10 +10,6 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Navigating the Interface](#navigating-the-interface)
 
 2. **[Media Management](#2-media-management)**
-   - [Supported Media Types](#supported-media-types)
-     - [E-books and Audiobooks](#e-books-and-audiobooks)
-     - [Videos and Images](#videos-and-images)
-     - [Cover Art Handling](#cover-art-handling)
    - [Uploading Media](#uploading-media)
      - [Supported Formats](#supported-formats)
      - [Uploading Process](#uploading-process)
@@ -89,6 +85,36 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 
 4. **Explore Media**  
    - Click **Internet in a Box** to view and organize downloaded videos, books, and other media.
+
+---
+
+## 2. Media Management
+
+Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats.
+
+#### Supported Formats
+IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, PDF, MP4, MP3, JPEG, and PNG, ensuring seamless integration into your library.
+
+#### Uploading Process
+1. Navigate to the **Upload Media** section.
+2. Select the desired file(s) or drag and drop them into the upload area.
+3. Assign relevant metadata or edit existing details before confirming the upload.
+4. Review the uploaded media in your library.
+
+### Downloading Media
+
+Leverage IIAB Calibre-Web's robust downloading capabilities to fetch media from supported platforms.
+
+#### Supported Platforms and URLs
+Download videos, audiobooks, or other media from platforms like YouTube, Vimeo, or publicly available URLs, ensuring compatibility with multiple sources.
+
+#### Tweaking Video Quality
+<!-- TODO: enable adjustments of video quality settings, resolution, and formats before the download process to optimize storage usage or viewing preferences. Currently this is done in constants.py -->
+
+#### Download Process and Steps
+1. Enter the URL of the desired video via the **Download to IIAB** button.
+<!-- 2. Select download preferences, such as quality, format. -->
+2. Monitor the download progress in **Tasks** page and review the item once complete.
 
 ---
 
