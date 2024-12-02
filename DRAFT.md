@@ -7,18 +7,18 @@ _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**
 Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
 1. **[Getting Started](#1-getting-started)** ✅❌❌
-   - [Navigating the Interface](#navigating-the-interface) ❌❌❌
+   - [Navigating the Interface](#navigating-the-interface) ✅❌❌
 
 2. **[Media Management](#2-media-management)** ✅❌❌
-   - [Uploading Media](#uploading-media) ❌❌❌
-     - [Supported Formats](#supported-formats) ❌❌❌
-     - [Uploading Process](#uploading-process) ❌❌❌
-   - [Downloading Media](#downloading-media) ❌❌❌
+   - [Uploading Media](#uploading-media) ✅❌❌
+     - [Supported Formats](#supported-formats) ✅❌❌
+     - [Uploading Process](#uploading-process) ✅❌❌
+   - [Downloading Media](#downloading-media) ✅❌❌
      - [Supported URLs](#supported-urls) ✅✅✅
-     - [Tweaking Video Quality](#tweaking-video-quality) ❌❌❌
+     - [Tweaking Video Quality](#tweaking-video-quality) ✅❌❌
      - [Download Process and Steps](#download-process-and-steps) ✅✅✅
 
-3. **[Metadata Management](#3-metadata-management)** ❌❌❌
+3. **[Metadata Management](#3-metadata-management)** ✅❌❌
    - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ❌❌❌
    - [Editing Metadata](#editing-metadata) ❌❌❌
    - [Metadata Handling](#metadata-handling) ❌❌❌
@@ -28,13 +28,13 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
-5. **[Installation and Setup](#5-installation-and-setup)** ❌❌❌
-   - [System Requirements](#system-requirements) ❌❌❌
-   - [Installation Steps](#installation-steps) ❌❌❌
-     - [Monitoring Installation](#monitoring-installation) ❌❌❌
-   - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
-   - [Configuration Options](#configuration-options) ❌❌❌
-   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ❌❌❌
+5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
+   - [System Requirements](#system-requirements) ✅✅❌
+   - [Installation Steps](#installation-steps) ✅✅❌
+     - [Monitoring Installation](#monitoring-installation) ✅✅❌
+   - [Post-Installation Configuration](#post-installation-configuration) ✅❌❌
+   - [Configuration Options](#configuration-options) ✅❌❌
+   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
 
 6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ❌❌❌
    - [Common Issues and Solutions](#common-issues-and-solutions) ❌❌❌
