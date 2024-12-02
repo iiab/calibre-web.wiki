@@ -36,11 +36,11 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Enable Uploads](#enable-uploads) ✅✅❌
    - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
 
-6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ✅❌❌
+6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ✅✅❌
    - [Common Issues and Solutions](#common-issues-and-solutions) ✅❌❌
    - [Known Issues and Workarounds](#known-issues-and-workarounds) ✅❌❌
-   - [How to Check Logs](#how-to-check-logs) ✅❌❌
-   - [IIAB Directories Used](#iiab-directories-used) ✅❌❌
+   - [How to Check Logs](#how-to-check-logs) ✅✅❌
+   - [IIAB Directories Used](#iiab-directories-used) ✅✅❌
    - [FAQ](#faq) ✅✅❌
 
 7. **[Community and Feedback](#7-community-and-feedback)** ❌❌❌
@@ -239,9 +239,39 @@ If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
    ```
 
 ## 6. Troubleshooting and Known Issues
+
+If the **Download to IIAB** button (or similar features) fail for you, in a repeated way:
+
+- Please open your browser's console by pressing **F12** (or `CTRL`+`SHIFT`+`J`, or `⌘`+`OPTION`+`J`) and then click **Console**.
+
+- Please post screenshots of BOTH (1) what is not working, and (2) the console's error messages — into a **New issue** (click the green button) after you log into: [github.com/iiab/calibre-web/issues](https://github.com/iiab/calibre-web/issues)
+
+- You can also inspect Network activity, in your browser console's **Network** tab:
+    - Look for requests related to the download process.
+    - Check for any requests marked as failed or with error status codes (4xx or 5xx).
+    - Pay attention to the response headers and content for potential error messages.
+
 ### Common Issues and Solutions
 ### Known Issues and Workarounds
+
 ### How to Check Logs
+First, click the **Tasks** button (to the right of **Download to IIAB**) to see error messages from particular downloads that might have failed.
+
+Also, look into these log files:
+
+- `/var/log/calibre-web.log` (tips below, if you want to change this)
+- `/var/log/xklb.log`
+- Run `journalctl -u calibre-web`
+- See also Calibre-Web's `-o <logfile>` command-line option, that's officially part of Calibre-Web [0.6.21+](https://github.com/janeczku/calibre-web/releases/tag/0.6.21) since 2023-10-21
+- See also [Calibre-Web's logging documention](https://github.com/janeczku/calibre-web/wiki/Configuration#logfile-configuration) as mentioned within [github.com/iiab/iiab/tree/master/roles/calibre-web#backend](https://github.com/iiab/iiab/tree/master/roles/calibre-web#backend)
+  1. To change Calibre-Web logging, log in to Calibre-Web (e.g. http://box.lan/books) then click **Admin** (by Tasks button, on top) **> Configuration / Edit Basic Configuration > Logfile Configuration**
+  2. Then change these 2 settings:
+     1. Log Level: `DEBUG`
+     2. Location and name of logfile: `/var/log/calibre-web.log`
+
 ### IIAB Directories Used
+- `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
+- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
+
 ### FAQ
 
