@@ -95,6 +95,8 @@ Effectively managing your digital media (ebooks, videos...) is at the core of II
 #### Supported Formats
 IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
 
+### Uploading Media
+
 #### Uploading Process
 1. Navigate to the **Upload Media** section.
 2. Select the desired file(s) from your source directory.
