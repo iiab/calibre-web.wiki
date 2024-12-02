@@ -6,60 +6,62 @@ _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**
 
 Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
-1. **[Getting Started](#1-getting-started)**
-   - [Navigating the Interface](#navigating-the-interface)
+1. **[Getting Started](#1-getting-started)** ✅❌❌
+   - [Navigating the Interface](#navigating-the-interface) ❌❌❌
 
-2. **[Media Management](#2-media-management)**
-   - [Uploading Media](#uploading-media)
-     - [Supported Formats](#supported-formats)
-     - [Uploading Process](#uploading-process)
-   - [Downloading Media](#downloading-media)
-     - [Supported URLs](#supported-urls)
-     - [Tweaking Video Quality](#tweaking-video-quality)
-     - [Download Process and Steps](#download-process-and-steps)
+2. **[Media Management](#2-media-management)** ✅❌❌
+   - [Uploading Media](#uploading-media) ❌❌❌
+     - [Supported Formats](#supported-formats) ❌❌❌
+     - [Uploading Process](#uploading-process) ❌❌❌
+   - [Downloading Media](#downloading-media) ❌❌❌
+     - [Supported URLs](#supported-urls) ✅✅✅
+     - [Tweaking Video Quality](#tweaking-video-quality) ❌❌❌
+     - [Download Process and Steps](#download-process-and-steps) ✅✅✅
 
-3. **[Metadata Management](#3-metadata-management)**
-   - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation)
-   - [Editing Metadata](#editing-metadata)
-   - [Metadata Handling](#metadata-handling)
+3. **[Metadata Management](#3-metadata-management)** ❌❌❌
+   - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ❌❌❌
+   - [Editing Metadata](#editing-metadata) ❌❌❌
+   - [Metadata Handling](#metadata-handling) ❌❌❌
 
-4. **[User Guide](#4-user-guide)**
-   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves)
-   - [Searching and Browsing Media](#searching-and-browsing-media)
-   - [Customizing Preferences](#customizing-preferences)
+4. **[User Guide](#4-user-guide)** ❌❌❌
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
+   - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
+   - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
-5. **[Installation and Setup](#5-installation-and-setup)**
-   - [System Requirements](#system-requirements)
-   - [Installation Steps](#installation-steps)
-     - [Monitoring Installation](#monitoring-installation)
-   - [Post-Installation Configuration](#post-installation-configuration)
-   - [Configuration Options](#configuration-options)
-   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web)
+5. **[Installation and Setup](#5-installation-and-setup)** ❌❌❌
+   - [System Requirements](#system-requirements) ❌❌❌
+   - [Installation Steps](#installation-steps) ❌❌❌
+     - [Monitoring Installation](#monitoring-installation) ❌❌❌
+   - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
+   - [Configuration Options](#configuration-options) ❌❌❌
+   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ❌❌❌
 
-6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)**
-   - [Common Issues and Solutions](#common-issues-and-solutions)
-   - [Known Issues and Workarounds](#known-issues-and-workarounds)
-   - [How to Check Logs](#how-to-check-logs)
-   - [IIAB Directories Used](#iiab-directories-used)
-   - [System Requirements and Compatibility](#system-requirements-and-compatibility)
-   - [FAQ](#faq)
+6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ❌❌❌
+   - [Common Issues and Solutions](#common-issues-and-solutions) ❌❌❌
+   - [Known Issues and Workarounds](#known-issues-and-workarounds) ❌❌❌
+   - [How to Check Logs](#how-to-check-logs) ❌❌❌
+   - [IIAB Directories Used](#iiab-directories-used) ❌❌❌
+   - [System Requirements and Compatibility](#system-requirements-and-compatibility) ❌❌❌
+   - [FAQ](#faq) ❌❌❌
 
-7. **[Community and Feedback](#7-community-and-feedback)**
-    - [Providing Feedback](#providing-feedback)
-    - [Contributing to IIAB Calibre-Web](#contributing-to-iiab-calibre-web)
+7. **[Community and Feedback](#7-community-and-feedback)** ❌❌❌
+    - [Providing Feedback](#providing-feedback) ❌❌❌
+    - [Contributing to IIAB Calibre-Web](#contributing-to-iiab-calibre-web) ❌❌❌
 
-8. **[Developer Guide](#8-developer-guide)**
-   - [Codebase Overview](#codebase-overview)
-   - [Endpoints Documentation](#endpoints-documentation)
-   - [Backend Development Tips](#backend-development-tips)
-   - [Backend Components and Integrations](#backend-components-and-integrations)
-   - [xklb and yt-dlp Integration](#xklb-and-yt-dlp-integration)
-   - [Database Schema](#database-schema)
+8. **[Developer Guide](#8-developer-guide)** ❌❌❌
+   - [Codebase Overview](#codebase-overview) ❌❌❌
+   - [Endpoints Documentation](#endpoints-documentation) ❌❌❌
+   - [Backend Development Tips](#backend-development-tips) ❌❌❌
+   - [Backend Components and Integrations](#backend-components-and-integrations) ❌❌❌
+   - [xklb and yt-dlp Integration](#xklb-and-yt-dlp-integration) ❌❌❌
+   - [Database Schema](#database-schema) ❌❌❌
 
-9. **[Resources](#9-resources)**
-    - [Additional Documentation](#additional-documentation)
-    - [Tutorials and Guides](#tutorials-and-guides)
-    - [External Links and References](#external-links-and-references)
+9. **[Resources](#9-resources)** ❌❌❌
+    - [Additional Documentation](#additional-documentation) ❌❌❌
+    - [Tutorials and Guides](#tutorials-and-guides) ❌❌❌
+    - [External Links and References](#external-links-and-references) ❌❌❌
+
+Feel free to adjust the status of any sections as needed!
 
 
 ---
@@ -118,15 +120,15 @@ For YouTube, our support extends to a wide range of URLs, making it incredibly v
 
 For Vimeo, while experimental, we can handle basic URLs. Do note that Vimeo covers are not currently working.
 
-After you log into Calibre-Web (at http://box/books), a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it). This works a bit like the command-line tool [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) but in a friendlier way, allowing you to directly import the educational videos (and their metadata) that your students need.
-
-If after clicking **Download to IIAB** you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them. If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name. Finally, a suitable subset of the channel or playlist's videos (e.g., 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
-
 #### Tweaking Video Quality
 <!-- TODO: enable adjustments of video quality settings, resolution, and formats before the download process to optimize storage usage or viewing preferences. Currently this is done in constants.py -->
 
 #### Download Process and Steps
+After you log into Calibre-Web (at http://box/books), a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it), allowing you to directly import the educational videos (and their metadata) that your students need.
+
 1. Enter the URL of the desired video via the **Download to IIAB** button.
+   > 🍒 **Bookshelf creation**:
+   If you specify the URL for a YouTube channel or playlist or similar, a Calibre-Web bookshelf will be auto-created to store them. If the bookshelf name is already taken, a numbered suffix will be added to create a unique bookshelf name. Finally, a suitable subset of the channel or playlist's videos (e.g., 100 videos) will be added to the bookshelf, one at a time, over ensuing minutes (or hours if necessary!)
 <!-- 2. Select download preferences, such as quality, format. -->
 2. Monitor the download progress in **Tasks** page and review the item once complete.
 
