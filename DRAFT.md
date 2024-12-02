@@ -97,7 +97,7 @@ IIAB Calibre-Web accommodates common formats for each media type, such as EPUB, 
 
 #### Uploading Process
 1. Navigate to the **Upload Media** section.
-2. Select the desired file(s) or drag and drop them into the upload area.
+2. Select the desired file(s) from your source directory.
 3. Assign relevant metadata or edit existing details before confirming the upload.
 4. Review the uploaded media in your library.
 
