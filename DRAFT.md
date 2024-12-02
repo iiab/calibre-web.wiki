@@ -9,61 +9,62 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 1. **[Getting Started](#1-getting-started)**
    - [Navigating the Interface](#navigating-the-interface)
 
-2. **Media Management**
-   - Supported Media Types
-     - E-books and Audiobooks
-     - Videos and Images
-     - Cover Art Handling
-   - Uploading Media
-     - Supported Formats
-     - Uploading Process
-   - Downloading Media
-     - Supported Platforms and URLs
-     - Tweaking Video Quality
-     - Download Process and Steps
+2. **[Media Management](#2-media-management)**
+   - [Supported Media Types](#supported-media-types)
+     - [E-books and Audiobooks](#e-books-and-audiobooks)
+     - [Videos and Images](#videos-and-images)
+     - [Cover Art Handling](#cover-art-handling)
+   - [Uploading Media](#uploading-media)
+     - [Supported Formats](#supported-formats)
+     - [Uploading Process](#uploading-process)
+   - [Downloading Media](#downloading-media)
+     - [Supported Platforms and URLs](#supported-platforms-and-urls)
+     - [Tweaking Video Quality](#tweaking-video-quality)
+     - [Download Process and Steps](#download-process-and-steps)
 
-3. **Metadata Management**
-   - Metadata Extraction and Preservation
-   - Editing Metadata
-   - Metadata Handling
+3. **[Metadata Management](#3-metadata-management)**
+   - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation)
+   - [Editing Metadata](#editing-metadata)
+   - [Metadata Handling](#metadata-handling)
 
-4. **User Guide**
-   - Managing Collections and Bookshelves
-   - Searching and Browsing Media
-   - Customizing Preferences
+4. **[User Guide](#4-user-guide)**
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves)
+   - [Searching and Browsing Media](#searching-and-browsing-media)
+   - [Customizing Preferences](#customizing-preferences)
 
 5. **[Installation and Setup](#5-installation-and-setup)**
    - [System Requirements](#system-requirements)
    - [Installation Steps](#installation-steps)
      - [Monitoring Installation](#monitoring-installation)
-   - Post-Installation Configuration
-   - Configuration Options
+   - [Post-Installation Configuration](#post-installation-configuration)
+   - [Configuration Options](#configuration-options)
    - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web)
 
-6. **Troubleshooting and Known Issues**
-   - Common Issues and Solutions
-   - Known Issues and Workarounds
-   - How to Check Logs
-   - IIAB Directories Used
-   - System Requirements and Compatibility
-   - FAQ
+6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)**
+   - [Common Issues and Solutions](#common-issues-and-solutions)
+   - [Known Issues and Workarounds](#known-issues-and-workarounds)
+   - [How to Check Logs](#how-to-check-logs)
+   - [IIAB Directories Used](#iiab-directories-used)
+   - [System Requirements and Compatibility](#system-requirements-and-compatibility)
+   - [FAQ](#faq)
 
-7. **Community and Feedback**
-    - Providing Feedback
-    - Contributing to IIAB Calibre-Web
+7. **[Community and Feedback](#7-community-and-feedback)**
+    - [Providing Feedback](#providing-feedback)
+    - [Contributing to IIAB Calibre-Web](#contributing-to-iiab-calibre-web)
 
-8. **Developer Guide**
-   - Codebase Overview
-   - Endpoints Documentation
-   - Backend Development Tips
-   - Backend Components and Integrations
-   - xklb and yt-dlp Integration
-   - Database Schema
+8. **[Developer Guide](#8-developer-guide)**
+   - [Codebase Overview](#codebase-overview)
+   - [Endpoints Documentation](#endpoints-documentation)
+   - [Backend Development Tips](#backend-development-tips)
+   - [Backend Components and Integrations](#backend-components-and-integrations)
+   - [xklb and yt-dlp Integration](#xklb-and-yt-dlp-integration)
+   - [Database Schema](#database-schema)
 
-9. **Resources**
-    - Additional Documentation
-    - Tutorials and Guides
-    - External Links and References
+9. **[Resources](#9-resources)**
+    - [Additional Documentation](#additional-documentation)
+    - [Tutorials and Guides](#tutorials-and-guides)
+    - [External Links and References](#external-links-and-references)
+
 
 ---
 
