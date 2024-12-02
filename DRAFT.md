@@ -60,7 +60,12 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
     - [Tutorials and Guides](#tutorials-and-guides) ❌❌❌
     - [External Links and References](#external-links-and-references) ❌❌❌
 
-Feel free to adjust the status of any sections as needed!
+<!-- @holta or @avni, Feel free to adjust the status of any sections as needed!
+First status: Is is it clickable / does the link work
+Second status: Does it have some text?
+Third status: Is the text relevant? Is it reviewed?
+No status: Ready for production
+-->
 
 
 ---
