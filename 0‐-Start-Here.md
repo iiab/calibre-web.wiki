@@ -1,0 +1,69 @@
+# IIAB Calibre-Web
+
+_**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**_
+
+[Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an open-source, web-based eBook server based on the popular [Calibre](https://calibre-ebook.com/) eBook management tool (initial release 2006). It provides a user-friendly interface for organizing, converting, reading and listening to e-books.
+
+Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
+
+1. **[Getting Started](https://github.com/iiab/calibre-web/wiki/1.-Getting-Started)** ✅❌❌
+   - [Accessing IIAB Calibre-Web](https://github.com/iiab/calibre-web/wiki/1.-Getting-Started#accessing-iiab-calibre-web) ✅✅❌
+   - [Navigating the Interface](https://github.com/iiab/calibre-web/wiki/1.-Getting-Started#navigating-the-interface) ✅✅❌
+
+2. **[Media Management](#2-media-management)** ✅❌❌
+   - [Uploading Media](#uploading-media) ✅❌❌
+     - [Uploading Process](#uploading-process) ✅❌❌
+   - [Downloading Media](#downloading-media) ✅❌❌
+     - [Supported URLs](#supported-urls) ✅✅✅
+     - [Tweaking Video Quality](#tweaking-video-quality) ✅❌❌
+     - [Download Process and Steps](#download-process-and-steps) ✅✅✅
+
+3. **[Metadata Management](#3-metadata-management)** ✅❌❌
+   - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ❌❌❌
+   - [Editing Metadata](#editing-metadata) ❌❌❌
+   - [Metadata Handling](#metadata-handling) ❌❌❌
+
+4. **[User Guide](#4-user-guide)** ❌❌❌
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
+   - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
+   - [Customizing Preferences](#customizing-preferences) ❌❌❌
+
+5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
+   - [System Requirements](#system-requirements) ✅✅❌
+   - [Installation Steps](#installation-steps) ✅✅❌
+     - [Monitoring Installation](#monitoring-installation) ✅✅❌
+   - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
+   - [Configuration Options](#configuration-options) ✅❌❌
+     - [Enable Uploads](#enable-uploads) ✅✅❌
+   - [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) ✅✅✅
+
+6. **[Troubleshooting and Known Issues](#6-troubleshooting-and-known-issues)** ✅✅❌
+   - [Common Issues and Solutions](#common-issues-and-solutions) ✅❌❌
+   - [Known Issues and Workarounds](#known-issues-and-workarounds) ✅❌❌
+   - [How to Check Logs](#how-to-check-logs) ✅✅❌
+   - [IIAB Directories Used](#iiab-directories-used) ✅✅❌
+   - [FAQ](#faq) ✅✅❌
+
+7. **[Community and Feedback](#7-community-and-feedback)** ❌❌❌
+    - [Providing Feedback](#providing-feedback) ❌❌❌
+    - [Contributing to IIAB Calibre-Web](#contributing-to-iiab-calibre-web) ❌❌❌
+
+8. **[Developer Guide](#8-developer-guide)** ❌❌❌
+   - [Codebase Overview](#codebase-overview) ❌❌❌
+   - [Endpoints Documentation](#endpoints-documentation) ❌❌❌
+   - [Backend Development Tips](#backend-development-tips) ❌❌❌
+   - [Backend Components and Integrations](#backend-components-and-integrations) ❌❌❌
+   - [xklb and yt-dlp Integration](#xklb-and-yt-dlp-integration) ❌❌❌
+   - [Database Schema](#database-schema) ❌❌❌
+
+9. **[Resources](#9-resources)** ❌❌❌
+    - [Additional Documentation](#additional-documentation) ❌❌❌
+    - [Tutorials and Guides](#tutorials-and-guides) ❌❌❌
+    - [External Links and References](#external-links-and-references) ❌❌❌
+
+<!-- @holta or @avni, Feel free to adjust the status of any sections as needed!
+First status: Is is it clickable / does the link work
+Second status: Does it have some text?
+Third status: Is the text relevant? Is it reviewed?
+No status: Ready for production
+-->
