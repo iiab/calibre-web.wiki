@@ -10,13 +10,13 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Accessing IIAB Calibre-Web](https://github.com/iiab/calibre-web/wiki/1.-Getting-Started#accessing-iiab-calibre-web) ✅✅❌
    - [Navigating the Interface](https://github.com/iiab/calibre-web/wiki/1.-Getting-Started#navigating-the-interface) ✅✅❌
 
-2. **[Media Management](#2-media-management)** ✅❌❌
-   - [Uploading Media](#uploading-media) ✅❌❌
-     - [Uploading Process](#uploading-process) ✅❌❌
-   - [Downloading Media](#downloading-media) ✅❌❌
-     - [Supported URLs](#supported-urls) ✅✅✅
-     - [Tweaking Video Quality](#tweaking-video-quality) ✅❌❌
-     - [Download Process and Steps](#download-process-and-steps) ✅✅✅
+2. **[Media Management](https://github.com/iiab/calibre-web/wiki/2.-Media-Management)** ✅❌❌
+   - [Uploading Media](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#uploading-media) ✅❌❌
+     - [Uploading Process](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#uploading-process) ✅❌❌
+   - [Downloading Media](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#downloading-media) ✅❌❌
+     - [Supported URLs](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#supported-urls) ✅✅✅
+     - [Tweaking Video Quality](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#tweaking-video-quality) ✅❌❌
+     - [Download Process and Steps](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#download-process-and-steps) ✅✅✅
 
 3. **[Metadata Management](#3-metadata-management)** ✅❌❌
    - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ❌❌❌
