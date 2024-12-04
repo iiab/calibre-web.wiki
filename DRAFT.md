@@ -88,7 +88,7 @@ To open IIAB Calibre-Web, you’ll need the IP address pointing to the virtual m
    ```
    Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (retrievable via `multipass list` or `hostname -I`).
 
-> **Note:** Guest Account  
+> 🍒 **Guest Account**  
 > The homepage you see initially is configured for the Guest account, which has limited access. It allows you to browse and view the available books and videos in the library.
 
 #### 2. **Log In for Full Access**  
