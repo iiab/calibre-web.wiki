@@ -7,6 +7,7 @@ _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**
 Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) to not only allow eBooks' collection and organization, but also the learning videos, audiocasts and images. This fork called [IIAB Calibre-Web](https://github.com/iiab/calibre-web) aims to help educators and communities to download the videos and audio recordings they truly need, from [almost 2000 websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
 1. **[Getting Started](#1-getting-started)** ✅❌❌
+   - [Accessing IIAB Calibre-Web](#accessing-iiab-calibre-web) ✅✅✅
    - [Navigating the Interface](#navigating-the-interface) ✅❌❌
 
 2. **[Media Management](#2-media-management)** ✅❌❌
@@ -72,25 +73,39 @@ No status: Ready for production
 
 ## 1. Getting Started
 
+Getting familiar with IIAB Calibre-Web is straightforward. Once you understand the layout and know where to find key options and buttons, you'll be ready to make the most of its features.
+
+### Accessing IIAB Calibre-Web
+
+To open IIAB Calibre-Web, you’ll need the IP address pointing to the virtual machine (VM) where it’s installed. This guide assumes you’ve set up IIAB Calibre-Web on Windows or Linux using a virtual machine with Multipass. If you’re new to this process, refer to our [installation with Multipass](#5-installation-and-setup) instructions for step-by-step guidance.
+
 ### Navigating the Interface
 
-1. **Access the Web Interface**  
-   Open a web browser and navigate to:  
+#### 1. **Access the Web Interface**  
+   Open a web browser and go to:  
    ```
    http://<VM-IP-Address>/books
    ```
-   Replace `<VM-IP-Address>` with your VM’s actual IP address (from `multipass list` or `hostname -I`).
+   Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (retrievable via `multipass list` or `hostname -I`).
 
-2. **Log In**  
-   - Username: `Admin`  
-   - Password: `changeme`  
+> **Note:** Guest Account  
+> The homepage you see initially is configured for the Guest account, which has limited access. It allows you to browse and view the available books and videos in the library.
 
-3. **Download a Video**  
-   - Paste a YouTube video URL (or small playlist/channel) using the **Download to IIAB** button.
-   - Monitor progress using the **Tasks** button.
+#### 2. **Log In for Full Access**  
+   To unlock advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings—you’ll need to log in with the admin account.  
 
-4. **Explore Media**  
-   - Click **Internet in a Box** to view and organize downloaded videos, books, and other media.
+   - **Steps to Log In:**  
+     Click the "Guest" button in the top-right corner and enter the following credentials:  
+     - **Username:** `Admin`  
+     - **Password:** `changeme`  
+
+Once logged in, you can:  
+- Explore your library  
+- Read books or watch videos  
+- Upload new content  
+- Download videos directly from YouTube  
+
+For more detailed instructions on managing your library, refer to the [Media Management](#2-media-management) section.
 
 ---
 
