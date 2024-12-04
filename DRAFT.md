@@ -8,7 +8,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 
 1. **[Getting Started](#1-getting-started)** ✅❌❌
    - [Accessing IIAB Calibre-Web](#accessing-iiab-calibre-web) ✅✅❌
-   - [Navigating the Interface](#navigating-the-interface) ✅❌❌
+   - [Navigating the Interface](#navigating-the-interface) ✅✅❌
 
 2. **[Media Management](#2-media-management)** ✅❌❌
    - [Uploading Media](#uploading-media) ✅❌❌
