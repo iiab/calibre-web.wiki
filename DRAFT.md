@@ -116,7 +116,7 @@ For more detailed instructions on managing your library, refer to the [next sect
 
 # 2. Media Management
 
-Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
+Effectively managing your digital media is at the core of IIAB Calibre-Web. It allows you to add ebooks, videos, and other files in various formats (EPUB, PDF, MP4, MP3, JPEG, PNG) through simple uploading or downloading from online sources.
 
 ## Uploading Media
 
