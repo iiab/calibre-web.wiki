@@ -20,7 +20,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ✅✅❌
    - [Editing Metadata](#editing-metadata) ✅✅❌
    - [Metadata Handling](#metadata-handling) ✅✅❌
-   - [Cover Art Extraction](#cover-art-extraction)** ✅✅❌
+   - [Cover Art Extraction](#cover-art-extraction) ✅✅❌
 
 4. **[User Guide](#4-user-guide)** ❌❌❌
    - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
