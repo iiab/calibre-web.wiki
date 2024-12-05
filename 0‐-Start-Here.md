@@ -29,10 +29,10 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
-5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
-   - [System Requirements](#system-requirements) ✅✅❌
-   - [Installation Steps](#installation-steps) ✅✅❌
-     - [Monitoring Installation](#monitoring-installation) ✅✅❌
+5. **I[nstallation and Setup](https://github.com/iiab/calibre-web/wiki/5.-Installation-and-Setup)** ✅❌❌
+   - [System Requirements](https://github.com/iiab/calibre-web/wiki/5.-Installation-and-Setup#system-requirements) ✅✅❌
+   - [Installation Steps](https://github.com/iiab/calibre-web/wiki/5.-Installation-and-Setup#installation-steps) ✅✅❌
+     - [Monitoring Installation](https://github.com/iiab/calibre-web/wiki/5.-Installation-and-Setup#monitoring-installation) ✅✅❌
    - [Post-Installation Configuration](#post-installation-configuration) ❌❌❌
    - [Configuration Options](#configuration-options) ✅❌❌
      - [Enable Uploads](#enable-uploads) ✅✅❌
