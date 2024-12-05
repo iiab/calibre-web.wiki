@@ -157,7 +157,45 @@ After you log into Calibre-Web (at http://box/books), a **Download to IIAB** but
 
 # 3. Metadata Management
 
-Important metadata associated with every uploaded or downloaded video/playlist/channel is retained automatically, for teachers/students and all.
+Effective media organization wouldn’t be possible without metadata. Each educational resource is associated with key information such as titles, descriptions, authors, and more.  
+
+This section covers:  
+- **[Metadata Extraction and Preservation](#metadata-extraction-and-preservation)** ✅✅❌
+  - [Editing Metadata](#editing-metadata) ✅✅❌
+  - [Metadata Handling](#metadata-handling) ✅✅❌
+  - [Cover Art Extraction](#cover-art-extraction) ✅✅❌
+
+## Metadata Extraction and Preservation  
+
+Whether it's an ebook, audiobook, or video, IIAB Calibre-Web is designed to automatically extract and store metadata whenever it's available. The extraction methods depend on the file format and the context of the action—upload or download.
+
+- **For Uploaded Files:** Metadata is read directly from the file, provided it is embedded within the resource.
+- **For Downloaded Files:** Metadata is extracted from the source’s available information. For example, in the case of YouTube or similar platforms, metadata is collected based on the details provided at the time of download.
+
+For a deeper dive into the tools and database schema used to manage this metadata, refer to the [[Developer Guide]].
+
+### Editing Metadata
+
+Metadata in IIAB Calibre-Web is not immutable. If your account has the necessary permissions (e.g., an Admin account), you can edit the metadata for any item in your library. Simply click on the media item and select the "Edit Metadata" button on its information page.
+
+- Ensure the modifications you make are accurate and adhere to copyright guidelines.
+- For popular ebooks, you can fetch metadata automatically from online services like Google Books, Amazon, and others.
+
+### Metadata Handling
+
+Metadata serves more than just organizational purposes; it also powers IIAB Calibre-Web's advanced search functionality. This enables you to search not only by title but also by description, author, and other metadata fields.  
+
+For videos, if you imported the item using the "Download to IIAB" button, you can even search captions linked to the video.  
+
+Development is ongoing to allow metadata export and manipulation via APIs. For more information, consult the [[API Documentation]].  
+
+### Cover Art Extraction
+
+When uploading or downloading a video, IIAB Calibre-Web attempts to use the associated cover art if one exists. If no cover art is found, a default placeholder is used.
+
+- For videos, **FFmpeg** is utilized to generate a cover from the video content itself.
+
+For further details, visit the [[Cover Generation]] section.
 
 ---
 
