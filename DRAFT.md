@@ -1,5 +1,3 @@
-# IIAB Calibre-Web
-
 _**Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!**_
 
 [Calibre-Web](https://github.com/iiab/iiab/blob/master/roles/calibre-web/README.rst#calibre-web-readme) (initial release 2015) is an open-source, web-based eBook server based on the popular [Calibre](https://calibre-ebook.com/) eBook management tool (initial release 2006). It provides a user-friendly interface for organizing, converting, reading and listening to e-books.
@@ -72,61 +70,67 @@ No status: Ready for production
 
 ---
 
-## 1. Getting Started
+# 1. Getting Started
 
 Getting familiar with IIAB Calibre-Web is straightforward. Once you understand the layout and know where to find key options and buttons, you'll be ready to make the most of its features.
 
-### Accessing IIAB Calibre-Web
+In this section, you'll learn how to:
+
+- **[Access IIAB Calibre-Web](#accessing-iiab-calibre-web)**
+- **[Navigate the Interface](#navigating-the-interface)**
+  - [Access the Web Interface](#1-access-the-web-interface)
+  - [Log In for Full Access](#2-log-in-for-full-access)
+
+## Accessing IIAB Calibre-Web
 
 To open IIAB Calibre-Web, you’ll need the IP address pointing to the virtual machine (VM) where it’s installed. This guide assumes you’ve set up IIAB Calibre-Web on Windows or Linux using a virtual machine with Multipass. If you’re new to this process, refer to our [installation with Multipass](#5-installation-and-setup) instructions for step-by-step guidance.
 
-### Navigating the Interface
+## Navigating the Interface
 
-#### 1. **Access the Web Interface**  
-   Open a web browser and go to:  
-   ```
-   http://<VM-IP-Address>/books
-   ```
-   Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (retrievable via `multipass list` or `hostname -I`).
+### 1. **Access the Web Interface**
+Open a web browser and go to:
+```
+http://<VM-IP-Address>/books
+```
+Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (retrievable via `multipass list` or `hostname -I`).
 
-> 🍒 **Guest Account**  
+> 🍒 **Guest Account**
 > The homepage you see initially is configured for the Guest account, which has limited access. It allows you to browse and view the available books and videos in the library.
 
-#### 2. **Log In for Full Access**  
-   To unlock advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings—you’ll need to log in with the admin account.  
+### 2. **Log In for Full Access**
+To unlock advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings—you’ll need to log in with the admin account.
 
-   - **Steps to Log In:**  
-     Click the "Guest" button in the top-right corner and enter the following credentials:  
-     - **Username:** `Admin`  
-     - **Password:** `changeme`  
+Click the "Guest" button in the top-right corner and enter the following credentials:
+- **Username:** `Admin`
+- **Password:** `changeme`
 
-Once logged in, you can:  
-- Explore your library  
-- Read books or watch videos  
-- Upload new content  
-- Download videos directly from YouTube  
+Once logged in, you can:
+- Explore your library
+- Read books or watch videos
+- Upload new content
+- Download videos directly from YouTube
 
-For more detailed instructions on managing your library, refer to the [next section](#2-media-management).
+For more detailed instructions on managing your library, refer to the [next section](#2.-Media-Management).
 
 ---
 
-## 2. Media Management
+# 2. Media Management
 
 Effectively managing your digital media (ebooks, videos...) is at the core of IIAB Calibre-Web, and adding them either via uploading or downloading (from an online platform) is straightforward, with support for various formats such as EPUB, PDF, MP4, MP3, JPEG, and PNG.
 
-### Uploading Media
+## Uploading Media
 
 Use the **Upload** button to upload any ebook, audiobook or video.
 
-#### Uploading Process
+### Uploading Process
 1. Select the desired file(s) from your source directory.
 2. Assign relevant metadata or edit existing details before confirming the upload.
 3. Review the uploaded media in your library.
 
-### Downloading Media
+## Downloading Media
 We support downloading from popular videos platforms like YouTube and Vimeo.
 
-#### Supported URLs
+### Supported URLs
 For YouTube, our support extends to a wide range of URLs, making it incredibly versatile:
 - Standard video URLs (e.g., https://www.youtube.com/watch?v=KFVdHDMcepw)
 - Short URLs (e.g., "youtu.be/KFVdHDMcepw")
@@ -137,10 +141,10 @@ For YouTube, our support extends to a wide range of URLs, making it incredibly v
 
 For Vimeo, while experimental, we can handle basic URLs. Do note that Vimeo covers are not currently working.
 
-#### Tweaking Video Quality
+### Tweaking Video Quality
 <!-- TODO: enable adjustments of video quality settings, resolution, and formats before the download process to optimize storage usage or viewing preferences. Currently this is done in constants.py -->
 
-#### Download Process and Steps
+### Download Process and Steps
 After you log into Calibre-Web (at http://box/books), a **Download to IIAB** button is displayed near the top of the page (if your Calibre-Web user's role allows for it), allowing you to directly import the educational videos (and their metadata) that your students need.
 
 1. Enter the URL of the desired video via the **Download to IIAB** button.
@@ -151,17 +155,17 @@ After you log into Calibre-Web (at http://box/books), a **Download to IIAB** but
 
 ---
 
-## 3. Metadata Management
+# 3. Metadata Management
 
 Important metadata associated with every uploaded or downloaded video/playlist/channel is retained automatically, for teachers/students and all.
 
 ---
 
-## 5. Installation and Setup
+# 5. Installation and Setup
 
 As of November 2024, the Multipass virtual machine (VM) system is the easiest way to install IIAB Calibre-Web. Before you dive in the installation process, ensure the following system requirements are met:
 
-### System Requirements
+## System Requirements
 - **Operating System**: Linux, Windows 10+ (Pro preferred), or macOS
 - **Hardware**: A computer with at least **8 GB RAM**
 - **Multipass**: Version **1.14.1+** is required. Ensure your version is up-to-date by running:
@@ -170,7 +174,7 @@ As of November 2024, the Multipass virtual machine (VM) system is the easiest wa
   ```
   > ⚠️ **Note for Windows Users**: Windows Home requires VirtualBox for Multipass. Ensure **hardware virtualization** (e.g., Intel VT-x or AMD-V) is enabled in your BIOS. Follow [this guide](https://youtu.be/Bo5IqUXvyxQ?t=72) for enabling virtualization.
 
-### Installation Steps
+## Installation Steps
 
 1. **Install Multipass**  
    Download and install **Multipass 1.14.1+** from [multipass.run](https://multipass.run/install).
@@ -204,7 +208,7 @@ As of November 2024, the Multipass virtual machine (VM) system is the easiest wa
    > ⚠️ **Note**: On Windows, avoid using the top-most IP address in the list after rebooting your VM—it may be stale.
 
 
-### Monitoring Installation
+## Monitoring Installation
 
 Once the Multipass VM is running, installation of IIAB Calibre-Web will begin automatically.
 
@@ -227,12 +231,12 @@ Once the Multipass VM is running, installation of IIAB Calibre-Web will begin au
    tail -f /opt/iiab/iiab/iiab-install.log
    ```
 
-### Configuration Options
+## Configuration Options
 
-#### Enable Uploads
+### Enable Uploads
 The **Enable uploads** checkbox should already be set, for the Admin account (e.g. teachers!)  But feel free to also enable uploads/downloads on a per-user basis, e.g. if a student co-librarian is helping everyone manage the collection?  (N.B. This checkbox might be renamed to **Enable adding content** in future.)
 
-### Upgrading IIAB Calibre-Web
+## Upgrading IIAB Calibre-Web
 
 If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
 
@@ -254,7 +258,7 @@ If you already have a recent version of IIAB Calibre-Web, upgrading is simple:
    multipass exec box sudo iiab-update && multipass restart box
    ```
 
-## 6. Troubleshooting and Known Issues
+# 6. Troubleshooting and Known Issues
 
 If the **Download to IIAB** button (or similar features) fail for you, in a repeated way:
 
@@ -267,10 +271,10 @@ If the **Download to IIAB** button (or similar features) fail for you, in a repe
     - Check for any requests marked as failed or with error status codes (4xx or 5xx).
     - Pay attention to the response headers and content for potential error messages.
 
-### Common Issues and Solutions
-### Known Issues and Workarounds
+## Common Issues and Solutions
+## Known Issues and Workarounds
 
-### How to Check Logs
+## How to Check Logs
 First, click the **Tasks** button (to the right of **Download to IIAB**) to see error messages from particular downloads that might have failed.
 
 Also, look into these log files:
@@ -285,12 +289,12 @@ Also, look into these log files:
      1. Log Level: `DEBUG`
      2. Location and name of logfile: `/var/log/calibre-web.log`
 
-### IIAB Directories Used
+## IIAB Directories Used
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
 - `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
 
-### FAQ
-#### _Can I transplant an old Calibre-Web and its content, to a new IIAB?_
+## FAQ
+### _Can I transplant an old Calibre-Web and its content, to a new IIAB?_
 
 The safest approach is to transplant the older Calibre-Web and all of your content _together._
 
