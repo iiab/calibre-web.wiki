@@ -110,7 +110,7 @@ Once logged in, you can:
 - Upload new content
 - Download videos directly from YouTube
 
-For more detailed instructions on managing your library, refer to the [next section](#2.-Media-Management).
+For more detailed instructions on managing your library, refer to the [next section](#2-Media-Management).
 
 ---
 
