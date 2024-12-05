@@ -18,10 +18,11 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Tweaking Video Quality](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#tweaking-video-quality) ✅❌❌
      - [Download Process and Steps](https://github.com/iiab/calibre-web/wiki/2.-Media-Management#download-process-and-steps) ✅✅✅
 
-3. **[Metadata Management](#3-metadata-management)** ✅❌❌
-   - [Metadata Extraction and Preservation](#metadata-extraction-and-preservation) ❌❌❌
-   - [Editing Metadata](#editing-metadata) ❌❌❌
-   - [Metadata Handling](#metadata-handling) ❌❌❌
+3. **[Metadata Management](https://github.com/iiab/calibre-web/wiki/3.-Metadata-Management)** ✅✅❌
+   - [Metadata Extraction and Preservation](https://github.com/iiab/calibre-web/wiki/3.-Metadata-Management#metadata-extraction-and-preservation) ✅✅❌
+   - [Editing Metadata](https://github.com/iiab/calibre-web/wiki/3.-Metadata-Management#editing-metadata) ✅✅❌
+   - [Metadata Handling](https://github.com/iiab/calibre-web/wiki/3.-Metadata-Management#metadata-handling) ✅✅❌
+   - [Cover Art Extraction](https://github.com/iiab/calibre-web/wiki/3.-Metadata-Management#cover-art-extraction) ✅✅❌
 
 4. **[User Guide](#4-user-guide)** ❌❌❌
    - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
