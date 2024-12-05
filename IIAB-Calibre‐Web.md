@@ -215,6 +215,8 @@ Before you dive in the installation process, ensure the following system require
 
 ## Installation Steps
 
+[text placeholder]
+
 1. **Install Multipass**  
 Download and install **Multipass 1.14.1+** from [multipass.run](https://multipass.run/install).
   - On Windows or macOS: Ensure your system is fully updated before installation.
