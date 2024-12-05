@@ -218,27 +218,29 @@ Before you dive in the installation process, ensure the following system require
 [text placeholder]
 
 1. **Install Multipass**  
-Download and install **Multipass 1.14.1+** from [multipass.run](https://multipass.run/install).
-  - On Windows or macOS: Ensure your system is fully updated before installation.
-  - On Linux: Verify compatibility and install via the official package manager.
+  Download and install **Multipass 1.14.1+** from [multipass.run](https://multipass.run/install).
+    - On Windows or macOS: Ensure your system is fully updated before installation.
+    - On Linux: Verify compatibility and install via the official package manager.
 
-2. **Prepare the Configuration File**  
-  - On Linux, download the configuration file by running:
-  ```bash
-  curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
-  ```
-  - On Windows or macOS, manually create a file named `omg.yml` and copy/paste the content from [this link](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml).
+2. **Prepare the Configuration File**
+  [text placeholder]
+    - On Linux, download the configuration file by running:
+      ```bash
+      curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
+      ```
+    - On Windows or macOS, manually create a file named `omg.yml` and copy/paste the content from [this link](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml).
 
-3. **Launch the Multipass VM**  
-  - For Linux, run:
-  ```bash
-  multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
-  ```
-  - For Windows/macOS, use:
-  ```bash
-  multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
-  ```
-  > 🍒 **Tip for Windows Users**: Keep the VM named `box` to avoid potential issues. Changing the hostname can break VM reboots ([details here](https://github.com/canonical/multipass/issues/3346)).
+3. **Launch the Multipass VM**
+  [text placeholder]
+    - For Linux, run:
+      ```bash
+      multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+      ```
+    - For Windows/macOS, use:
+      ```bash
+      multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+      ```
+    > 🍒 **Tip for Windows Users**: Keep the VM named `box` to avoid potential issues. Changing the hostname can break VM reboots ([details here](https://github.com/canonical/multipass/issues/3346)).
 
 4. **Verify the VM's IP Address**  
 After a few minutes, check your VM's IP address by running:
