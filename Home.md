@@ -242,7 +242,7 @@ Of course putting such videos on a diet is NOT easy on low-end IIAB Raspberry Pi
 
 ### xklb and yt-dlp Installation
 
-IIAB Calibre-Web installs [xklb](https://github.com/chapmanjacobd/library), which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
+IIAB Calibre-Web installs [xklb](https://github.com/chapmanjacobd/library) (a.k.a. "library"), which also installs [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
 This integration of **xklb** and **yt-dlp** provides a robust backend solution for downloading and organizing learning video downloads.  These help <!-- streamline handling of media from sources like YouTube, --> validate URLs for download, and allow searching thru video subtitles/captions/transcripts/lyrics:
 
@@ -255,13 +255,13 @@ This integration of **xklb** and **yt-dlp** provides a robust backend solution f
 
 🍒 GURU TIPS 🍒
 
-If you must install them manually (xklb and yt-dlp), simply run:
+If you must install them manually (xklb a.k.a. "library", and yt-dlp), simply run:
 
 ```bash
 sudo -i
 apt update
 apt install pipx -y
-pipx install xklb
+pipx install library
 ln -s /root/.local/bin/lb /usr/local/bin/lb
 ```
 
@@ -269,7 +269,7 @@ Instead of the above 2 lines, this can also work:<br>
 (but if so, remember to prepend every subsequent [pipx](https://realpython.com/python-pipx/) command with `PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin`)
 
 ```bash
-PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install xklb
+PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install library
 ```
 
 For a quick test of xklb functionality:
@@ -281,49 +281,49 @@ lb tubeadd test.db https://youtu.be/6GI0zANA3S4
 If you upgrade xklb, its internal dependencies (such as yt-dlp) also need to be updated.  Unfortunately, the approach below often fails to upgrade yt-dlp: (e.g. if xklb itself does not have an upgrade available)
 
 ```bash
-pipx upgrade --include-injected xklb
+pipx upgrade --include-injected library
 ```
 
 So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no matter which-or-both have an upgrade available)
 
 ```bash
-pipx reinstall xklb
+pipx reinstall library
 ```
 
-To revert to a prior version, e.g. 3.0.033:
+To revert to a prior version, e.g. 3.0.034:
 
 ```bash
-pipx install --force xklb==3.0.033
+pipx install --force library==3.0.034
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
-pipx uninstall xklb
-pipx install xklb==3.0.033
+pipx uninstall library
+pipx install library==3.0.034
 ```
 
 To check xklb version:
 
 ```bash
 lb --version
-pipx list | grep xklb
+pipx list | grep library
 ```
 
 To check yt-dlp version:
 
 ```bash
 yt-dlp --version                                           # e.g. if /usr/local/bin/yt-dlp symlink exists
-/root/.local/pipx/venvs/xklb/bin/yt-dlp --version          # e.g. on Ubuntu 23.10 and Debian 12
-/root/.local/share/pipx/venvs/xklb/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+ and Debian 13+
+/root/.local/pipx/venvs/library/bin/yt-dlp --version          # e.g. on Ubuntu 23.10 and Debian 12
+/root/.local/share/pipx/venvs/library/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+ and Debian 13+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L3276-L3306), for example yt-dlp "stable" version `2024.12.6` as of [December 10, 2024](https://github.com/chapmanjacobd/library/blob/5105fb5ead7d7c31257b44a17baab4b0cad27945/pdm.lock#L3276-L3306).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L3276-L3306), for example yt-dlp "stable" version `2024.12.6` [soon 2024.12.13] as of [December 13, 2024](https://github.com/chapmanjacobd/library/blob/297cb982531ca0cc91716954712a93c2e2dcfec8/pdm.lock#L3276-L3306).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
 ```
-pipx inject --pip-args="--upgrade --pre" -f xklb yt-dlp[default]
+pipx inject --pip-args="--upgrade --pre" -f library yt-dlp[default]
 ```
 
 If you choose the "nightly" rolling release of yt-dlp, also consider installing it **automatically** during your IIAB Calibre-Web initial install ([example](https://github.com/iiab/iiab/blob/411240da746fdebc607a61cbe6d5b806f289d498/roles/calibre-web/tasks/install.yml#L90-L114)), and **regularly** upgrade it using the [iiab-update](#upgrading) command ([example](https://github.com/iiab/iiab/blob/ae2327e23a25f7ec247139e17eead3cac6bfe8b4/scripts/iiab-update#L63-L67)).
@@ -331,7 +331,7 @@ If you choose the "nightly" rolling release of yt-dlp, also consider installing 
 
 ### Integration of xklb in Calibre-Web
 
-**xklb** is integrated (as an external subprocess) into Calibre-Web, enabling the creation of an additional database (`/library/calibre-web/xklb-metadata.db`) to store additional metadata that Calibre-Web was not originally designed for — e.g. captions/subtitles/transcripts/lyrics.  <!-- media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval. -->
+**xklb** (a.k.a. "library") is integrated (as an external subprocess) into Calibre-Web, enabling the creation of an additional database (`/library/calibre-web/xklb-metadata.db`) to store additional metadata that Calibre-Web was not originally designed for — e.g. captions/subtitles/transcripts/lyrics.  <!-- media information in metadata fields or indices. This integration facilitates the management of media content within Calibre-Web by gathering data and organizing it effectively for easy access and retrieval. -->
 
 **UNRESOLVED: Will audiobooks sometimes violate the assumption that all transcripts are stored on the xklb side (xklb-metadata.db) ?  If so, where exactly will these transcripts be stored on the Calibre-Web side (metadata.db ?) — and how will they be searchable?**
 
@@ -543,7 +543,7 @@ Finally, here are the older/manual steps for upgrading Calibre-Web, just for the
 
 ```
 sudo -i
-pipx reinstall xklb
+pipx reinstall library
 cd /usr/local/calibre-web-py3
 git pull https://github.com/iiab/calibre-web --no-rebase --no-edit
 cd /opt/iiab/iiab
