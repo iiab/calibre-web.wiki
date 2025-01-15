@@ -8,7 +8,7 @@ _Build your own "YouTube/Vimeo[*] Learning Library" using Internet-in-a-Box!_
 
 <!-- This wiki is designed to guide you through the new features we added and help you get the most out of this enhanced version. You'll find detailed instructions on how to install and use the new features, how to configure them to suit your preferences, and answers to frequently asked questions. -->
 
-1. [Abou](#about)
+1. [About](#about)
    1. [E-books and Audiobooks](#e-books-and-audiobooks)
    2. [Videos and Images](#videos-and-images)
    3. [Don't judge a book by its Cover!](#dont-judge-a-book-by-its-cover)
