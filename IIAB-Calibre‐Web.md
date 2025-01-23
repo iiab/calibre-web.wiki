@@ -98,7 +98,7 @@ Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (re
 > The homepage you see initially is configured for the Guest account. It has limited access but allows you to browse and view the available books and videos in the library.
 
 ### 2. **Log In for Full Access**
-You’ll need to log in with the admin account to enable advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings.
+To enable advanced features like uploading books and videos, downloading content from YouTube, or editing metadata and managing application settings, you'll need to log in with the admin account.
 
 Click the "Guest" button in the top-right corner and enter the following credentials:
 - **Username:** `Admin`
@@ -110,7 +110,7 @@ Once logged in, you can:
 - Upload new content
 - Download videos directly from YouTube
 
-For more detailed instructions on managing your library, refer to the [next section](#2-Media-Management).
+For more detailed instructions on managing your library, refer to the [next section](#2-Media-Management). You can also start customizing various aspects of your IIAB Calibre-Web by referring to the "Customizing your preferences" instructions in the [User Guide](#4-User-Guide) section.
 
 ---
 
