@@ -86,7 +86,7 @@ In this section, you'll learn how to:
 To open IIAB Calibre-Web, you’ll need the IP address pointing to the virtual machine (VM) where it’s installed. This guide assumes you’ve set up IIAB Calibre-Web on Windows or Linux using a virtual machine with Multipass. If you’re new to this process, refer to our [installation with Multipass](#5-installation-and-setup) instructions for step-by-step guidance.
 
 > 🍒 **IIAB on Raspberry Pi:**
-> If your _IIAB Calibre-Web_ was installed as part of an [IIAB installation](https://github.com/iiab/iiab?tab=readme-ov-file#installation) on a Raspberry Pi, this information is still applicable. However, instead of an IP address, it's more convenient to use http://box.lan/books to access it.
+> If your _IIAB Calibre-Web_ is installed as part of an [IIAB installation](https://github.com/iiab/iiab?tab=readme-ov-file#installation) on a Raspberry Pi, this information is still applicable. However, instead of an IP address, it's more convenient to use http://box.lan/books to access it.
 
 ## Navigating the Interface
 
