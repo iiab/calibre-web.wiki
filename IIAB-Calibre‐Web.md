@@ -94,11 +94,11 @@ http://<VM-IP-Address>/books
 ```
 Replace `<VM-IP-Address>` with the actual IP address of your virtual machine (retrievable via `multipass list` or `hostname -I` [[commands]]).
 
-> 🍒 **Guest Account**
-> The homepage you see initially is configured for the Guest account, which has limited access. It allows you to browse and view the available books and videos in the library.
+> 🍒 **Guest Account:**
+> The homepage you see initially is configured for the Guest account. It has limited access but allows you to browse and view the available books and videos in the library.
 
 ### 2. **Log In for Full Access**
-To unlock advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings—you’ll need to log in with the admin account.
+You’ll need to log in with the admin account to enable advanced features—such as uploading books and videos, downloading content from YouTube, editing metadata, and managing application settings.
 
 Click the "Guest" button in the top-right corner and enter the following credentials:
 - **Username:** `Admin`
