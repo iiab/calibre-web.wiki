@@ -202,6 +202,24 @@ For further details, visit the [[Cover Generation]] section.
 
 ---
 
+# 4. User Guide
+
+IIAB Calibre-Web provides a bookshelf-like experience for your videos, making it easy to organize and manage your different collections. 
+
+This section will cover:
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
+   - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
+   - [Customizing Preferences](#customizing-preferences) ❌❌❌
+
+## Managing Collections and Bookshelves
+
+Bookshelves help you group related videos, making it easier to find, share, and manage your collections. This is especially useful for large libraries or when sharing categorized videos with specific audiences. You can add individual videos to an existing bookshelf, or have them automatically included when you download playlists and channels.
+
+Only administrators and users with the required permissions can create bookshelves. Once logged in with the correct permissions, the "Create a Bookshelf" button will appear on the homepage. Clicking the button will open a form where you can enter a title for your bookshelf and choose whether to make it publicly accessible.
+
+
+---
+
 # 5. Installation and Setup
 
 As of December 2024, the Multipass virtual machine (VM) system is the easiest way to install IIAB Calibre-Web. 
