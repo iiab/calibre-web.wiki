@@ -243,13 +243,35 @@ If a bookshelf with the suggested name already exists, a numbered suffix will be
 
 Once created, you can always edit the bookshelf by adding more videos, removing unwanted ones, or renaming it to reflect its content better.
 
-## Sorting Media in Bookshelves
-
+### Sorting Media in Bookshelves
 Sorting your media within bookshelves can make browsing through them more efficient. 
 
 By default, videos added as part of a playlist or channel download are automatically sorted according to the original ordering of that playlist or channel. This usually reflects the video's popularity or upload date, based on views per year.
 
 IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author using the appropriate button.
+
+## Customizing Preferences
+IIAB Calibre-Web offers various configuration options to tailor the user experience and system behavior to meet your needs. These settings can be adjusted through the Admin menu under:
+- Users:
+   - Edit Users
+   - Add New User
+- Email Server Settings
+   - Edit Email Server Settings
+- Configuration:
+   - Edit Calibre Database Configuration
+   - Edit Basic Configuration
+   - Edit UI Configuration
+- Scheduled Tasks:
+   - Edit Scheduled Tasks Settings
+- Administration:
+   - Download Debug Package
+   - View Logs
+   - Reconnect Calibre Database
+   - Restart
+   - Shutdown
+- Version Information
+   - Check for Update
+
 
 ---
 
