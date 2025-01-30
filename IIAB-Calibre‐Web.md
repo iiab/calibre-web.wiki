@@ -224,6 +224,7 @@ To add a video to a bookshelf manually, first click on the video. This will open
 IIAB Calibre-Web can automatically create and populate bookshelves when you download content from certain sources. This typically happens when you click "Download to IIAB" button and you specify the URL for a YouTube channel, playlist, or similar source.
 
 If a bookshelf with the suggested name already exists, a numbered suffix will be added to the name to ensure uniqueness (e.g., "My Playlist" becomes "My Playlist 1"). IIAB Calibre-Web will then begin adding videos from the channel or playlist to the newly created bookshelf. By default, only a subset of the videos (the top 100) will be added initially. You can adjust this limit if needed.
+
 ---
 
 # 5. Installation and Setup
