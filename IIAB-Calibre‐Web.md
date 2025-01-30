@@ -251,7 +251,7 @@ By default, videos added as part of a playlist or channel download are automati
 IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author using the appropriate button.
 
 ## Customizing Preferences
-IIAB Calibre-Web offers various configuration options to tailor the user experience and system behavior to meet your needs. These settings can be adjusted through the Admin menu under:
+IIAB Calibre-Web offers various configuration options and system behavior to meet your needs. These settings can be adjusted through the **Admin** menu under:
 - Users:
    - Edit Users
    - Add New User
