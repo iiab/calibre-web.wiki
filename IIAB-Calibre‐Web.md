@@ -31,7 +31,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Customizing Preferences](#customizing-preferences) ✅❌❌
      - [Users](#users) ✅❌❌
      - [Email Server Settings](#email-server-settings) ✅❌❌
-     - [Configuration](#configuration) ✅❌❌
+     - [Configuration](#configuration) ✅✅❌
      - [Administration](#administration) ✅❌❌
      - [Version Information](#version-information) ✅❌❌
 
@@ -223,7 +223,7 @@ This section covers:
 - **[Customizing Preferences](#customizing-preferences)** ✅❌❌
    - [Users](#users) ✅❌❌
    - [Email Server Settings](#email-server-settings) ✅❌❌
-   - [Configuration](#configuration) ✅❌❌
+   - [Configuration](#configuration) ✅✅❌
    - [Administration](#administration) ✅❌❌
    - [Version Information](#version-information) ✅❌❌
 
