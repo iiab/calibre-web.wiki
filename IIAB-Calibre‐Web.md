@@ -308,33 +308,33 @@ IIAB Calibre-Web offers various configuration options and system behavior to mee
 
       - **Enable Public Registration:** Allows new users to register themselves. This requires SMTP configuration for email verification.  You can optionally require email-based usernames and restrict registration to specific email domains.
 
-      - Enable Remote Login (Magic Link): Enables users to log in on one device (e.g., an e-reader) by scanning a QR code or entering a magic link generated on another logged-in device.
+      - **Enable Remote Login (Magic Link):** Enables users to log in on one device (e.g., an e-reader) by scanning a QR code or entering a magic link generated on another logged-in device.
 
-      - Enable Kobo Sync: Enables synchronization of books with Kobo e-readers.  See the [Kobo Sync Configuration](https://www.google.com/url?sa=E&source=gmail&q=link-to-kobo-sync-config) section for details.
+      - **Enable Kobo Sync:** Enables synchronization of books with Kobo e-readers.  See the [Kobo Sync Configuration](https://www.google.com/url?sa=E&source=gmail&q=link-to-kobo-sync-config) section for details.
 
-      - Allow Reverse Proxy Authentication: Enables authentication to be handled by an upstream proxy. Use this option only in trusted Single Sign-On (SSO) environments.
+      - **Allow Reverse Proxy Authentication:** Enables authentication to be handled by an upstream proxy. Use this option only in trusted Single Sign-On (SSO) environments.
 
 - **Edit UI Configuration:** Customize the look and feel of the IIAB Calibre-Web interface.
 
-   - Title Customization: Change the instance name displayed in the top-left corner.
+   - **Title Customization:** Change the instance name displayed in the top-left corner.
 
-   - Books per Page: Control the number of books displayed per page. Adjust this setting to use pagination instead of infinite scrolling.
+   - **Books per Page:** Control the number of books displayed per page. Adjust this setting to use pagination instead of infinite scrolling.
 
-   - Number of Random Books Displayed: Set the number of books shown in the Random Books section.
+   - **Number of Random Books Displayed:** Set the number of books shown in the Random Books section.
 
-   - Number of Authors Displayed Before Hiding: Limit the number of authors displayed for books with multiple authors to prevent clutter. Set to 0 to show all authors.
+   - **Number of Authors Displayed Before Hiding:** Limit the number of authors displayed for books with multiple authors to prevent clutter. Set to 0 to show all authors.
 
-   - Theme Selection: Choose between the Standard (Light) Theme and Dark Mode (Caliblur).
+   - **Theme Selection:** Choose between the Standard (Light) Theme and Dark Mode (Caliblur).
 
-   - Regular Expression for Ignoring Columns: Use regular expressions to exclude specific custom columns from the interface.  Example: .* (excludes all custom columns), Read (excludes only the "Read" column).
+   - **Regular Expression for Ignoring Columns:** Use regular expressions to exclude specific custom columns from the interface.  Example: .* (excludes all custom columns), Read (excludes only the "Read" column).
 
-   - Link Read/Unread Status to Calibre Column: In single-user environments, you can synchronize read/unread status with a custom Boolean column in Calibre.  Do not use this in multi-user setups.
+   - **Link Read/Unread Status to Calibre Column:** In single-user environments, you can synchronize read/unread status with a custom Boolean column in Calibre.  Do not use this in multi-user setups.
 
-   - Visibility Restrictions Based on Custom Columns: Restrict book visibility based on custom column values. For example, hide books tagged "Adult" from child users.
+   - **Visibility Restrictions Based on Custom Columns:** Restrict book visibility based on custom column values. For example, hide books tagged "Adult" from child users.
 
-   - Visibility Restrictions Based on Tags: Similar to custom column restrictions, but based on book tags.
-- Scheduled Tasks:
-- Edit Scheduled Tasks Settings
+   - **Visibility Restrictions Based on Tags:** Similar to custom column restrictions, but based on book tags.
+- **Scheduled Tasks:**
+- **Edit Scheduled Tasks Settings**
 
 ### Administration
 - Download Debug Package
