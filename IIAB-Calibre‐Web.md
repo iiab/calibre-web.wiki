@@ -22,8 +22,8 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Metadata Handling](#metadata-handling) ✅✅❌
    - [Cover Art Extraction](#cover-art-extraction) ✅✅❌
 
-4. **[User Guide](#4-user-guide)** ❌❌❌
-   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
+4. **[User Guide](#4-user-guide)** ✅❌❌
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅❌❌
    - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
@@ -207,7 +207,7 @@ For further details, visit the [[Cover Generation]] section.
 IIAB Calibre-Web provides a bookshelf-like experience for your videos, making it easy to organize and manage your different collections. 
 
 This section covers:
-   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅❌❌
    - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
