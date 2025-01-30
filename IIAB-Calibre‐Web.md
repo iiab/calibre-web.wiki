@@ -225,6 +225,8 @@ IIAB Calibre-Web can automatically create and populate bookshelves when you down
 
 If a bookshelf with the suggested name already exists, a numbered suffix will be added to the name to ensure uniqueness (e.g., "My Playlist" becomes "My Playlist 1"). IIAB Calibre-Web will then begin adding videos from the channel or playlist to the newly created bookshelf. By default, only a subset of the videos (the top 100) will be added initially. You can adjust this limit if needed.
 
+Once created, you can always edit the bookshelf by adding more videos, removing unwanted ones, or renaming it to reflect its content better.
+
 ---
 
 # 5. Installation and Setup
