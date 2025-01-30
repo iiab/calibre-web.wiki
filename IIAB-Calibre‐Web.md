@@ -272,9 +272,29 @@ IIAB Calibre-Web offers various configuration options and system behavior to mee
 - Edit Email Server Settings
 
 ### Configuration
-- Edit Calibre Database Configuration
-- Edit Basic Configuration
-- Edit UI Configuration
+- **Edit Calibre Database Configuration:** Specify the path to your Calibre metadata.db file. This file, created by Calibre, stores your book metadata. Ensure the database file resides on a mounted drive accessible to the server running IIAB Calibre-Web.  Use either forward slashes (/) or backslashes (\) as directory separators; quotes are not required. Example: `/library/calibre-web/metadata.db`
+
+- **Edit Basic Configuration:** 
+
+- **Edit UI Configuration:** Customize the look and feel of the IIAB Calibre-Web interface.
+
+   - Title Customization: Change the instance name displayed in the top-left corner.
+
+   - Books per Page: Control the number of books displayed per page. Adjust this setting to use pagination instead of infinite scrolling.
+
+   - Number of Random Books Displayed: Set the number of books shown in the Random Books section.
+
+   - Number of Authors Displayed Before Hiding: Limit the number of authors displayed for books with multiple authors to prevent clutter. Set to 0 to show all authors.
+
+   - Theme Selection: Choose between the Standard (Light) Theme and Dark Mode (Caliblur).
+
+   - Regular Expression for Ignoring Columns: Use regular expressions to exclude specific custom columns from the interface.  Example: .* (excludes all custom columns), Read (excludes only the "Read" column).
+
+   - Link Read/Unread Status to Calibre Column: In single-user environments, you can synchronize read/unread status with a custom Boolean column in Calibre.  Do not use this in multi-user setups.
+
+   - Visibility Restrictions Based on Custom Columns: Restrict book visibility based on custom column values. For example, hide books tagged "Adult" from child users.
+
+   - Visibility Restrictions Based on Tags: Similar to custom column restrictions, but based on book tags.
 - Scheduled Tasks:
 - Edit Scheduled Tasks Settings
 
