@@ -274,7 +274,43 @@ IIAB Calibre-Web offers various configuration options and system behavior to mee
 ### Configuration
 - **Edit Calibre Database Configuration:** Specify the path to your Calibre metadata.db file. This file, created by Calibre, stores your book metadata. Ensure the database file resides on a mounted drive accessible to the server running IIAB Calibre-Web.  Use either forward slashes (/) or backslashes (\) as directory separators; quotes are not required. Example: `/library/calibre-web/metadata.db`
 
-- **Edit Basic Configuration:** 
+- **Edit Basic Configuration:** Adjust fundamental system settings, including server parameters, and logging options.
+   - Server Configuration
+      - Server Port: Define the port on which IIAB Calibre-Web listens for connections.  Changes to this setting require a server restart to take effect. Remember to update the URL in your browser accordingly.
+
+      - SSL Configuration: Configure IIAB Calibre-Web for secure connections using SSL. Provide the paths to your certificate file and key file. Incorrect configuration can be overridden using command-line options: -c [certfile location] -k [keyfile location]. Setting both values to an empty string ("") will disable SSL.
+
+      - Update Channel: Choose between two update channels: **CAUTION** - Use instructions on [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) instead
+
+         - Stable Channel (default): Recommended for production environments, offering reliable and tested updates.
+         - Nightly Channel: Provides access to the latest features and bug fixes but may be less stable.
+      - Trusted Hosts: Specify a comma-separated list of additional trusted hosts. This is useful for integration with third-party theming or proxies.
+
+   - Logfile Configuration
+      - Log Level: Control the verbosity of the logs:
+
+         - DEBUG: Provides the most detailed logs, ideal for troubleshooting.
+         - INFO (default): The standard logging level for normal operation.
+         - WARNING and ERROR: Minimal logging, only recording significant issues.
+      - Logfile Location and Name: Customize the path and name of the log file. The default location is /var/log/calibre-web.log.
+
+         - Example (Windows): C:\logs\calibre-web.log
+         - Example (Linux): /var/log/calibre-web.log
+      - Enable Access Log: Enable a separate log file (access.log) to track all incoming requests. The path to this log file can be customized similarly to the main log file.
+
+   - Feature Configuration: This section lets you enable or disable various features, such as uploads, anonymous browsing, and integrations.
+
+      - Enable Uploading: Allows users to upload media files (PDF, EPUB, MP4, MP3, DJVU, CBZ, CBT, and more).  The allowed file types can be further customized under "Allowed Upload File Formats." If ImageMagick is installed, cover images can be extracted from certain file types (e.g., PDF, EPUB, CBZ, CBT). Similarly, if rarfile is installed, covers can be extracted from CBR files.
+
+      - Enable Anonymous Browsing: Permits users to browse the library without logging in. Administrators can configure permissions for guest users.
+
+      - Enable Public Registration: Allows new users to register themselves. This requires SMTP configuration for email verification.  You can optionally require email-based usernames and restrict registration to specific email domains.
+
+      - Enable Remote Login (Magic Link): Enables users to log in on one device (e.g., an e-reader) by scanning a QR code or entering a magic link generated on another logged-in device.
+
+      - Enable Kobo Sync: Enables synchronization of books with Kobo e-readers.  See the [Kobo Sync Configuration](https://www.google.com/url?sa=E&source=gmail&q=link-to-kobo-sync-config) section for details.
+
+      - Allow Reverse Proxy Authentication: Enables authentication to be handled by an upstream proxy. Use this option only in trusted Single Sign-On (SSO) environments.
 
 - **Edit UI Configuration:** Customize the look and feel of the IIAB Calibre-Web interface.
 
