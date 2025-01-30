@@ -29,6 +29,11 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
      - [Automatic Bookshelf Creation and Population](#automatic-bookshelf-creation-and-population) ✅✅❌
      - [Sorting Media in Bookshelves](#sorting-media-in-bookshelves) ✅✅❌
    - [Customizing Preferences](#customizing-preferences) ✅❌❌
+     - [Users](#users) ✅❌❌
+     - [Email Server Settings](#email-server-settings) ✅❌❌
+     - [Configuration](#configuration) ✅❌❌
+     - [Administration](#administration) ✅❌❌
+     - [Version Information](#version-information) ✅❌❌
 
 5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
    - [System Requirements](#system-requirements) ✅✅❌
