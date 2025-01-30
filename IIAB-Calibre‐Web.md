@@ -282,7 +282,7 @@ IIAB Calibre-Web offers various configuration options and system behavior to mee
 
       - **SSL Configuration:** Configure IIAB Calibre-Web for secure connections using SSL. Provide the paths to your certificate file and key file. Incorrect configuration can be overridden using command-line options: -c [certfile location] -k [keyfile location]. Setting both values to an empty string ("") will disable SSL.
 
-      - **Update Channel:** Choose between two update channels: **CAUTION** - Use instructions on [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) instead
+      - **Update Channel:** Choose between two update channels: **CAUTION** - Use instructions for [Upgrading IIAB Calibre-Web](#upgrading-iiab-calibre-web) instead.
 
          - **Stable Channel (default):** Recommended for production environments, offering reliable and tested updates.
          - **Nightly Channel:** Provides access to the latest features and bug fixes but may be less stable.
