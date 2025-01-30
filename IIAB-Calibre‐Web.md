@@ -230,7 +230,7 @@ This section covers:
 
 ## Browsing and Searching Media
 
-IIAB Calibre-Web provides an intuitive way to find videos quickly. The interface is designed to be user-friendly, allowing you to navigate through your collection effortlessly right in the homepage, authenticated or not.
+IIAB Calibre-Web provides an intuitive way to find videos quickly, authenticated or not.
 
 Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different indicators listed under "BROWSE" section on the home page:
 
