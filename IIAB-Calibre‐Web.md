@@ -24,7 +24,7 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
 
 4. **[User Guide](#4-user-guide)** ✅❌❌
    - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅❌❌
-   - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
+   - [Browsing and Searching Media](#browsing-and-searching-media) ✅❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
 
 5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
@@ -235,9 +235,7 @@ Sorting your media within bookshelves can make browsing through them more effici
 
 IIAB Calibre-Web provides an intuitive way to find videos quickly. The interface is designed to be user-friendly, allowing you to navigate through your collection effortlessly right in the homepage, authenticated or not.
 
-Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different categories pre-configured listed under "BROWSE" section on the home page.
-
-Searching for Media
+Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different categories pre-configured and listed under "BROWSE" section on the home page.
 
 You can search for videos by typing in titles, in the search bar (available in the top of every page of IIAB Calibre-Web). If your search is criteria-based, you can click on the "Advanced Search" button instead.
 
