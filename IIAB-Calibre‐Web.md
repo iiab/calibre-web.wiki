@@ -249,7 +249,7 @@ Sorting your media within bookshelves can make browsing through them more effici
 
 By default, videos added as part of a playlist or channel download are automatically sorted according to the original ordering of that playlist or channel. This usually reflects the video's popularity or upload date, based on views per year.
 
-IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author.
+IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author using the appropriate button.
 
 ---
 
