@@ -230,9 +230,7 @@ This section covers:
 
 ## Browsing and Searching Media
 
-IIAB Calibre-Web provides an intuitive way to find videos quickly, authenticated or not.
-
-Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different indicators listed under "BROWSE" section on the home page:
+Uploaded and downloaded videos are automatically organized by date. You can browse them by 15 different criteria listed under "BROWSE" section on the home page:
 
 <table> <tr> <td>Books</td> <td>Hot Books</td> <td>Downloaded Books</td> </tr> <tr> <td>Top Rated Books</td> <td>Read Books</td> <td>Unread Books</td> </tr> <tr> <td>Discover</td> <td>Categories</td> <td>Series</td> </tr> <tr> <td>Authors</td> <td>Publishers</td> <td>Languages</td> </tr> <tr> <td>Ratings</td> <td>File formats</td> <td>Archived Books</td> </tr> </table>
 
