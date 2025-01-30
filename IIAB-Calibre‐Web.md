@@ -23,9 +23,12 @@ Starting in 2023/2024, Calibre-Web is being modified for [Internet-in-a-Box (IIA
    - [Cover Art Extraction](#cover-art-extraction) ✅✅❌
 
 4. **[User Guide](#4-user-guide)** ✅❌❌
-   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅❌❌
-   - [Browsing and Searching Media](#browsing-and-searching-media) ✅❌❌
-   - [Customizing Preferences](#customizing-preferences) ❌❌❌
+   - [Browsing and Searching Media](#browsing-and-searching-media) ✅✅❌
+   - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅✅❌
+     - [Adding Videos Manually](#adding-videos-manually) ✅✅❌
+     - [Automatic Bookshelf Creation and Population](#automatic-bookshelf-creation-and-population) ✅✅❌
+     - [Sorting Media in Bookshelves](#sorting-media-in-bookshelves) ✅✅❌
+   - [Customizing Preferences](#customizing-preferences) ✅❌❌
 
 5. **[Installation and Setup](#5-installation-and-setup)** ✅❌❌
    - [System Requirements](#system-requirements) ✅✅❌
