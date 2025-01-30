@@ -206,7 +206,7 @@ For further details, visit the [[Cover Generation]] section.
 
 IIAB Calibre-Web provides a bookshelf-like experience for your videos, making it easy to organize and manage your different collections. 
 
-This section will cover:
+This section covers:
    - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ❌❌❌
    - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
    - [Customizing Preferences](#customizing-preferences) ❌❌❌
@@ -217,7 +217,13 @@ Bookshelves help you group related videos, making it easier to find, share, and 
 
 Only administrators and users with the required permissions can create bookshelves. Once logged in with the correct permissions, the "Create a Bookshelf" button will appear on the homepage. Clicking the button will open a form where you can enter a title for your bookshelf and choose whether to make it publicly accessible.
 
+### Adding Videos Manually
+To add a video to a bookshelf manually, first click on the video. This will open a modal dialog displaying the video's metadata (title, description, etc.). At the bottom of this dialog, you'll find an "Add to Shelf" button. Click this button, and you'll be presented with a list of your existing bookshelves. Select the one you want to add the video to. A single video can belong to multiple bookshelves.
 
+### Automatic Bookshelf Creation and Population
+IIAB Calibre-Web can automatically create and populate bookshelves when you download content from certain sources. This typically happens when you click "Download to IIAB" button and you specify the URL for a YouTube channel, playlist, or similar source.
+
+If a bookshelf with the suggested name already exists, a numbered suffix will be added to the name to ensure uniqueness (e.g., "My Playlist" becomes "My Playlist 1"). IIAB Calibre-Web will then begin adding videos from the channel or playlist to the newly created bookshelf. By default, only a subset of the videos (the top 100) will be added initially. You can adjust this limit if needed.
 ---
 
 # 5. Installation and Setup
