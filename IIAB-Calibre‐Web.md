@@ -266,14 +266,14 @@ IIAB Calibre-Web offers various configuration options and system behavior to mee
 ### Email Server Settings
 - Edit Email Server Settings
 
-### Configuration:
+### Configuration
 - Edit Calibre Database Configuration
 - Edit Basic Configuration
 - Edit UI Configuration
 - Scheduled Tasks:
 - Edit Scheduled Tasks Settings
 
-### Administration:
+### Administration
 - Download Debug Package
 - View Logs
 - Reconnect Calibre Database
