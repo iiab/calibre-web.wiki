@@ -208,8 +208,8 @@ IIAB Calibre-Web provides a bookshelf-like experience for your videos, making it
 
 This section covers:
    - [Managing Collections and Bookshelves](#managing-collections-and-bookshelves) ✅❌❌
-   - [Searching and Browsing Media](#searching-and-browsing-media) ❌❌❌
-   - [Customizing Preferences](#customizing-preferences) ❌❌❌
+   - [Browsing and Searching Media](#browsing-and-searching-media) ✅❌❌
+   - [Customizing Preferences](#customizing-preferences) ✅❌❌
 
 ## Managing Collections and Bookshelves
 
@@ -226,6 +226,22 @@ IIAB Calibre-Web can automatically create and populate bookshelves when you down
 If a bookshelf with the suggested name already exists, a numbered suffix will be added to the name to ensure uniqueness (e.g., "My Playlist" becomes "My Playlist 1"). IIAB Calibre-Web will then begin adding videos from the channel or playlist to the newly created bookshelf. By default, only a subset of the videos (the top 100) will be added initially. You can adjust this limit if needed.
 
 Once created, you can always edit the bookshelf by adding more videos, removing unwanted ones, or renaming it to reflect its content better.
+
+## Sorting Media in Bookshelves
+
+Sorting your media within bookshelves can make browsing through them more efficient. By default, videos added as part of a playlist or channel download are automatically sorted according to the original ordering of that playlist or channel. This usually reflects the video's popularity or upload date, based on views per year. IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author.
+
+## Browsing and Searching Media
+
+IIAB Calibre-Web provides an intuitive way to find videos quickly. The interface is designed to be user-friendly, allowing you to navigate through your collection effortlessly right in the homepage, authenticated or not.
+
+Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different categories pre-configured listed under "BROWSE" section on the home page.
+
+Searching for Media
+
+You can search for videos by typing in titles, in the search bar (available in the top of every page of IIAB Calibre-Web). If your search is criteria-based, you can click on the "Advanced Search" button instead.
+
+Another useful feature is "captions" search. If a video contains captions or subtitles, IIAB Calibre-Web can identify them by key terms. For example, if you download a video from YouTube and you forget its title, you can search for a keyword from the captions or subtitles, and IIAB Calibre-Web will find the relevant video for you.
 
 ---
 
