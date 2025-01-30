@@ -216,6 +216,12 @@ This section covers:
    - [Automatic Bookshelf Creation and Population](#automatic-bookshelf-creation-and-population) ✅✅❌
    - [Sorting Media in Bookshelves](#sorting-media-in-bookshelves) ✅✅❌
 - **[Customizing Preferences](#customizing-preferences)** ✅❌❌
+   - [Users](#users) ✅❌❌
+   - [Email Server Settings](#email-server-settings) ✅❌❌
+   - [Configuration](#configuration) ✅❌❌
+   - [Administration](#administration) ✅❌❌
+   - [Version Information](#version-information) ✅❌❌
+
 
 ## Browsing and Searching Media
 
@@ -251,26 +257,31 @@ By default, videos added as part of a playlist or channel download are automati
 IIAB Calibre-Web also allows you to reorder your videos manually within bookshelves by dragging them into place, or you can sort them by date, by title or by author using the appropriate button.
 
 ## Customizing Preferences
-IIAB Calibre-Web offers various configuration options and system behavior to meet your needs. These settings can be adjusted through the **Admin** menu under:
-- Users:
-   - Edit Users
-   - Add New User
-- Email Server Settings
-   - Edit Email Server Settings
-- Configuration:
-   - Edit Calibre Database Configuration
-   - Edit Basic Configuration
-   - Edit UI Configuration
+IIAB Calibre-Web offers various configuration options and system behavior to meet your needs. These settings can be adjusted through the **Admin** menu.
+
+### Users
+- Edit Users
+- Add New User
+
+### Email Server Settings
+- Edit Email Server Settings
+
+### Configuration:
+- Edit Calibre Database Configuration
+- Edit Basic Configuration
+- Edit UI Configuration
 - Scheduled Tasks:
-   - Edit Scheduled Tasks Settings
-- Administration:
-   - Download Debug Package
-   - View Logs
-   - Reconnect Calibre Database
-   - Restart
-   - Shutdown
-- Version Information
-   - Check for Update
+- Edit Scheduled Tasks Settings
+
+### Administration:
+- Download Debug Package
+- View Logs
+- Reconnect Calibre Database
+- Restart
+- Shutdown
+
+### Version Information
+- Check for Update
 
 
 ---
