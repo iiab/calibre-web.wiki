@@ -233,7 +233,6 @@ This section covers:
 IIAB Calibre-Web provides an intuitive way to find videos quickly. The interface is designed to be user-friendly, allowing you to navigate through your collection effortlessly right in the homepage, authenticated or not.
 
 Uploaded and downloaded videos are automatically organized by date. You can also browse them by 15 different indicators listed under "BROWSE" section on the home page:
-Sure, here is a multi-column markdown table with the provided list:
 
 <table> <tr> <td>Books</td> <td>Hot Books</td> <td>Downloaded Books</td> </tr> <tr> <td>Top Rated Books</td> <td>Read Books</td> <td>Unread Books</td> </tr> <tr> <td>Discover</td> <td>Categories</td> <td>Series</td> </tr> <tr> <td>Authors</td> <td>Publishers</td> <td>Languages</td> </tr> <tr> <td>Ratings</td> <td>File formats</td> <td>Archived Books</td> </tr> </table>
 
