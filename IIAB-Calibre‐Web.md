@@ -115,15 +115,13 @@ Click the "Guest" button in the top-right corner and enter the following credent
 - **Username:** `Admin`
 - **Password:** `changeme`
 
-![](https://github.com/user-attachments/assets/3aa8684b-8410-4517-b499-654f10391abd)
+![](https://giphy.com/gifs/TFB99M19MvXd7J5odl)
 
 Once logged in, you can:
 - Explore your library
 - Read books or watch videos
 - Upload new content
 - Download videos directly from YouTube
-
-![](https://media.giphy.com/media/GA0jKe1PWuDcIP7rO7/giphy.gif)
 
 For more detailed instructions on managing your library, refer to the [next section](#2-Media-Management). You can also start customizing various aspects of your IIAB Calibre-Web by referring to the "Customizing your preferences" instructions in the [User Guide](#4-User-Guide) section.
 
