@@ -123,6 +123,8 @@ Once logged in, you can:
 - Upload new content
 - Download videos directly from YouTube
 
+https://media.giphy.com/media/GA0jKe1PWuDcIP7rO7/giphy.gif
+
 For more detailed instructions on managing your library, refer to the [next section](#2-Media-Management). You can also start customizing various aspects of your IIAB Calibre-Web by referring to the "Customizing your preferences" instructions in the [User Guide](#4-User-Guide) section.
 
 ---
