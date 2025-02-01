@@ -115,7 +115,7 @@ Click the "Guest" button in the top-right corner and enter the following credent
 - **Username:** `Admin`
 - **Password:** `changeme`
 
-![AdminOnCalibre-Web](https://github.com/user-attachments/assets/3aa8684b-8410-4517-b499-654f10391abd)
+![](https://github.com/user-attachments/assets/3aa8684b-8410-4517-b499-654f10391abd)
 
 Once logged in, you can:
 - Explore your library
