@@ -115,7 +115,7 @@ Click the "Guest" button in the top-right corner and enter the following credent
 - **Username:** `Admin`
 - **Password:** `changeme`
 
-![](https://x.giphy.com/gifs/hYvqFYBk0CgW6UyHkm)
+![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExczk2NWNjMDVlMHB4Z3ZtcTRzcmdjZ3BuM282dDdpbzF0eTg0ZWExOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EHFIIWF7vdxkLsweHq/giphy.gif)
 
 Once logged in, you can:
 - Explore your library
