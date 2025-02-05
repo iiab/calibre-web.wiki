@@ -238,7 +238,7 @@ Uploaded and downloaded videos are automatically organized by date. You can brow
 
 You can search for videos by typing in titles, in the search bar (available in the top of every page of IIAB Calibre-Web). If your search is criteria-based, you can click on the "Advanced Search" button instead.
 
-Another useful feature is "captions" search. If a video contains captions or subtitles, IIAB Calibre-Web can identify them by key terms. For example, if you download a video from YouTube and you forget its title, you can search for a keyword from the captions or subtitles, and IIAB Calibre-Web will find the relevant video for you.
+> **NOT YET IMPLEMENTED:** Another useful feature is "captions" search. If a video contains captions or subtitles, IIAB Calibre-Web can identify them by key terms. For example, if you download a video from YouTube and you forget its title, you can search for a keyword from the captions or subtitles, and IIAB Calibre-Web will find the relevant video for you.
 
 ## Managing Collections and Bookshelves
 
