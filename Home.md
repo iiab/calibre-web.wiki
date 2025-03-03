@@ -414,24 +414,29 @@ As of March 2025, the Multipass virtual machine (VM) system is the easiest way t
    ```
    curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
    ```
-
-   1a. Or if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file.
+   _Or, if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file._
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
-2) If you're on Linux, install everything by running:
-
-   ```
-   multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
-   ```
-
-   <!-- (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).) -->
-
-   2a. Or if you're on Windows or macOS, install everything by running:  <!-- Conversely on Windows or macOS — or if the above 25.04 does not work on Linux — use this older version instead: -->
+2) Install everything by running:
 
    ```
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
    ```
+
+<!-- 2) If you're on Linux, Install everything by running:
+
+   ```
+   multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   ``` -->
+
+   <!-- (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).) -->
+
+<!--   2a. Or if you're on Windows or macOS, install everything by running: --> <!-- Conversely on Windows or macOS — or if the above 25.04 does not work on Linux — use this older version instead: -->
+
+<!--   ```
+   multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   ``` -->
 
    🍒 GURU TIPS 🍒
 
