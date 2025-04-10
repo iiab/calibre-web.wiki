@@ -395,7 +395,7 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 ## :wrench: Installation
 
-As of March 2025, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of April 2025, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass 1.15.1+](https://canonical.com/multipass/install) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
