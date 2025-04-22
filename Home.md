@@ -418,7 +418,7 @@ As of April 2025, the Multipass virtual machine (VM) system is the easiest way t
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
-2) Install everything by running:
+2) Install everything (onto an Ubuntu 24.04 VM) by running:
 
    ```
    multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
