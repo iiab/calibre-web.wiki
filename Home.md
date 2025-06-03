@@ -654,4 +654,4 @@ For now:
 
 ### Known Issues
 
-Please if you possibly can, help us work on these important [known issues](https://github.com/iiab/calibre-web/issues) !1
+Please if you possibly can, help us work on these important [known issues](https://github.com/iiab/calibre-web/issues) !
