@@ -399,7 +399,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
 0) Install [Multipass 1.15.1](https://canonical.com/multipass/install) or [1.16](https://github.com/canonical/multipass/tags) onto a Linux, Windows or macOS computer with at least 8 GB RAM.
 
-   Pre-releases of Multipass 1.17.x also work well.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases) by running:
+   Pre-releases of Multipass 1.17 also work well.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/releases) by running:
 
    ```
    multipass version
