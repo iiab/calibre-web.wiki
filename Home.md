@@ -421,7 +421,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 2) Install everything by running:
 
    ```
-   multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   multipass launch -n box -c 2 -m 2G -d 20G --cloud-init omg.yml
    ```
 
    _Just FYI the above creates an Ubuntu 24.04 VM, and then installs IIAB Calibre-Web inside the VM._
@@ -437,7 +437,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 <!-- 2) If you're on Linux, Install everything by running:
 
    ```
-   multipass launch 25.04 -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   multipass launch 25.04 -n box -c 2 -m 2G -d 20G --cloud-init omg.yml
    ```
 
    (If you see `launch failed: Remote "" is unknown or unreachable`, run `sudo multipass find --force-update` per [#3464](https://github.com/canonical/multipass/issues/3464).)
@@ -445,7 +445,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
    2a. Or if you're on Windows or macOS, install everything by running: Conversely on Windows or macOS — or if the above 25.04 does not work on Linux — use this older version instead:
 
    ```
-   multipass launch -c 2 -m 2G -d 20G -n box --cloud-init omg.yml
+   multipass launch -n box -c 2 -m 2G -d 20G --cloud-init omg.yml
    ```
 -->
 
