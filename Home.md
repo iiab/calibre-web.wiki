@@ -409,22 +409,22 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
    **WARNING: Make sure your local network is designated as private, otherwise Windows prevents Multipass from starting.  Also, older PCs and laptops require you turn on Hardware "VIRTUALIZATION" or "SVM Mode" or "Intel-VT" or "Intel-VTx" or "AMD-V" in your computer's BIOS settings — e.g. turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12 ([instructions](https://youtu.be/Bo5IqUXvyxQ?t=72)).**
 
-1) If you're on Linux, run:
+<!-- 1) If you're on Linux, run:
 
    ```
    curl https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml > omg.yml
    ```
-   _Or, if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file._
+   _Or, if you're on Windows or macOS, create a text file called `omg.yml` and copy/paste the contents of [omg.yml](https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml) into that file._ -->
 
 <!-- [cloud-init](https://cloudinit.readthedocs.io/en/latest/reference/examples.html) script -->
 
-2) Install everything by running:
+1) Install everything by running:
 
    ```
-   multipass launch -n box -c 2 -m 2G -d 20G --cloud-init omg.yml
+   multipass launch -n box -c 2 -m 2G -d 20G --cloud-init https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml
    ```
 
-   _Just FYI the above creates an Ubuntu 24.04 VM, and then installs IIAB Calibre-Web inside the VM._
+   (Just FYI the above creates an Ubuntu 24.04 VM, and then installs IIAB Calibre-Web inside the VM — using a very simple [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) that functions like [local_vars_unittest.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_unittest.yml))
 
    **WARNING: Keep the VM named `box` on Windows, to simplify your life!  Why?  As of 2025, Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)) — _otherwise the VM can never be rebooted!_**
 
@@ -449,7 +449,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
    ```
 -->
 
-3) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.
+2) It should return you to the command-line within about 1-5 minutes.  That's your indication that a Multipass VM was just created.
 
    Get used to checking the VM's IP Address(es) regularly, by running: (a VM's IP Addresses can change!)
 
@@ -461,7 +461,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
    WARNING: If you're on Windows, avoid the top-most IP Address (in the output above) after rebooting the VM, as it's stale and useless!  ([#3354](https://github.com/canonical/multipass/issues/3354))
 
-4) IIAB Calibre-Web is now beginning to install (within your VM!)  To monitor its install progress, log into your VM:
+3) IIAB Calibre-Web is now beginning to install (within your VM!)  To monitor its install progress, log into your VM:
 
    ```
    multipass shell box
@@ -475,7 +475,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
    You'll know it's done (e.g. 2-to-20 minutes later) when (A) the scrolling output stops, and (B) you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" with IP Address(es) ~10 lines below, and then ~10 more lines below that (C) you see at the very bottom an **entirely bogus message, falsely claiming:** "HIT [Enter] TO REBOOT, CONFIRMING YOU'VE "photographed" THE ABOVE PARAGRAPHS: /usr/sbin/iiab: line 617: /dev/tty: No such device or address"
 
-5) After software install is complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
+4) After software install is complete, use &lt;CTRL-C&gt; to break out of the above scrolling output.  This puts you back at your VM's Linux command-line interface.
 
    🍒 GURU TIPS 🍒
 
@@ -491,13 +491,17 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
    iiab-summary
    ```
 
-6) Open a browser and visit: http://box/books
+5) Open a browser and visit: http://box/books
 
    _Change "box" in the URL above, to one of your VM's IP Addresses that appear near the bottom of `/var/log/cloud-init-output.log` or `iiab-summary` output above.  Likewise you can run `hostname -I` within your VM to do the exact same thing, showing your VM's IP Address(es)._
 
    Alternatively, your VM's IP Address(es) can be obtained from a completely separate Terminal window on your Host PC or Mac, by running `multipass list` — or use the more-detailed-but-less-reliable `multipass info box`.
 
-7) Try it out!
+   🍒 GURU TIPS 🍒
+
+   On Windows, you can skip the IP Address entirely, using: http://box.mshome.net/books
+
+6) Try it out!
 
    1) Click on **Guest** in the top-right of the web page to log in:
 
