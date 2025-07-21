@@ -405,9 +405,9 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
    multipass version
    ```
 
-   **WARNING: Windows 10+ "Pro" works best, as Windows 10+ "Home" [also requires](https://documentation.ubuntu.com/multipass/en/latest/explanation/driver/) VirtualBox to be installed.**  <!-- Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL!  BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.** --> <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
+   **WARNING: Windows 11 "Pro" works best, as Windows 11 "Home" [also requires](https://documentation.ubuntu.com/multipass/en/latest/explanation/driver/) VirtualBox to be installed.**  <!-- Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL!  BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.** --> <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
 
-   **WARNING: Some PCs and laptops require you turn on Hardware "VIRTUALIZATION" or "SVM Mode" or "Intel-VT" or "Intel-VTx" or "AMD-V" in your computer's BIOS settings — e.g. turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12 ([instructions](https://youtu.be/Bo5IqUXvyxQ?t=72)).**
+   **WARNING: Make sure your local network is designated as private, otherwise Windows prevents Multipass from starting.  Also, older PCs and laptops require you turn on Hardware "VIRTUALIZATION" or "SVM Mode" or "Intel-VT" or "Intel-VTx" or "AMD-V" in your computer's BIOS settings — e.g. turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12 ([instructions](https://youtu.be/Bo5IqUXvyxQ?t=72)).**
 
 1) If you're on Linux, run:
 
@@ -426,13 +426,13 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
    _Just FYI the above creates an Ubuntu 24.04 VM, and then installs IIAB Calibre-Web inside the VM._
 
+   **WARNING: Keep the VM named `box` on Windows, to simplify your life!  Why?  As of 2025, Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)), _otherwise the VM can never be rebooted!_**
+
    🍒 GURU TIPS 🍒
 
-   _WARNING: Keep the VM named `box` on Windows, to simplify your life!_  Why?  As of 2025, Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)) _otherwise the VM can never be rebooted!_
+   If you need to create a 2nd IIAB VM on Windows, then you MUST during first boot of the VM: (1) set `iiab_hostname:` in the VM's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to the exact same hostname set by Multipass, AND (2) verify that `/etc/hostname` is likewise correct.
 
-   So if you must create a 2nd IIAB VM on Windows, then you MUST during first boot of the VM: (1) set `iiab_hostname:` in the VM's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to the exact same hostname set by Multipass, AND (2) verify that `/etc/hostname` is likewise correct.
-
-   ASIDE: Windows continues for years to [regularly damage](https://learn.microsoft.com/en-us/answers/questions/632301/hyper-v-default-switch-corrupts-hosts-ics-and-dns) its own networking file `C:\WINDOWS\System32\drivers\etc\hosts.ics` creating a related nightmare for Multipass.  To further troubleshoot VM networking on Windows, please see [Multipass's tips](https://documentation.ubuntu.com/multipass/en/latest/how-to-guides/troubleshoot/troubleshoot-networking/#troubleshoot-networking-on-windows).
+   NOTE: Windows continues for years to [regularly damage](https://learn.microsoft.com/en-us/answers/questions/632301/hyper-v-default-switch-corrupts-hosts-ics-and-dns) its own networking file `C:\WINDOWS\System32\drivers\etc\hosts.ics` creating a related nightmare for Multipass.  To further troubleshoot VM networking on Windows, please see [Multipass's tips](https://documentation.ubuntu.com/multipass/en/latest/how-to-guides/troubleshoot/troubleshoot-networking/#troubleshoot-networking-on-windows).
 
 <!-- 2) If you're on Linux, Install everything by running:
 
@@ -459,7 +459,7 @@ As of July 2025, the Multipass virtual machine (VM) system is the easiest way to
 
    🍒 GURU TIP 🍒
 
-   _WARNING: If you're on Windows, avoid the top-most IP Address (in the output above) after rebooting the VM, as it's stale and useless!_  ([#3354](https://github.com/canonical/multipass/issues/3354))
+   WARNING: If you're on Windows, avoid the top-most IP Address (in the output above) after rebooting the VM, as it's stale and useless!  ([#3354](https://github.com/canonical/multipass/issues/3354))
 
 4) IIAB Calibre-Web is now beginning to install (within your VM!)  To monitor its install progress, log into your VM:
 
