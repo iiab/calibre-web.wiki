@@ -397,7 +397,7 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 As of August 2025, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
-0) Install [Multipass 1.16](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (Windows 11 Pro does not work well with 8 GB RAM, please use 16 GB RAM or more if possible on Windows!)
+0) Install [Multipass 1.16](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (Windows does not work well with 8 GB RAM: please use 16 GB RAM or more with Windows!)
 
    Pre-releases of Multipass 1.17 also work well.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/tags) <!--https://github.com/canonical/multipass/releases --> by running:
 
