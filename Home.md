@@ -395,7 +395,7 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 ## :wrench: Installation
 
-As of September 2025, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of October 2025, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass 1.16.1+](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (WARNING: Windows 11 Pro effectively consumes about 7 GB for the OS itself, and so requires that your computer have 12+ GB RAM!)
 
