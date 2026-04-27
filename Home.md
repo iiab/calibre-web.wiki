@@ -318,7 +318,7 @@ yt-dlp --version                                              # e.g. if /usr/loc
 /root/.local/share/pipx/venvs/library/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+ and Debian 13+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L4196-L4237), for example yt-dlp "stable" version `2026.03.03` as of [March 5, 2026](https://github.com/chapmanjacobd/library/blob/13dc1bbd8feb2417a4b28329c0563130ceb286c8/pdm.lock#L4196-L4237).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [pdm.lock file](https://github.com/chapmanjacobd/library/blob/main/pdm.lock#L4196-L4237), for example yt-dlp "stable" version `2026.03.17` as of [April 27, 2026](https://github.com/chapmanjacobd/library/blob/46d33a39fe0ab72c7b116f8bcc5348c7e1faf438/pdm.lock#L4241-L4282).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
@@ -395,7 +395,7 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 ## :wrench: Installation
 
-As of February 2026, the Multipass virtual machine (VM) system is the easiest way to install everything!
+As of April 2026, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
 0) Install [Multipass 1.16.2+](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (WARNING: Windows 11 Pro effectively consumes about 7 GB for the OS itself, and so requires that your computer have 12+ GB RAM!)
 
