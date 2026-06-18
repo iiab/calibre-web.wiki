@@ -653,7 +653,7 @@ Also, look into these log files:
 For now:
 
 - `/tmp/calibre_web/` e.g. for covers/thumbnails, and possibly also eBooks like test.pdf or test.epub etc, using hash-like filenames [e.g. random-sequence of characters] initially?
-- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/*
+- `/library/downloads/calibre-web/` e.g. to download larger items like videos, before moving them into /library/calibre-web/* — 2026 CLARIFICATION: Calibre-Web [uploads to the temp folder](https://github.com/search?q=repo%3Aiiab%2Fcalibre-web+upload&type=code) so we set the temp folder for the process to be one on disk ([PR #4417](https://github.com/iiab/iiab/pull/4417)) rather than tmpfs.
 
 
 ### Known Issues
