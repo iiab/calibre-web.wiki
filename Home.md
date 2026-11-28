@@ -397,17 +397,17 @@ Example, to be expanded upon, with CI/CD needing to become more automated soon: 
 
 As of November 2026, the Multipass virtual machine (VM) system is the easiest way to install everything!
 
-0) Install [Multipass 1.17.0+](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (WARNING: Windows 11 Pro effectively consumes about 7 GB for the OS itself, and so requires that your computer have 12+ GB RAM!)
+0) Install [Multipass 1.17.2+](https://canonical.com/multipass/install) onto a Linux, Windows or Mac computer with at least 8 GB RAM (WARNING: Windows 11 Pro effectively consumes about 7 GB for the OS itself, and so requires that your computer have 12+ GB RAM!)
 
-   Pre-releases of Multipass 1.18 also work well.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/tags) <!--https://github.com/canonical/multipass/releases --> by running:
+   Pre-releases of Multipass 1.18 also work well.  Either way, verify you have a [very recent version of Multipass](https://github.com/canonical/multipass/tags) <!-- https://github.com/canonical/multipass/releases --> by running:
 
    ```
    multipass version
    ```
 
-   **WARNING: Windows 11 "Pro" works best, as Windows 11 "Home" [also requires](https://documentation.ubuntu.com/multipass/en/latest/explanation/driver/#supported-drivers) VirtualBox to be installed.**  CAUTION: The older Windows 10 Pro can work, but avoid it if possible (advanced Multipass features will fail).  <!-- Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL!  BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.** --> <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
+   WARNING: <!-- Windows prevents Multipass from starting, if your local network is not designated as "private".**  ALSO NOTE: --> Older PCs and laptops require you turn on Hardware "VIRTUALIZATION" or "SVM Mode" or "Intel-VT" or "Intel-VTx" or "AMD-V" in your computer's BIOS settings — e.g. turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12 ([instructions](https://youtu.be/Bo5IqUXvyxQ?t=72)).
 
-   **WARNING: Windows prevents Multipass from starting, if your local network is not designated as "private".**  ALSO NOTE: Older PCs and laptops require you turn on Hardware "VIRTUALIZATION" or "SVM Mode" or "Intel-VT" or "Intel-VTx" or "AMD-V" in your computer's BIOS settings — e.g. turn on your computer and IMMEDIATELY (as black screen appears!) hit DEL, ESC, F1, F2, F8, F10 or F12 ([instructions](https://youtu.be/Bo5IqUXvyxQ?t=72)).
+<!-- **WARNING: Windows 11 "Pro" works best, as Windows 11 "Home" [also requires](https://documentation.ubuntu.com/multipass/en/latest/explanation/driver/#supported-drivers) VirtualBox to be installed.**  CAUTION: The older Windows 10 Pro can work, but avoid it if possible (advanced Multipass features will fail).  <!-- Either way, IF YOU DO NOT FULLY UPDATE WINDOWS, EXPECT MULTIPASS TO FAIL!  BEFORE INSTALLING MULTIPASS, use [Windows Update](https://support.microsoft.com/en-us/windows/update-windows-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a) to fully update your PC/laptop.** --> <!-- Your PC/laptop MUST be connected to the Internet.  This may require a few reboots (do NOT install Multipass until your Windows PC/laptop is fully updated!) -->
 
 <!-- 1) If you're on Linux, run:
 
