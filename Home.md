@@ -424,7 +424,7 @@ As of November 2026, the Multipass virtual machine (VM) system is the easiest wa
    multipass launch -n box -c 2 -m 2G -d 20G --cloud-init https://raw.githubusercontent.com/iiab/calibre-web/master/scripts/omg.yml
    ```
 
-   (Just FYI the above creates an Ubuntu 26.04 VM, and then installs IIAB Calibre-Web inside the VM — by following a [very](https://github.com/iiab/calibre-web/blob/a366a193b1697d3c8b14ba38d501d45ec8eaf54c/scripts/omg.yml#L9-L25) simple [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) spec, that functions like [local_vars_unittest.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_unittest.yml))
+   (Just FYI the above creates an Ubuntu 26.04 VM, and then installs IIAB Calibre-Web inside the VM — by following a [very](https://github.com/iiab/calibre-web/blob/master/scripts/omg.yml) simple [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) spec, that functions like [local_vars_unittest.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_unittest.yml))
 
    **WARNING: Keep the VM named `box` on Windows, to simplify your life!  Why?  As of 2026, Multipass requires that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)) — _otherwise the VM can never be rebooted!_**
 
