@@ -432,7 +432,7 @@ As of November 2026, the Multipass virtual machine (VM) system is the easiest wa
 
    If you need to create a 2nd IIAB VM on Windows, then set `iiab_hostname:` in the VM's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) before installing IIAB — to the exact same hostname originally set by Multipass.  RECAP: `/etc/hostname` MUST match the original Multipass name, before rebooting the VM!
 
-   NOTE: Windows continues for years to [regularly damage](https://learn.microsoft.com/en-us/answers/questions/632301/hyper-v-default-switch-corrupts-hosts-ics-and-dns) its own networking file `C:\WINDOWS\System32\drivers\etc\hosts.ics` creating a related nightmare for Multipass.  To further troubleshoot VM networking on Windows, please see [Multipass's tips](https://documentation.ubuntu.com/multipass/en/latest/how-to-guides/troubleshoot/troubleshoot-networking/#troubleshoot-networking-on-windows).
+   NOTE: Windows continues for years to [regularly damage](https://learn.microsoft.com/en-us/answers/questions/632301/hyper-v-default-switch-corrupts-hosts-ics-and-dns) its own networking file `C:\WINDOWS\System32\drivers\etc\hosts.ics` creating a related nightmare for Multipass.  To further troubleshoot VM networking on Windows, please see [Multipass's tips](https://canonical.com/multipass/docs/latest/how-to-guides/troubleshoot/troubleshoot-networking/).
 
 <!-- 2) If you're on Linux, Install everything by running:
 
