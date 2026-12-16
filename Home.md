@@ -290,17 +290,17 @@ So here's a much better method: (ensuring both yt-dlp and xklb get upgraded, no 
 pipx reinstall library
 ```
 
-To revert to a prior version, e.g. 4.1.0:
+To revert to a prior version, e.g. 4.3.4:
 
 ```bash
-pipx install --force library==4.1.0
+pipx install --force library==4.3.4
 ```
 
 Alternative method: (slower but guaranteed!)
 
 ```bash
 pipx uninstall library
-pipx install library==4.1.0
+pipx install library==4.3.4
 ```
 
 To check xklb version:
@@ -318,7 +318,8 @@ yt-dlp --version                                              # e.g. if /usr/loc
 /root/.local/share/pipx/venvs/library/bin/yt-dlp --version    # e.g. on Ubuntu 24.04+ and Debian 13+
 ```
 
-You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [uv.lock file](https://github.com/chapmanjacobd/library/blob/main/uv.lock#L5973-L6002), for example yt-dlp "stable" version `2026.11.23` as of [November 30, 2026](https://github.com/chapmanjacobd/library/blob/743334a933fdda28397212273b4596ad2043e78f/uv.lock#L5973-L6002).
+You can verify that your yt-dlp version _roughly corresponds_ with the version specified in xklb's [uv.lock file](https://github.com/chapmanjacobd/library/blob/main/uv.lock#L5997-L6026), for example yt-dlp "stable" version `2026.11
+2.12` as of [December 16, 2026](https://github.com/chapmanjacobd/library/blob/9b942e87ceb4ecc0b9997ea4f7e369ae752474dc/uv.lock#L5997-L6026).
 
 Finally, yt-dlp offers [2 other release channels (nightly, master)](https://github.com/yt-dlp/yt-dlp#update-channels) if you need the bleeding edge!  If so, please read their [pip install tips](https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip) and run `pipx inject -h` for detailed help.  For example, if you want to upgrade yt-dlp to their ["nightly" release channel](https://pypi.org/project/yt-dlp/#history), run:
 
