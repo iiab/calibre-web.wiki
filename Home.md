@@ -384,11 +384,11 @@ cd /usr/local/calibre-web-py3
 sudo .venv/bin/pip install --upgrade -c requirements.txt library
 ```
 
-To revert to a prior version, e.g. 4.3.6: (the next `iiab-update` will upgrade it again)
+To revert to a prior version, e.g. 4.4.0: (the next `iiab-update` will upgrade it again)
 
 ```bash
 cd /usr/local/calibre-web-py3
-sudo .venv/bin/pip install -c requirements.txt library==4.3.6
+sudo .venv/bin/pip install -c requirements.txt library==4.4.0
 ```
 
 
